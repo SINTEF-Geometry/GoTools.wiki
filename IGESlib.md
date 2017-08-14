@@ -1,5 +1,3 @@
-[[images/IGES.png]]
-
 # Summary
 The Initial Graphics Exchange Specification (IGES) is a vendor-neutral data format that allows the digital exchange of information among CAD systems. The IGESlib GoTools module contains functionality for reading and writing IGES files and for converting between an IGES file and the [[internal file format|internal file format]] of GoTools.
 
