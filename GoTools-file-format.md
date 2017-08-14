@@ -173,6 +173,10 @@ is the master regarding the bounding points is expressed as
 120 is the entity number for a line and the dimension of the geometry
 space is 3.
 
+## Hyperbola
+
+## Parabola
+
 ## SplineSurface
 The entity enumeration for a \beginlink \link Go::SplineSurface spline surface \endlink
 is 200. The body of a spline surface is as follows:
