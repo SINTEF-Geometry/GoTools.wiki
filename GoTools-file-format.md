@@ -1,7 +1,18 @@
 # The GoTools file format (.g2) for geometry entities
 
-The following geometry entities have read and write functionality using the
-g2-format:
+For the geometric entities in GoTools with read and write functionality in the GoTools file format, this page describes the form this file format takes. Note that the GoTools file format is a simple format that does not support pointers. Thus, duplication of information may occur.
+
+## The object header
+All geometry entities are preceeded by the object `ObjectHeader` in a stream, which contains information about the class type of the geometry object to follow and the version number of the file format. 
+The format of the header is as follows:
+* _class type_. The entity code given in the list above.
+* _major version_. Always 1.
+* _minor version_. Always 0.
+* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green and blue and the xxx.
+
+## Entity codes and geometric entities
+100. [SplineCurve](#SplineCurve)
+
 
 *  `SplineCurve`, entity code = 100
 *  `CurveOnSurface`, entity code = 110
@@ -44,17 +55,7 @@ g2-format:
 *  `ConeVolume`, entity code = 723
 *  `TorusVolume`, entity code = 724
 
-In the following the file format corresponding to most of the entities listed above will be described. Note that the g2-file format is a simple format that does not support pointers. Thus, duplication of information may occur.
-
-## The object header
-All geometry entities are preceeded by the object `ObjectHeader` in a stream, which contains information about the class type of the geometry object to follow and the version number of the file format. 
-The format of the header is as follows:
-* _class type_. The entity code given in the list above.
-* _major version_. Always 1.
-* _minor version_. Always 0.
-* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green and blue and the xxx.
-
-## SplineCurve
+### SplineCurve
 The entity code 100 is given in the header. `SplineCurve` continues with the following information
 * dimension of geometry space, whether or not the curve is rational: 1=rational, 0=non-rational
 * the number of coefficients, the polynomial order (i.e., degree + 1)
@@ -62,10 +63,10 @@ The entity code 100 is given in the header. `SplineCurve` continues with the fol
 * the curve coefficients
 
 The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i), i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $ (x_i h_i, y_i h_i, z_i h_i, h_i), i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, 
-\f$y\f$ and \f$x\f$-value.
+$y$ and $x$-value.
 
 A linear non-rational spline curve with no inner knots in the parameter interval 
-\f$[0.1]\f$is including the header given as:
+$[0.1]$is including the header given as:
 \verbatim
 100 1 0 0 
 3 0
@@ -116,7 +117,7 @@ The \beginlink \link Go::Circle circle\endlink is given by:
 start point of the default parametrization of the circle
 - the start and end parameters
 
-The circle has a default implicit parametrization from 0 to \f$ 2 \pi \f$.
+The circle has a default implicit parametrization from 0 to $ 2 \pi $.
 
 The entity enumeration for a circle is 130.
 
@@ -180,21 +181,21 @@ is 200. The body of a spline surface is as follows:
 - dimension of geometry space, whether or not the surface is rational: 1=rational,
 0=non-rational
 - the number of coefficients in the first parameter direction, 
-the polynomial order in this direction (i.e. degree+1)
+the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the first parameter direction, 
 multiple knots are represented by giving the knot value several times
 - the number of coefficients in the second parameter direction, 
-the polynomial order in this direction (i.e. degree+1)
+the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the second parameter direction
 - the surface coefficients
 
 The surface coefficients are given continuously and the 1. parameter direction
 runs fastest. The sequence is
-\f$ (x_{(1,1)}, y_{(1,1)}, z_{(1,1)}), (x_{(2,1)}, y_{(2,1)}, z_{(2,1)}),
+$ (x_{(1,1)}, y_{(1,1)}, z_{(1,1)}), (x_{(2,1)}, y_{(2,1)}, z_{(2,1)}),
 \ldots, (x_{(n,1)}, y_{(n,1)}, z_{(n,1)}), (x_{(1,2)}, y_{(1,2)}, z_{(1,2)}),
 \ldots, (x_{(n,2)}, y_{(n,2)}, z_{(n,2)}), \ldots, (x_{(1,m)}, y_{(1,m)}, z_{(1,m)}),
-\ldots,  (x_{(n,m)}, y_{(n,m)}, z_{(n,m)}) \f$. Here \f$n\f$ is the number of 
-coefficients in the 1. parameter direction, and \f$m\f$ is the number of coefficients
+\ldots,  (x_{(n,m)}, y_{(n,m)}, z_{(n,m)}) $. Here $n$ is the number of 
+coefficients in the 1. parameter direction, and $m$ is the number of coefficients
 in the 2. parameter direction. The weights are multiplied with the coefficients
 similarily to the case for the spline curve and is given as an extra entity for
 each coefficient, again similar to the curve case.
@@ -332,7 +333,7 @@ related to the g2-formation contains:
 - The radius of the sphere
 - The centre of the sphere
 - The axis on which the degeneracies of a NURBS representation of the sphere will 
-lie, i.e. the sphere axis
+lie, i.e., the sphere axis
 - The vector from the sphere axis towards the sphere surface giving the
 start point of the default parametrization
 - The bounding parameters: <em>umin, umax, vmin, vmax</em>
@@ -463,27 +464,27 @@ The body of a spline volume is as follows:
 - dimension of geometry space, whether or not the volume is rational: 1=rational,
 0=non-rational
 - the number of coefficients in the first parameter direction, 
-the polynomial order in this direction (i.e. degree+1)
+the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the first parameter direction, 
 multiple knots are represented by giving the knot value several times
 - the number of coefficients in the second parameter direction, 
-the polynomial order in this direction (i.e. degree+1)
+the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the second parameter direction
 - the number of coefficients in the third parameter direction, 
-the polynomial order in this direction (i.e. degree+1)
+the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the third parameter direction
 - the volume coefficients
 
 The volume coefficients are given continuously and the 1. parameter direction
 runs fastest, the 2. parameter direction is next and the 3. parameter
 direction is the most slow. For a non-rational spline volume in the 3-dimensional space, the sequence is
-\f$ (x_{(1,1,1)}, y_{(1,1,1)}, z_{(1,1,1)}), (x_{(2,1,1)}, y_{(2,1,1)}, z_{(2,1,1)}),
+$ (x_{(1,1,1)}, y_{(1,1,1)}, z_{(1,1,1)}), (x_{(2,1,1)}, y_{(2,1,1)}, z_{(2,1,1)}),
 \ldots, (x_{(n,1,1)}, y_{(n,1,1)}, z_{(n,1,1)}), 
 (x_{(1,2,1)}, y_{(1,2),1}, z_{(1,2,1)}),
 \ldots, (x_{(n,m,1)}, y_{(n,m,1)}, z_{(n,m,1)}), \ldots, 
-\ldots,  (x_{(n,m,p)}, y_{(n,m,p)}, z_{(n,m,p)}) \f$. Here \f$n\f$ is the number of 
-coefficients in the 1. parameter direction, \f$m\f$ is the number of coefficients
-in the 2. parameter direction and \f$p\f$ is the number of coefficients
+\ldots,  (x_{(n,m,p)}, y_{(n,m,p)}, z_{(n,m,p)}) $. Here $n$ is the number of 
+coefficients in the 1. parameter direction, $m$ is the number of coefficients
+in the 2. parameter direction and $p$ is the number of coefficients
 in the 3. parameter direction. The weights are multiplied with the coefficients
 similarily to the case for the spline curve and the spline surface
 and is given as an extra entity for
@@ -527,7 +528,7 @@ the following g2-format:
 - Dimension of geometry space
 - Sphere radius
 - Centre of sphere
-- Axis of sphere, i.e. the vector along which the degeneracies of a NURBS
+- Axis of sphere, i.e., the vector along which the degeneracies of a NURBS
 representation of the sphere will lie
 - Vector from the centre to the outer surface giving input to the sphere
 parametrization
@@ -587,5 +588,3 @@ the following g2-format:
 have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
 flag for centre degeneracy is false.
-*/
-
