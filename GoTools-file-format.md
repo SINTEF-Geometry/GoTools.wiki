@@ -62,16 +62,15 @@ The entity code 100 is given in the header. `SplineCurve` continues with the fol
 The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i), i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $ (x_i h_i, y_i h_i, z_i h_i, h_i), i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, 
 $y$ and $x$-value.
 
-A linear non-rational spline curve with no inner knots in the parameter interval 
-$[0.1]$is including the header given as:
-\verbatim
+A linear non-rational spline curve with no inner knots in the parameter interval $[0,1]$ is including the header given as:
+```
 100 1 0 0 
 3 0
 2 2
 0 0 1 1
 0 0 0
 1 0 0
-\endverbatim
+```
 
 ## CurveOnSurface
 The entity enumeration of a \beginlink \link Go::CurveOnSurface CurveOnSurface \endlink
@@ -119,14 +118,14 @@ The circle has a default implicit parametrization from 0 to $ 2 \pi $.
 The entity enumeration for a circle is 130.
 
 Example:
-\verbatim
+```
 130 1 0 0
 dim
 rad
 c_x c_y c_z
 n_x n_y n_z
 v_x v_y v_z
-\endverbatim
+```
 
 ## Ellipse
 The \beginlink \link Go::Ellipse ellipse \endlink is given by:
@@ -157,7 +156,7 @@ corresponding entity enumeration is 150.
 
 A bounded line from the point (0,0,0) to (1,0,0) where the position in space
 is the master regarding the bounding points is expressed as
-\verbatim
+```
 150 1 0 0
 120 0 
 0 1
@@ -168,7 +167,7 @@ is the master regarding the bounding points is expressed as
 3
 0 0 0
 1 0 0
-\endverbatim
+```
 120 is the entity number for a line and the dimension of the geometry
 space is 3.
 
@@ -202,7 +201,7 @@ similarily to the case for the spline curve and is given as an extra entity for
 each coefficient, again similar to the curve case.
 
 A simple non-rational, bilinear surface with no inner knots is represented as:
-\verbatim
+```
 200 1 0 0 
 3 0
 2 2
@@ -213,7 +212,7 @@ A simple non-rational, bilinear surface with no inner knots is represented as:
 1 0 0
 0 1 0
 1 1 0
-\endverbatim
+```
 
 ## BoundedSurface
 \beginlink \link Go::BoundedSurface BoundedSurface\endlink has entity enumeration 210.
@@ -242,7 +241,7 @@ which occur for every curve and is to be interpreted: <em> the space curve is
 the master, the parameter curve does not exist, the space curve is a 
 spline curve </em>. Following this line is the body of a spline curve in the
 g2-format.
-\verbatim
+```
 210 1 0 0
 250 
 3
@@ -279,7 +278,7 @@ g2-format.
 -1 2 0
 -2 1 0
 -1 0 0
-\endverbatim
+```
 In this case the two first trimming curves are linear spline curves while
 the last one is of order 3 (degree 2) and has one inner knot. All the curves
 are non-rational.
@@ -303,7 +302,7 @@ directions are swapped.
 
 The plane used as an underlying surface in the previous example has
 the format:
-\verbatim
+```
 250 1 0 0
 3
 0 0 0
@@ -313,7 +312,7 @@ the format:
 -3 3
 -3 3
 0
-\endverbatim
+```
 
 
 ## Cylinder
@@ -347,7 +346,7 @@ directions are swapped
 
 A sphere with centre in (1.5, 0, 0) and radius 1.5
 represented in the g2-format is
-\verbatim
+```
 270 1 0 0
 3
 1.5
@@ -357,7 +356,7 @@ represented in the g2-format is
 0 6.283185307179586
 -1.5707963267948966 1.5707963267948966
 0
-\endverbatim
+```
 
 ## Cone
 A \beginlink \link Go::Cone Cone\endlink has entity enumeration 280 and the body
@@ -402,7 +401,7 @@ enumeration 291 and the body contains:
 - The \em body of the <em> spline curve </em> to rotate around this axis
 
 A surface of revolution is
-\verbatim
+```
 291 1 0 0
 3
 0 0 0
@@ -413,7 +412,7 @@ A surface of revolution is
 0 0 1 1
 1 0 0
 3 0 0
-\endverbatim
+```
 
 ## Disc
 The entity number for \beginlink \link Go::Disc Disc\endlink is 292. The g2 body
@@ -447,13 +446,13 @@ following body:
 
 The dimension of a point in a point cloud is 3 by default. An example of
 a point cloud with 3 points is
-\verbatim
+```
 400 1 0 0
 3
 0 0 0 
 1 0 0 
 1 1 0 
-\endverbatim
+```
 
 ## LineCloud
 A \beginlink \link Go::LineCloud LineCloud\endlink has enumeration 410. It has the
@@ -464,13 +463,13 @@ The lines are given one by one.
 
 The dimension of a line in a line cloud is 3 by default. A line cloud
 with 3 lines follow:
-\verbatim
+```
 410 1 0 0
 3
 0 0 0  0 0 1
 1 0 0  1 0 1
 1 1 0  1 1 1
-\endverbatim
+```
 
 ## GoTriangleSets
 ## RectGrid
@@ -509,7 +508,7 @@ and is given as an extra entity for
 each coefficient, again similar to the curve and surface case.
 
 A simple non-rational, trilinear volume with no inner knots is represented as:
-\verbatim
+```
 700 1 0 0 
 3 0
 2 2
@@ -526,7 +525,7 @@ A simple non-rational, trilinear volume with no inner knots is represented as:
 1 0 1
 0 1 1
 1 1 1
-\endverbatim
+```
 
 ## Parallelepiped
 \beginlink \link Go::Parallelepiped Parallelepiped\endlink has enumeration 720 and
