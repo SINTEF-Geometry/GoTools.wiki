@@ -429,6 +429,16 @@ have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
 flag for centre degeneracy is false.
 
+## LRSplineSurface
+## TSplineSurface
+## Go3dsObject
+## GoHeTriang
+## GoSdTriang
+## GoQuadMesh
+## GoHybridMesh
+## ParamTriang
+## GoVrmlGeometry
+
 ## PointCloud
 A \beginlink \link Go::PointCloud PointCloud\endlink has enumeration 400. It has the
 following body:
