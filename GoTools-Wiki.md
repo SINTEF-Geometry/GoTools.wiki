@@ -25,4 +25,4 @@ GoTools functionality is distributed across the following GoTools modules.
 * **viewlib**.
 
 # License
-GoTools is offered with the [GNU Affero General Public License](http://www.gnu.org/licenses/). Alternatively, you can be released from the requirements of the license by purchasing a commercial license. Buying such a license is mandatory as soon as you develop commercial activities involving the GoTools library without disclosing the source code of your own applications.
+GoTools is offered with the [GNU Affero General Public License](http://www.gnu.org/licenses/#AGPL). Alternatively, you can be released from the requirements of the license by purchasing a commercial license. Buying such a license is mandatory as soon as you develop commercial activities involving the GoTools library without disclosing the source code of your own applications.
