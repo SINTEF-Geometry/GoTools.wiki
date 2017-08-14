@@ -19,7 +19,6 @@ The format of the header is as follows:
 150. [`BoundedCurve`](#boundedcurve)
 160. [`Hyperbola`](#hyperbola)
 170. [`Parabola`](#parabola)
-
 200. [`SplineSurface`](#splinesurface)
 210. [`BoundedSurface`](#boundedsurface)
 211. [`SurfaceOnVolume`](#surfaceonvolume)
@@ -285,6 +284,10 @@ In this case the two first trimming curves are linear spline curves while
 the last one is of order 3 (degree 2) and has one inner knot. All the curves
 are non-rational.
 
+## SurfaceOnVolume
+## GoBaryPolSurface
+## GoHBSplineParamSurface
+## CompositeSurface
 
 ## Plane
 A \beginlink \link Go::Plane Plane\endlink has entity enumeration 250 and the body
