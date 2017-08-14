@@ -141,7 +141,7 @@ start point of the default parametrization
 
 The entity enumeration for an ellipse is 130.
 
-## Bounded Curve
+## BoundedCurve
 A \beginlink \link Go::BoundedCurve bounded curve\endlink are expected to be bounded 
 both parametrically and geometrically. Thus, a parameter on whether or not 
 the limitation in the
