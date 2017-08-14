@@ -2,7 +2,7 @@
 
 For the geometric entities in GoTools with read and write functionality in the GoTools file format, this page describes the form this file format takes. Note that the GoTools file format is a simple format that does not support pointers. Thus, duplication of information may occur.
 
-Each geometric entity is represented by an [entity code](#entitycodesandgeometricentities), as listed below. The file splits into an [object header](#theobjectheader) that takes the same form for all geometric entities, and an [object body] (#theobjectbody) that has a specific form for each geometric entitity.
+Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity.
 
 ## Entity codes and geometric entities
 100. [`SplineCurve`](#splinecurve)
