@@ -8,14 +8,14 @@ GoTools functionality is distributed across the following GoTools modules.
   * **creators**: Functionality for generating curves and surfaces by approximation, blending, etc.
   * **tesselator**: Functionality for making tesselations of geometry entities.
   * **utils**: General, low-level functionality.
-* **compositemodel**. 
-* **implicitization**.
+* **compositemodel**. Representation, as one unit, of a surface set, including topological entities and operations on a set of surfaces.
+* **implicitization**. Approximating spline curves and surfaces by implicitly defined algebraic entities.
 * **igeslib**.
 * **intersections**.
 * **isogeometric_model**.
 * **lrsplines2D**.
 * **newmat**.
-* **parametrization**.
+* **parametrization**. Compute reasonable parametrizations for discrete geometrical objects.
 * **qualitymodule**.
 * **SISL**.
 * **topology**.
