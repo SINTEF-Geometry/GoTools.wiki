@@ -10,7 +10,7 @@ GoTools functionality is distributed across the following GoTools modules.
   * **utils**: General, low-level functionality.
 * **compositemodel**. Representation, as one unit, of a surface set, including topological entities and operations on a set of surfaces.
 * **[implicitization](https://github.com/SINTEF-Geometry/GoTools/wiki/Implicitization)**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
-* **[[igeslib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
+* **[[igeslib|IGESlib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
 * **intersections**.
 * **isogeometric_model**.
 * **lrsplines2D**.
