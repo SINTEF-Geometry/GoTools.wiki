@@ -52,6 +52,7 @@ The format of the header is as follows:
 *  `ConeVolume`, entity code = 723
 *  `TorusVolume`, entity code = 724
 
+100. [`SplineCurve`](#SplineCurve)
 ### SplineCurve
 The entity code 100 is given in the header. `SplineCurve` continues with the following information
 * dimension of geometry space, whether or not the curve is rational: 1=rational, 0=non-rational
