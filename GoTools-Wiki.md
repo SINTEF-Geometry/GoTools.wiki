@@ -1,3 +1,9 @@
-GoTools is the group name of many interdependent C++ software modules developed by the geometry group at SINTEF Digital, Deptartment of Mathematics and Cybernetics. Most of the functionality is related to geometry, and in particular spline representations of geometry.
+# What is GoTools?
+GoTools is the group name of many interdependent C++ software modules developed by the geometry group at SINTEF Digital, Deptartment of Mathematics and Cybernetics. Most of the functionality is related to geometry, and in particular spline representations of geometry. Over the years, GoTools software has been developed for a range of different applications in many different projects. 
 
-Over the years, GoTools software has been developed for a range of different applications in many different projects. However, a few key modules are used by almost all the others; these have been grouped together in GoTools Core.
+## GoTools functionality
+At the moment, the following GoTools modules are offered with GPL license.
+* **gotools-core**. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
+
+# License
+GoTools is offered with the [GNU Affero General Public License](http://www.gnu.org/licenses/). Alternatively, you can be released from the requirements of the license by purchasing a commercial license. Buying such a license is mandatory as soon as you develop commercial activities involving the GoTools library without disclosing the source code of your own applications.
