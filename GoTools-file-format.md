@@ -11,14 +11,14 @@ The format of the header is as follows:
 * _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
 
 ## Entity codes and geometric entities
-100. [`SplineCurve`](#SplineCurve)
-110. [`CurveOnSurface`](#CurveOnSurface)
-120. [`Line`](#Line)
-130. [`Circle`](#Circle)
-*  `Ellipse`, entity code = 140
-*  `BoundedCurve`, entity code = 150
-*  `Hyperbola`, entity code = 160
-*  `Parabola`, entity code = 170
+100. [`SplineCurve`](#splinecurve)
+110. [`CurveOnSurface`](#curveonsurface)
+120. [`Line`](#line)
+130. [`Circle`](#circle)
+140. [`Ellipse`](#ellipse)
+150. [`BoundedCurve`](#boundedcurve)
+160. [`Hyperbola`](#hyperbola)
+170. [`Parabola`](#parabola)
 *  `SplineSurface`, entity code = 200
 *  `BoundedSurface`, entity code = 210
 *  `SurfaceOnVolume`, entity code = 211
@@ -52,7 +52,6 @@ The format of the header is as follows:
 *  `ConeVolume`, entity code = 723
 *  `TorusVolume`, entity code = 724
 
-100. [`SplineCurve`](#splinecurve)
 ### SplineCurve
 The entity code 100 is given in the header. `SplineCurve` continues with the following information
 * dimension of geometry space, whether or not the curve is rational: 1=rational, 0=non-rational
