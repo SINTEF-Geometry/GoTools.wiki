@@ -73,7 +73,7 @@ A linear non-rational spline curve with no inner knots in the parameter interval
 ```
 
 ## CurveOnSurface
-The entity enumeration of a \beginlink \link Go::CurveOnSurface CurveOnSurface \endlink
+The entity enumeration of a [CurveOnSurface](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/class_go_1_1_curve_on_surface.html)
 is 110. The remaining file format is as follows:
 - whether or not the parameter space curve is the master information (1=parameter
 curve is master, 0=space curve is master), the entity type of the parameter curve
