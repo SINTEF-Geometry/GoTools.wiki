@@ -56,7 +56,7 @@ The format of the header is as follows:
 
 ## The object body
 ### SplineCurve
-The entity code 100 is given in the header. `SplineCurve` continues with the following information
+The object body of `SplineCurve` takes the following format:
 * dimension of geometry space, whether or not the curve is rational: 1=rational, 0=non-rational
 * the number of coefficients, the polynomial order (i.e., degree + 1)
 * the knot vector; multiple knots are represented by giving the knot value several times
@@ -76,8 +76,7 @@ A linear non-rational spline curve with no inner knots in the parameter interval
 ```
 
 ### CurveOnSurface
-The entity enumeration of a [CurveOnSurface](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/class_go_1_1_curve_on_surface.html)
-is 110. The remaining file format is as follows:
+The object body of [`CurveOnSurface`](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/class_go_1_1_curve_on_surface.html) takes the following format:
 - whether or not the parameter space curve is the master information (1=parameter
 curve is master, 0=space curve is master), the entity type of the parameter curve
 (0 if no such curve exists), the entity type of the space curve (0 if no such
