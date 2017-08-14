@@ -472,6 +472,9 @@ with 3 lines follow:
 1 1 0  1 1 1
 \endverbatim
 
+## GoTriangleSets
+## RectGrid
+
 ## SplineVolume
 The entity enumeration for a \beginlink \link Go::SplineVolume spline volume \endlink
 is 700. The spline volume entity is placed in the module trivariate.
