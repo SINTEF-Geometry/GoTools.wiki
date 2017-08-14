@@ -4,10 +4,10 @@ GoTools is the group name of many interdependent C++ software modules developed 
 ## GoTools functionality
 GoTools functionality is distributed across the following GoTools modules.
 * **gotools-core**. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
-  * **geometry**.
-  * **creators**.
-  * **tesselator**. 
-  * **utils**.
+  * **geometry**: Classes and functionality for representing, storing and manipulating parameterized geometrical objects.
+  * **creators**: Functionality for generating curves and surfaces by approximation, blending, etc.
+  * **tesselator**: Functionality for making tesselations of geometry entities.
+  * **utils**: General, low-level functionality.
 * **compositemodel**. 
 * **implicitization**.
 * **igeslib**.
