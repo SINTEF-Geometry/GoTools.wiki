@@ -61,12 +61,7 @@ The entity code 100 is given in the header. `SplineCurve` continues with the fol
 * the knot vector; multiple knots are represented by giving the knot value several times
 * the curve coefficients
 
-The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, 
-$ (x_i, y_i, z_i), \quad i=1, \ldots n $ where \f$ n \f$ is the number of coefficients. In the rational case,
-the coefficients are given as \f$ (x_i h_i, y_i h_i, z_i h_i, h_i), \quad
-i=1, \ldots n \f$. \f$h_i\f$ is the weight associated the current coefficient. 
-Note that
-the coefficients are represented with the weight multiplied with the \f$x\f$, 
+The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i), i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $ (x_i h_i, y_i h_i, z_i h_i, h_i), i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, 
 \f$y\f$ and \f$x\f$-value.
 
 A linear non-rational spline curve with no inner knots in the parameter interval 
