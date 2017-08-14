@@ -1,0 +1,1 @@
+GoTools is the name of a collection of C++ libraries related to geometry. The libraries are interdependent. Most of the functionality is based on a spline representation of the geometry.
