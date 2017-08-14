@@ -2,13 +2,7 @@
 
 For the geometric entities in GoTools with read and write functionality in the GoTools file format, this page describes the form this file format takes. Note that the GoTools file format is a simple format that does not support pointers. Thus, duplication of information may occur.
 
-## The object header
-All geometry entities are preceeded by the object `ObjectHeader` in a stream, which contains information about the class type of the geometry object to follow and the version number of the file format. 
-The format of the header is as follows:
-* _class type_. The entity code given in the list below.
-* _major version_. Always 1.
-* _minor version_. Always 0.
-* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
+Each geometric entity is represented by an [entity code](#entitycodesandgeometricentities), as listed below. The file splits into an [object header](#theobjectheader) that takes the same form for all geometric entities, and an [object body] (#theobjectbody) that has a specific form for each geometric entitity.
 
 ## Entity codes and geometric entities
 100. [`SplineCurve`](#splinecurve)
@@ -52,6 +46,15 @@ The format of the header is as follows:
 723. [`ConeVolume`](#conevolume)
 724. [`TorusVolume`](#torusvolume)
 
+## The object header
+All geometry entities are preceeded by the object `ObjectHeader` in a stream, which contains information about the class type of the geometry object to follow and the version number of the file format. 
+The format of the header is as follows:
+* _class type_. The entity code given in the list above.
+* _major version_. Always 1.
+* _minor version_. Always 0.
+* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
+
+## The object body
 ### SplineCurve
 The entity code 100 is given in the header. `SplineCurve` continues with the following information
 * dimension of geometry space, whether or not the curve is rational: 1=rational, 0=non-rational
@@ -72,7 +75,7 @@ A linear non-rational spline curve with no inner knots in the parameter interval
 1 0 0
 ```
 
-## CurveOnSurface
+### CurveOnSurface
 The entity enumeration of a [CurveOnSurface](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/class_go_1_1_curve_on_surface.html)
 is 110. The remaining file format is as follows:
 - whether or not the parameter space curve is the master information (1=parameter
@@ -92,7 +95,7 @@ Note that the CurveOnSurface entity does also contain information about a
 of a CurveOnSurface is not stand alone. It needs to be combined with a \ref g2_sec_boundedSurface. That section gives an example of how the CurveOnSurface entity is used
 in this context.
 
-## Line
+### Line
 The \beginlink \link Go::Line line \endlink is given by the following 
 information:
 - the dimension of the geometry space
@@ -103,7 +106,7 @@ information:
 
 The entity enumeration for a line is 120.
 
-## Circle
+### Circle
 The \beginlink \link Go::Circle circle\endlink is given by:
 - the dimension of the geometry space
 - the radius of the circle
@@ -127,7 +130,7 @@ n_x n_y n_z
 v_x v_y v_z
 ```
 
-## Ellipse
+### Ellipse
 The \beginlink \link Go::Ellipse ellipse \endlink is given by:
 - the dimension of the geometry space
 - the major radius of the ellipse
@@ -139,7 +142,7 @@ start point of the default parametrization
 
 The entity enumeration for an ellipse is 130.
 
-## BoundedCurve
+### BoundedCurve
 A \beginlink \link Go::BoundedCurve bounded curve\endlink are expected to be bounded 
 both parametrically and geometrically. Thus, a parameter on whether or not 
 the limitation in the
@@ -171,11 +174,11 @@ is the master regarding the bounding points is expressed as
 120 is the entity number for a line and the dimension of the geometry
 space is 3.
 
-## Hyperbola
+### Hyperbola
 
-## Parabola
+### Parabola
 
-## SplineSurface
+### SplineSurface
 The entity enumeration for a \beginlink \link Go::SplineSurface spline surface \endlink
 is 200. The body of a spline surface is as follows:
 - dimension of geometry space, whether or not the surface is rational: 1=rational,
@@ -214,7 +217,7 @@ A simple non-rational, bilinear surface with no inner knots is represented as:
 1 1 0
 ```
 
-## BoundedSurface
+### BoundedSurface
 \beginlink \link Go::BoundedSurface BoundedSurface\endlink has entity enumeration 210.
 A bounded surface consists of an underlying rectangular parametric surface and one
 or more trimming loops. The file format body consists of the following information:
@@ -283,12 +286,12 @@ In this case the two first trimming curves are linear spline curves while
 the last one is of order 3 (degree 2) and has one inner knot. All the curves
 are non-rational.
 
-## SurfaceOnVolume
-## GoBaryPolSurface
-## GoHBSplineParamSurface
-## CompositeSurface
+### SurfaceOnVolume
+### GoBaryPolSurface
+### GoHBSplineParamSurface
+### CompositeSurface
 
-## Plane
+### Plane
 A \beginlink \link Go::Plane Plane\endlink has entity enumeration 250 and the body
 related to the g2-formation contains:
 - The dimension of the geometry space
@@ -315,7 +318,7 @@ the format:
 ```
 
 
-## Cylinder
+### Cylinder
 A \beginlink \link Go::Cylinder Cylinder\endlink has entity enumeration 260 and the body
 related to the g2-formation contains:
 - The dimension of the geometry space
@@ -330,7 +333,7 @@ start point of the default parametrization
 - A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
 directions are swapped
 
-## Sphere
+### Sphere
 A \beginlink \link Go::Sphere Sphere\endlink has entity enumeration 270 and the body
 related to the g2-formation contains:
 - The dimension of the geometry space
@@ -358,7 +361,7 @@ represented in the g2-format is
 0
 ```
 
-## Cone
+### Cone
 A \beginlink \link Go::Cone Cone\endlink has entity enumeration 280 and the body
 related to the g2-formation contains:
 - The dimension of the geometry space
@@ -374,7 +377,7 @@ start point of the default parametrization
 - A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
 directions are swapped
 
-## Torus
+### Torus
 A \beginlink \link Go::Torus Torus\endlink has entity enumeration 290 and the body
 related to the g2-formation contains:
 - The dimension of the geometry space
@@ -392,7 +395,7 @@ cases.
 - A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
 directions are swapped
 
-## SurfaceOfRevolution
+### SurfaceOfRevolution
 A \beginlink \link Go::SurfaceOfRevolution SurfaceOfRevolution\endlink has entity 
 enumeration 291 and the body contains:
 - The dimension of the geometry space
@@ -414,7 +417,7 @@ A surface of revolution is
 3 0 0
 ```
 
-## Disc
+### Disc
 The entity number for \beginlink \link Go::Disc Disc\endlink is 292. The g2 body
 contains:
 - The dimension of the geometry space
@@ -428,17 +431,17 @@ have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
 flag for centre degeneracy is false.
 
-## LRSplineSurface
-## TSplineSurface
-## Go3dsObject
-## GoHeTriang
-## GoSdTriang
-## GoQuadMesh
-## GoHybridMesh
-## ParamTriang
-## GoVrmlGeometry
+### LRSplineSurface
+### TSplineSurface
+### Go3dsObject
+### GoHeTriang
+### GoSdTriang
+### GoQuadMesh
+### GoHybridMesh
+### ParamTriang
+### GoVrmlGeometry
 
-## PointCloud
+### PointCloud
 A \beginlink \link Go::PointCloud PointCloud\endlink has enumeration 400. It has the
 following body:
 - Number of points
@@ -454,7 +457,7 @@ a point cloud with 3 points is
 1 1 0 
 ```
 
-## LineCloud
+### LineCloud
 A \beginlink \link Go::LineCloud LineCloud\endlink has enumeration 410. It has the
 following body:
 - Number of line segments
@@ -471,10 +474,10 @@ with 3 lines follow:
 1 1 0  1 1 1
 ```
 
-## GoTriangleSets
-## RectGrid
+### GoTriangleSets
+### RectGrid
 
-## SplineVolume
+### SplineVolume
 The entity enumeration for a \beginlink \link Go::SplineVolume spline volume \endlink
 is 700. The spline volume entity is placed in the module trivariate.
 The body of a spline volume is as follows:
@@ -527,7 +530,7 @@ A simple non-rational, trilinear volume with no inner knots is represented as:
 1 1 1
 ```
 
-## Parallelepiped
+### Parallelepiped
 \beginlink \link Go::Parallelepiped Parallelepiped\endlink has enumeration 720 and
 the following g2-format:
 - Dimension of geometry space
@@ -539,7 +542,7 @@ the following g2-format:
 - Unit vector in geometry space representing the third parameter direction
 - Length of parallelepiped in the third direction
 
-## SphereVolume
+### SphereVolume
 \beginlink \link Go::SphereVolume SphereVolume\endlink has enumeration 721 and
 the following g2-format:
 - Dimension of geometry space
@@ -550,7 +553,7 @@ representation of the sphere will lie
 - Vector from the centre to the outer surface giving input to the sphere
 parametrization
 
-## CylinderVolume
+### CylinderVolume
 \beginlink \link Go::CylinderVolume CylinderVolume\endlink has enumeration 722 and
 the following g2-format:
 - Dimension of geometry space
@@ -571,7 +574,7 @@ have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
 flag for centre degeneracy is false.
 
-## ConeVolume
+### ConeVolume
 \beginlink \link Go::ConeVolume ConeVolume\endlink has enumeration 723 and
 the following g2-format:
 - Dimension of geometry space
@@ -590,7 +593,7 @@ have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
 flag for centre degeneracy is false.
 
-## TorusVolume
+### TorusVolume
 \beginlink \link Go::TorusVolume TorusVolume\endlink has enumeration 724 and
 the following g2-format:
 - Dimension of geometry space
@@ -600,7 +603,7 @@ the following g2-format:
 - The major radius
 - The minor radius
 - Angle of revolution for the small circle
-- Anlge of revolution for the large circle
+- Angle of revolution for the large circle
 - Whether a NURBS representation should have a degeneracy in the centre (=1) or
 have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the
