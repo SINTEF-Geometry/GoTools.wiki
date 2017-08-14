@@ -19,38 +19,39 @@ The format of the header is as follows:
 150. [`BoundedCurve`](#boundedcurve)
 160. [`Hyperbola`](#hyperbola)
 170. [`Parabola`](#parabola)
-*  `SplineSurface`, entity code = 200
-*  `BoundedSurface`, entity code = 210
-*  `SurfaceOnVolume`, entity code = 211
-*  `GoBaryPolSurface`, entity code = 220
-*  `GoHBSplineParamSurface`, entity code = 230
-*  `CompositeSurface`, entity code = 240
-*  `Plane`, entity code = 250
-*  `Cylinder`, entity code = 260
-*  `Sphere`, entity code = 270
-*  `Cone`, entity code = 280
-*  `Torus`, entity code = 290
-*  `SurfaceOfRevolution`, entity code = 291
-*  `Disc`, entity code = 292
-*  `LRSplineSurface`, entity code = 293
-*  `TSplineSurface`, entity code = 294
-*  `Go3dsObject`, entity code = 300
-*  `GoHeTriang`, entity code = 310
-*  `GoSdTriang`, entity code = 320
-*  `GoQuadMesh`, entity code = 330
-*  `GoHybridMesh`, entity code = 340
-*  `ParamTriang`, entity code = 350
-*  `GoVrmlGeometry`, entity code = 360
-*  `PointCloud`, entity code = 400
-*  `LineCloud`, entity code = 410
-*  `GoTriangleSets`, entity code = 500
-*  `RectGrid`, entity code = 510
-*  `SplineVolume`, entity code = 700
-*  `Parallelepiped`, entity code = 720
-*  `SphereVolume`, entity code = 721
-*  `CylinderVolume`, entity code = 722
-*  `ConeVolume`, entity code = 723
-*  `TorusVolume`, entity code = 724
+
+200. [`SplineSurface`](#splinesurface)
+210. [`BoundedSurface`](#boundedsurface)
+211. [`SurfaceOnVolume`](#surfaceonvolume)
+220. [`GoBaryPolSurface`](#gobarypolsurface)
+230. [`GoHBSplineParamSurface`](#gohbsplineparamsurface)
+240. [`CompositeSurface`](#compositesurface)
+250. [`Plane`](#plane)
+260. [`Cylinder`](#cylinder)
+270. [`Sphere`](#sphere)
+280. [`Cone`](#cone)
+290. [`Torus`](#torus)
+291. [`SurfaceOfRevolution`](#surfaceofrevolution)
+292. [`Disc`](#disc)
+293. [`LRSplineSurface`](#lrsplinesurface)
+294. [`TSplineSurface`](#tsplinesurface)
+300. [`Go3dsObject`](#go3dsobject)
+310. [`GoHeTriang`](#gohetriang)
+320. [`GoSdTriang`](#gosdtriang)
+330. [`GoQuadMesh`](#goquadmesh)
+340. [`GoHybridMesh`](#gohybridmesh)
+350. [`ParamTriang`](#paramtriang)
+360. [`GoVrmlGeometry`](#govrmlgeometry)
+400. [`PointCloud`](#pointcloud)
+410. [`LineCloud`](#linecloud)
+500. [`GoTriangleSets`](#gotrianglesets)
+510. [`RectGrid`](#rectgrid)
+700. [`SplineVolume`](#splinevolume)
+720. [`Parallelepiped`](#parallelepiped)
+721. [`SphereVolume`](#spherevolume)
+722. [`CylinderVolume`](#cylindervolume)
+723. [`ConeVolume`](#conevolume)
+724. [`TorusVolume`](#torusvolume)
 
 ### SplineCurve
 The entity code 100 is given in the header. `SplineCurve` continues with the following information
