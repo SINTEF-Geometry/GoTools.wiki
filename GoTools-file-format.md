@@ -62,8 +62,7 @@ The entity code 100 is given in the header. `SplineCurve` continues with the fol
 * the curve coefficients
 
 The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, 
-\f$ (x_i, y_i, z_i), \quad
-i=1, \ldots n \f$ where \f$ n \f$ is the number of coefficients. In the rational case,
+$ (x_i, y_i, z_i), \quad i=1, \ldots n $ where \f$ n \f$ is the number of coefficients. In the rational case,
 the coefficients are given as \f$ (x_i h_i, y_i h_i, z_i h_i, h_i), \quad
 i=1, \ldots n \f$. \f$h_i\f$ is the weight associated the current coefficient. 
 Note that
