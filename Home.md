@@ -9,7 +9,7 @@ GoTools functionality is distributed across the following GoTools modules.
   * **tesselator**: Functionality for making tesselations of geometry entities.
   * **utils**: General, low-level functionality.
 * **compositemodel**. Representation, as one unit, of a surface set, including topological entities and operations on a set of surfaces.
-* **[implicitization](https://github.com/SINTEF-Geometry/GoTools/wiki/Implicitization)**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
+* **[[implicitization|Implicitization]]**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
 * **[[igeslib|IGESlib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
 * **intersections**.
 * **isogeometric_model**.
