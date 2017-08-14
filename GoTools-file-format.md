@@ -5,7 +5,7 @@ For the geometric entities in GoTools with read and write functionality in the G
 ## The object header
 All geometry entities are preceeded by the object `ObjectHeader` in a stream, which contains information about the class type of the geometry object to follow and the version number of the file format. 
 The format of the header is as follows:
-* _class type_. The entity code given in the list above.
+* _class type_. The entity code given in the list below.
 * _major version_. Always 1.
 * _minor version_. Always 0.
 * _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
