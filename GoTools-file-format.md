@@ -8,16 +8,13 @@ The format of the header is as follows:
 * _class type_. The entity code given in the list above.
 * _major version_. Always 1.
 * _minor version_. Always 0.
-* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green and blue and the xxx.
+* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
 
 ## Entity codes and geometric entities
-100. [SplineCurve](#SplineCurve)
-
-
-*  `SplineCurve`, entity code = 100
-*  `CurveOnSurface`, entity code = 110
-*  `Line`, entity code = 120
-*  `Circle`, entity code = 130
+100. [`SplineCurve`](#SplineCurve)
+110. [`CurveOnSurface`](#CurveOnSurface)
+120. [`Line`](#Line)
+130. [`Circle`](#Circle)
 *  `Ellipse`, entity code = 140
 *  `BoundedCurve`, entity code = 150
 *  `Hyperbola`, entity code = 160
