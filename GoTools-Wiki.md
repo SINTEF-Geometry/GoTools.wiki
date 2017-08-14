@@ -1,1 +1,3 @@
-GoTools is the name of a collection of C++ libraries related to geometry. The libraries are interdependent. Most of the functionality is based on a spline representation of the geometry.
+GoTools is the group name of many interdependent C++ software modules developed by the geometry group at SINTEF Digital, Deptartment of Mathematics and Cybernetics. Most of the functionality is related to geometry, and in particular spline representations of geometry.
+
+Over the years, GoTools software has been developed for a range of different applications in many different projects. However, a few key modules are used by almost all the others; these have been grouped together in GoTools Core.
