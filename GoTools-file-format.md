@@ -95,7 +95,7 @@ The object body of [`CurveOnSurface`](http://www.sintef.no/globalassets/upload/i
 
 Either the parameter curve, the space curve or both are given. Information regarding constant parameter information for the curve on the surface is not covered by the file format.
 
-Note that `CurveOnSurface` also contains information about a `ParamSurface`. Thus, the g2-representation of `CurveOnSurface` is not stand alone. It needs to be combined with [`BoundedSurface`](#boundedsurface); see the example in this section of how `CurveOnSurface` is used in this context.
+Note that `CurveOnSurface` also contains information about a `ParamSurface`. Thus, the g2-representation of `CurveOnSurface` is not stand-alone. It needs to be combined with [`BoundedSurface`](#boundedsurface); see the example in this section of how `CurveOnSurface` is used in this context.
 
 ### Line
 The object body of `Line` takes the following format:
@@ -168,24 +168,23 @@ Here 120 denotes the entity number for a line and the dimension of the geometry 
 
 ### SplineSurface
 The object body of a `SplineSurface` takes the following format:
-- dimension of geometry space, whether or not the surface is rational: 1=rational, 0=non-rational
+- dimension of the geometry space, whether or not the surface is rational: 1=rational, 0=non-rational
 - the number of coefficients in the first parameter direction, the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the first parameter direction, multiple knots are represented by giving the knot value several times
 - the number of coefficients in the second parameter direction, the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the second parameter direction
 - the surface coefficients
 
-The surface coefficients are given continuously and the 1. parameter direction
-runs fastest. The sequence is
-$ (x_{(1,1)}, y_{(1,1)}, z_{(1,1)}), (x_{(2,1)}, y_{(2,1)}, z_{(2,1)}),
-\ldots, (x_{(n,1)}, y_{(n,1)}, z_{(n,1)}), (x_{(1,2)}, y_{(1,2)}, z_{(1,2)}),
-\ldots, (x_{(n,2)}, y_{(n,2)}, z_{(n,2)}), \ldots, (x_{(1,m)}, y_{(1,m)}, z_{(1,m)}),
-\ldots,  (x_{(n,m)}, y_{(n,m)}, z_{(n,m)}) $. Here $n$ is the number of 
-coefficients in the 1. parameter direction, and $m$ is the number of coefficients
-in the 2. parameter direction. The weights are multiplied with the coefficients
-similarily to the case for the spline curve and is given as an extra entity for
-each coefficient, again similar to the curve case.
+The surface coefficients are provided in a sequence, row-wise and from top to bottom,
+$$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
+$$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
+$$...,$$
+$$(x_{1,m}, y_{1,m}, z_{1,m}), (x_{2,m}, y_{2,m}, z_{2,m}), ..., $x_{n,m}, y_{n,m}, z_{n,m}).$$
+Here $n$ is the number of coefficients in the first parameter direction, and $m$ is the number of coefficients in the second parameter direction.
 
+As for the spline curve, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
+
+#### Example of a spline surface
 A simple non-rational, bilinear surface with no inner knots is represented as:
 ```
 200 1 0 0 
