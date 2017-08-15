@@ -5,6 +5,7 @@ For the geometric entities in GoTools with read and write functionality in the G
 Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity. Values on the same line are separated by a blank space.
 
 ## Entity codes and geometric entities
+### Curves
 * 100: [`SplineCurve`](#splinecurve)
 * 110: [`CurveOnSurface`](#curveonsurface)
 * 120: [`Line`](#line)
@@ -13,6 +14,8 @@ Each geometric entity is represented by an [entity code](#entity-codes-and-geome
 * 150: [`BoundedCurve`](#boundedcurve)
 * 160: [`Hyperbola`](#hyperbola)
 * 170: [`Parabola`](#parabola)
+
+### Surfaces
 * 200: [`SplineSurface`](#splinesurface)
 * 210: [`BoundedSurface`](#boundedsurface)
 * 211: [`SurfaceOnVolume`](#surfaceonvolume)
@@ -28,6 +31,8 @@ Each geometric entity is represented by an [entity code](#entity-codes-and-geome
 * 292: [`Disc`](#disc)
 * 293: [`LRSplineSurface`](#lrsplinesurface)
 * 294: [`TSplineSurface`](#tsplinesurface)
+
+### Miscellaneous
 * 300: [`Go3dsObject`](#go3dsobject)
 * 310: [`GoHeTriang`](#gohetriang)
 * 320: [`GoSdTriang`](#gosdtriang)
@@ -39,6 +44,8 @@ Each geometric entity is represented by an [entity code](#entity-codes-and-geome
 * 410: [`LineCloud`](#linecloud)
 * 500: [`GoTriangleSets`](#gotrianglesets)
 * 510: [`RectGrid`](#rectgrid)
+
+### Volumes
 * 700: [`SplineVolume`](#splinevolume)
 * 720: [`Parallelepiped`](#parallelepiped)
 * 721: [`SphereVolume`](#spherevolume)
