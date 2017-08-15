@@ -2,7 +2,7 @@
 
 For the geometric entities in GoTools with read and write functionality in the GoTools file format, this page describes the form this file format takes. Note that the GoTools file format is a simple format that does not support pointers. Thus, duplication of information may occur.
 
-Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity.
+Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity. Values on the same line are separated by a blank space.
 
 ## Entity codes and geometric entities
 100. [`SplineCurve`](#splinecurve)
@@ -52,7 +52,7 @@ The format of the header is as follows:
 * _class type_. The entity code given in the list above.
 * _major version_. Always 1.
 * _minor version_. Always 0.
-* _auxiliary data_. 0 if the default colour is chosen, 4 if the  rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
+* _auxiliary data_. 0 if the default colour is chosen, 4 if the rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
 
 ## The object body
 ### SplineCurve
@@ -64,7 +64,7 @@ The object body of `SplineCurve` takes the following format:
 
 The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i)$, with $i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $(x_i h_i, y_i h_i, z_i h_i, h_i)$, with $i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, $y$ and $z$-value.
 
-#### Example
+#### Example of a spline curve
 Including the header, a linear non-rational spline curve in the parameter interval $[0,1]$ with no inner knots is specified by:
 ```
 100 1 0 0 
@@ -83,7 +83,7 @@ The object body of [`CurveOnSurface`](http://www.sintef.no/globalassets/upload/i
 
 Either the parameter curve, the space curve or both are given. Information regarding constant parameter information for the curve on the surface is not covered by the file format.
 
-Note that `CurveOnSurface` also contains information about a `ParamSurface`. Thus, the g2-representation of `CurveOnSurface` is not stand alone. It needs to be combined with a \ref g2_sec_boundedSurface. That section gives an example of how the CurveOnSurface entity is used in this context.
+Note that `CurveOnSurface` also contains information about a `ParamSurface`. Thus, the g2-representation of `CurveOnSurface` is not stand alone. It needs to be combined with [`BoundedSurface`](#boundedsurface); see the example in this section of how `CurveOnSurface` is used in this context.
 
 ### Line
 The object body of `Line` takes the following format:
@@ -99,13 +99,12 @@ The object body of `Circle` takes the following format:
 - the radius of the circle
 - the centre of the circle
 - the normal of the plane in which the circle lies
-- the vector from the centre of the circle towards the "x-axis" - the
-start point of the default parametrization of the circle
-- the start and end parameters
+- the vector from the centre of the circle towards the "x-axis" --- the start point of the default parametrization of the circle
+- the start and end parameters 
 
 The circle has a default implicit parametrization from 0 to $2\pi$.
 
-#### Example
+#### Example of a circle
 ```
 130 1 0 0
 dim
@@ -116,32 +115,26 @@ v_x v_y v_z
 ```
 
 ### Ellipse
-The \beginlink \link Go::Ellipse ellipse \endlink is given by:
+The object body of `Ellipse` takes the following format:
 - the dimension of the geometry space
 - the major radius of the ellipse
 - the minor radius of the ellipse
 - the centre of the ellipse
 - the normal of the plane in which the ellipse lies
-- the vector from the centre of the ellipse towards the "x-axis" - the
-start point of the default parametrization
-
-The entity enumeration for an ellipse is 130.
+- the vector from the centre of the ellipse towards the "x-axis" --- the start point of the default parametrization
 
 ### BoundedCurve
-A \beginlink \link Go::BoundedCurve bounded curve\endlink are expected to be bounded 
-both parametrically and geometrically. Thus, a parameter on whether or not 
-the limitation in the
-parameter space or in geometry space is preffered is included in the format. The
-format is:
-* Whether the limitation in the parameter space is the master (1 if true)
+A `BoundedCurve` is expected to be bounded both parametrically and geometrically. Thus, a flag describing whether or not 
+the restriction in the parameter space or in geometry space is preferred is included in the format.
+
+The object body takes the following format:
+* Whether the restriction in the parameter space is the master (1 if true)
 * The start parameter of the bounded curve, the end parameter of the bounded curve
 * The start point of the bounded curve in geometry space
 * The end point of the bounded curve in geometry space
 * The underlying curve described according to its entity type
 
-All the information listed above is expected to be given in a g2-file. The 
-corresponding entity enumeration is 150.
-
+#### Example of a bounded curve
 A bounded line from the point (0,0,0) to (1,0,0) where the position in space
 is the master regarding the bounding points is expressed as
 ```
