@@ -436,7 +436,7 @@ The `SplineVolume` entity is placed in the module `trivariate`, and its object b
 - the knot vector in the third parameter direction
 - the volume coefficients
 
-The surface coefficients are provided in a sequence, unfolding the tensor in the successive parameter directions, i.e.,
+The volume coefficients are provided in a sequence, unfolding the tensor in the successive parameter directions, i.e.,
 $$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}),$$
 $$ ...,$$
 $$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),$$
@@ -447,7 +447,6 @@ $$(x_{1,m,p}, y_{1,m,p}, z_{1,m,p}),  ..., (x_{n,m,p}, y_{n,m,p}, z_{n,m,p}).$$
 Here $n$ is the number of coefficients in the first parameter direction, $m$ is the number of coefficients in the second parameter direction, and $p$ is the number of coefficients in the third parameter direction.
 
 As for spline curves and spline surfaces, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
-
 
 #### Example of a spline volume
 A simple non-rational, trilinear volume with no inner knots is represented as:
@@ -471,9 +470,8 @@ A simple non-rational, trilinear volume with no inner knots is represented as:
 ```
 
 ### Parallelepiped
-\beginlink \link Go::Parallelepiped Parallelepiped\endlink has enumeration 720 and
-the following g2-format:
-- Dimension of geometry space
+The object body of a `Parallelepiped` takes the following format:
+- Dimension of the geometry space
 - Lower right corner
 - Unit vector in geometry space representing the first parameter direction
 - Length of parallelepiped in the first direction
@@ -483,9 +481,8 @@ the following g2-format:
 - Length of parallelepiped in the third direction
 
 ### SphereVolume
-\beginlink \link Go::SphereVolume SphereVolume\endlink has enumeration 721 and
-the following g2-format:
-- Dimension of geometry space
+The object body of a `SphereVolume` takes the following format:
+- Dimension of the geometry space
 - Sphere radius
 - Centre of sphere
 - Axis of sphere, i.e., the vector along which the degeneracies of a NURBS
@@ -494,57 +491,40 @@ representation of the sphere will lie
 parametrization
 
 ### CylinderVolume
-\beginlink \link Go::CylinderVolume CylinderVolume\endlink has enumeration 722 and
-the following g2-format:
-- Dimension of geometry space
+The object body of a `CylinderVolume` takes the following format:
+- Dimension of the geometry space
 - Cylinder centre
 - Cylinder axis
-- Vector from the centre to the outer surface giving input to the 
-parametrization of the cylinder
-- Minium cylinder radius. If this number is larger than 0, the cylinder will
-have a hole along the axis
+- Vector from the centre to the outer surface giving input to the parametrization of the cylinder
+- Minimum cylinder radius. If this number is larger than 0, the cylinder will have a hole along the axis
 - Maximum radius, the radius of the outer cylinder surface
-- Minimum hight, =1: the cylinder is infinite, =0: the cylinder is finite and the
-distance from the centre to the bottom of the cylinder folllows (positive or
-negative number)
-- Maximum hight, =1: the cylinder is infinite, =0: the cylinder is finite and the
-total hight of the cylinder follows
-- Whether a NURBS representation should have a degeneracy in the centre (=1) or
-have degenerate corners (=0)
-- The angles giving the four degeneracy points at the boundary. Not used if the
-flag for centre degeneracy is false.
+- Minimum height, =1: the cylinder is infinite, =0: the cylinder is finite and the distance from the centre to the bottom of the cylinder folllows (positive or negative number)
+- Maximum height, =1: the cylinder is infinite, =0: the cylinder is finite and the total height of the cylinder follows
+- Whether a NURBS representation should have a degeneracy in the centre (=1) or have degenerate corners (=0)
+- The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
 
 ### ConeVolume
-\beginlink \link Go::ConeVolume ConeVolume\endlink has enumeration 723 and
-the following g2-format:
-- Dimension of geometry space
+The object body of a `ConeVolume` takes the following format:
+- Dimension of the geometry space
 - Radius of the cone at the centre
 - A point at the cone axis (the centre)
 - Cone axis
-- The vector from the cone axis towards the boundary surface of the cone giving the
-start point of the cone parametrization
+- The vector from the cone axis towards the boundary surface of the cone, giving the start point of the cone parametrization
 - The opening angle of the cone
-- Minimum hight the distance from the centre to the smallest end disc of the cone
-(positive or negative number)
-- Maximum hight, =1: the cone is infinite, =0: the cone is finite and the cone
-hight follows
-- Whether a NURBS representation should have a degeneracy in the centre (=1) or
-have degenerate corners (=0)
-- The angles giving the four degeneracy points at the boundary. Not used if the
-flag for centre degeneracy is false.
+- Minimum height, the distance from the centre to the smallest end disc of the cone (positive or negative number)
+- Maximum height, =1: the cone is infinite, =0: the cone is finite and the cone height follows
+- Whether a NURBS representation should have a degeneracy in the centre (=1) or have degenerate corners (=0)
+- The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
 
 ### TorusVolume
-\beginlink \link Go::TorusVolume TorusVolume\endlink has enumeration 724 and
-the following g2-format:
-- Dimension of geometry space
+The object body of a `TorusVolume` takes the following format:
+- Dimension of the geometry space
 - The torus centre
-- The normal to the plane through the big circle of the torus
+- The normal to the plane through the large circle of the torus
 - A vector from the torus centre to the torus surface giving the parametrization
 - The major radius
 - The minor radius
 - Angle of revolution for the small circle
 - Angle of revolution for the large circle
-- Whether a NURBS representation should have a degeneracy in the centre (=1) or
-have degenerate corners (=0)
-- The angles giving the four degeneracy points at the boundary. Not used if the
-flag for centre degeneracy is false.
+- Whether a NURBS representation should have a degeneracy in the centre (=1) or have degenerate corners (=0)
+- The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
