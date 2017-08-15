@@ -62,10 +62,10 @@ The object body of `SplineCurve` takes the following format:
 * the knot vector; multiple knots are represented by giving the knot value several times
 * the curve coefficients
 
-The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i), i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $ (x_i h_i, y_i h_i, z_i h_i, h_i), i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, 
-$y$ and $x$-value.
+The curve coefficients are given continuously, normally divided by a carriage return for each coefficient. The sequence is, in the non-rational case, $(x_i, y_i, z_i)$, with $i=1, \ldots n$, where $n$ is the number of coefficients. In the rational case, the coefficients are given as $(x_i h_i, y_i h_i, z_i h_i, h_i)$, with $i=1, \ldots n $. Here $h_i$ is the weight associated the current coefficient. Note that the coefficients are represented by the weight multiplied with the $x$, $y$ and $z$-value.
 
-A linear non-rational spline curve with no inner knots in the parameter interval $[0,1]$ is including the header given as:
+#### Example
+Including the header, a linear non-rational spline curve in the parameter interval $[0,1]$ with no inner knots is specified by:
 ```
 100 1 0 0 
 3 0
@@ -77,36 +77,24 @@ A linear non-rational spline curve with no inner knots in the parameter interval
 
 ### CurveOnSurface
 The object body of [`CurveOnSurface`](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/class_go_1_1_curve_on_surface.html) takes the following format:
-- whether or not the parameter space curve is the master information (1=parameter
-curve is master, 0=space curve is master), the entity type of the parameter curve
-(0 if no such curve exists), the entity type of the space curve (0 if no such
-curve exists)
-- the description of the parameter curve according to the rules for that curve
-type
+- whether or not the parameter space curve is the master information (1=parameter curve is master, 0=space curve is master), the entity type of the parameter curve (0 if no such curve exists), the entity type of the space curve (0 if no such curve exists)
+- the description of the parameter curve according to the rules for that curve type
 - the description of the space curve according to the rules for that curve type
 
-Either the parameter curve, the space curve or both are given. Information
-regarding constant parameter information for the curve on surface is not covered
-by the file format.
+Either the parameter curve, the space curve or both are given. Information regarding constant parameter information for the curve on the surface is not covered by the file format.
 
-Note that the CurveOnSurface entity does also contain information about a 
-\beginlink \link Go::ParamSurface ParamSurface\endlink. Thus, the g2-representation
-of a CurveOnSurface is not stand alone. It needs to be combined with a \ref g2_sec_boundedSurface. That section gives an example of how the CurveOnSurface entity is used
-in this context.
+Note that `CurveOnSurface` also contains information about a `ParamSurface`. Thus, the g2-representation of `CurveOnSurface` is not stand alone. It needs to be combined with a \ref g2_sec_boundedSurface. That section gives an example of how the CurveOnSurface entity is used in this context.
 
 ### Line
-The \beginlink \link Go::Line line \endlink is given by the following 
-information:
+The object body of `Line` takes the following format:
 - the dimension of the geometry space
 - a point on the line 
 - the direction of the line
 - a flag, 0 or 1, for unbounded or bounded
 - if the line is bounded, the start and end parameters
 
-The entity enumeration for a line is 120.
-
 ### Circle
-The \beginlink \link Go::Circle circle\endlink is given by:
+The object body of `Circle` takes the following format:
 - the dimension of the geometry space
 - the radius of the circle
 - the centre of the circle
@@ -115,11 +103,9 @@ The \beginlink \link Go::Circle circle\endlink is given by:
 start point of the default parametrization of the circle
 - the start and end parameters
 
-The circle has a default implicit parametrization from 0 to $ 2 \pi $.
+The circle has a default implicit parametrization from 0 to $2\pi$.
 
-The entity enumeration for a circle is 130.
-
-Example:
+#### Example
 ```
 130 1 0 0
 dim
