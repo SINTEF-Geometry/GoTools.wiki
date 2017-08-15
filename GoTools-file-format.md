@@ -176,10 +176,12 @@ The object body of a `SplineSurface` takes the following format:
 - the surface coefficients
 
 The surface coefficients are provided in a sequence, row-wise and from top to bottom,
+
 $$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
 $$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
 $$...,$$
 $$(x_{1,m}, y_{1,m}, z_{1,m}), (x_{2,m}, y_{2,m}, z_{2,m}), ..., (x_{n,m}, y_{n,m}, z_{n,m}).$$
+
 Here $n$ is the number of coefficients in the first parameter direction, and $m$ is the number of coefficients in the second parameter direction.
 
 As for the spline curve, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
