@@ -203,7 +203,7 @@ A simple non-rational, bilinear surface with no inner knots is represented as:
 
 ### BoundedSurface
 A `BoundedSurface` consists of an underlying rectangular parametric surface and one or more trimming loops. The object body takes the following format:
-* The underlying surface represented according to its type
+* The entity code of the underlying surface
 * The number of trimming loops
 * For each trimming loop
   1. The number of curves in the current trimming loop
@@ -260,19 +260,17 @@ In this case the two first trimming curves are linear spline curves while the la
 ### CompositeSurface
 
 ### Plane
-A \beginlink \link Go::Plane Plane\endlink has entity enumeration 250 and the body
-related to the g2-formation contains:
+The object body of a `Plane` takes the following format:
 - The dimension of the geometry space
 - A point in the plane
 - The normal of the plane
 - One vector in the set of vectors spanning the plane
 - A flag, 0 or 1, for unbounded or bounded
-- If the plane is bounded, the four bounds: <em>umin, umax, vmin, vmax</em>
-- A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
-directions are swapped.
+- If the plane is bounded, the four bounds `umin`, `umax`, `vmin`, `vmax` describing a bounding box in the parameter domain
+- A flag, 0 or 1, indicating whether or not the `u`- and `v`-parameter directions are swapped.
 
-The plane used as an underlying surface in the previous example has
-the format:
+#### Example of a plane
+The plane used as the underlying surface in [the previous example](#example-of-a-bounded-surface) has the format:
 ```
 250 1 0 0
 3
@@ -285,38 +283,30 @@ the format:
 0
 ```
 
-
 ### Cylinder
-A \beginlink \link Go::Cylinder Cylinder\endlink has entity enumeration 260 and the body
-related to the g2-formation contains:
+The object body of a `Cylinder` takes the following format:
 - The dimension of the geometry space
 - The cylinder radius
 - A point on the cylinder axis
 - The cylinder axis
-- The vector from the cylinder axis towards the cylinder surface giving the
-start point of the default parametrization
+- The vector from the cylinder axis towards the cylinder surface giving the start point of the default parametrization
 - A flag, 0 or 1, for unbounded or bounded in the linear direction
-- If unbounded, the bounding parameters: <em>umin, umax</em>
-- If bounded, the bounding parameters: <em>umin, umax, vmin, vmax</em>
-- A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
-directions are swapped
+- If unbounded, the bounding parameters: `umin`, `umax`
+- If bounded, the bounding parameters: `umin`, `umax`, `vmin`, `vmax`
+- A flag, 0 or 1, indicating whether or not the `u`- and `v`-parameter directions are swapped
 
 ### Sphere
-A \beginlink \link Go::Sphere Sphere\endlink has entity enumeration 270 and the body
-related to the g2-formation contains:
+The object body of a `Sphere` takes the following format:
 - The dimension of the geometry space
 - The radius of the sphere
 - The centre of the sphere
-- The axis on which the degeneracies of a NURBS representation of the sphere will 
-lie, i.e., the sphere axis
-- The vector from the sphere axis towards the sphere surface giving the
-start point of the default parametrization
-- The bounding parameters: <em>umin, umax, vmin, vmax</em>
-- A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
-directions are swapped
+- The axis on which the degeneracies of a NURBS representation of the sphere will lie, i.e., the sphere axis
+- The vector from the sphere axis towards the sphere surface giving the start point of the default parametrization
+- The bounding parameters: `umin`, `umax`, `vmin`, `vmax`
+- A flag, 0 or 1, indicating whether or not the `u`- and `v`-parameter directions are swapped
 
-A sphere with centre in (1.5, 0, 0) and radius 1.5
-represented in the g2-format is
+#### Example of a sphere
+A sphere with centre (1.5, 0, 0) and radius 1.5 is represented in the g2-format as
 ```
 270 1 0 0
 3
@@ -330,48 +320,40 @@ represented in the g2-format is
 ```
 
 ### Cone
-A \beginlink \link Go::Cone Cone\endlink has entity enumeration 280 and the body
-related to the g2-formation contains:
+The object body of a `Cone` takes the following format:
 - The dimension of the geometry space
 - The cone radius at the position of the point on the cone axis
 - A point on the cone axis
 - The cone axis
-- The vector from the cone axis towards the cone surface giving the
-start point of the default parametrization
+- The vector from the cone axis towards the cone surface giving the start point of the default parametrization
 - The opening angle of the cone
 - A flag, 0 or 1, for unbounded or bounded in the linear direction
-- If unbounded, the bounding parameters: <em>umin, umax</em>
-- If bounded, the bounding parameters: <em>umin, umax, vmin, vmax</em>
-- A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
-directions are swapped
+- If unbounded, the bounding parameters: `umin`, `umax`
+- If bounded, the bounding parameters: `umin`, `umax`, `vmin`, `vmax`
+- A flag, 0 or 1, indicating whether or not the `u`- and `v`-parameter directions are swapped
 
 ### Torus
-A \beginlink \link Go::Torus Torus\endlink has entity enumeration 290 and the body
-related to the g2-formation contains:
+The object body of a `Torus` takes the following format:
 - The dimension of the geometry space
 - The major radius of the torus
 - The minor radius of the torus
 - The torus centre
 - The mid axis of the torus
-- The vector from the torus centre to the torus surface giving the startpoint of
-the default parametrization
-- Select outer (1=yes, 0=no): Defines the parameter domain of the torus in degenerate
-cases.
+- The vector from the torus centre to the torus surface giving the start point of the default parametrization
+- Select outer (1=yes, 0=no): Defines the parameter domain of the torus in degenerate cases.
 - A flag, 0 or 1, for unbounded or bounded in the linear direction
-- If unbounded, the bounding parameters: <em>umin, umax</em>
-- If bounded, the bounding parameters: <em>umin, umax, vmin, vmax</em>
-- A flag, 0 or 1, indicating whether or not the \a u and \a v parameter
-directions are swapped
+- If unbounded, the bounding parameters: `umin`, `umax`
+- If bounded, the bounding parameters: `umin`, `umax`, `vmin`, `vmax`
+- A flag, 0 or 1, indicating whether or not the `u`- and `v`-parameter directions are swapped
 
 ### SurfaceOfRevolution
-A \beginlink \link Go::SurfaceOfRevolution SurfaceOfRevolution\endlink has entity 
-enumeration 291 and the body contains:
+The object body of a `SurfaceOfRevolution` takes the following format:
 - The dimension of the geometry space
-- A point of the axis of revolution
+- A point on the axis of revolution
 - The direction of the axis of revolution
-- The \em body of the <em> spline curve </em> to rotate around this axis
+- The _body_ of the _spline curve_ to rotate around this axis
 
-A surface of revolution is
+#### Example of a surface of revolution
 ```
 291 1 0 0
 3
@@ -386,18 +368,14 @@ A surface of revolution is
 ```
 
 ### Disc
-The entity number for \beginlink \link Go::Disc Disc\endlink is 292. The g2 body
-contains:
+The object body of a `Disc` takes the following format:
 - The dimension of the geometry space
 - The centre of the disc
 - The disc radius
 - The normal to the disc surface
-- A vector from the disc centre to the disc boundary to give a start point
-for the parametrization
-- Whether a NURBS representation should have a degeneracy in the centre (=1) or
-have degenerate corners (=0)
-- The angles giving the four degeneracy points at the boundary. Not used if the
-flag for centre degeneracy is false.
+- A vector from the disc centre to the disc boundary to give a start point for the parametrization
+- Whether a NURBS representation should have a degeneracy in the centre (=1) or have degenerate corners (=0)
+- The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
 
 ### LRSplineSurface
 ### TSplineSurface
@@ -410,13 +388,14 @@ flag for centre degeneracy is false.
 ### GoVrmlGeometry
 
 ### PointCloud
-A \beginlink \link Go::PointCloud PointCloud\endlink has enumeration 400. It has the
-following body:
+The object body of a `PointCloud` takes the following format:
 - Number of points
-- The coordinates of each point. The points are given one by one.
+- The coordinates of each point.
 
-The dimension of a point in a point cloud is 3 by default. An example of
-a point cloud with 3 points is
+The points are given one by one, and the dimension of a point in a point cloud is 3 by default.
+
+#### Example of a point cloud
+An example of a point cloud with 3 points is:
 ```
 400 1 0 0
 3
@@ -426,14 +405,15 @@ a point cloud with 3 points is
 ```
 
 ### LineCloud
-A \beginlink \link Go::LineCloud LineCloud\endlink has enumeration 410. It has the
-following body:
+The object body of a `LineCloud` takes the following format:
 - Number of line segments
 - The coordinates of the endpoints of each line segments. 
 The lines are given one by one.
 
-The dimension of a line in a line cloud is 3 by default. A line cloud
-with 3 lines follow:
+The dimension of a line in a line cloud is 3 by default.
+
+#### Example of a line cloud
+The following is an example of a line cloud with 3 lines:
 ```
 410 1 0 0
 3
