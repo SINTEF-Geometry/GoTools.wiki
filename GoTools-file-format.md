@@ -179,7 +179,7 @@ The surface coefficients are provided in a sequence, row-wise and from top to bo
 $$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
 $$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
 $$...,$$
-$$(x_{1,m}, y_{1,m}, z_{1,m}), (x_{2,m}, y_{2,m}, z_{2,m}), ..., $x_{n,m}, y_{n,m}, z_{n,m}).$$
+$$(x_{1,m}, y_{1,m}, z_{1,m}), (x_{2,m}, y_{2,m}, z_{2,m}), ..., (x_{n,m}, y_{n,m}, z_{n,m}).$$
 Here $n$ is the number of coefficients in the first parameter direction, and $m$ is the number of coefficients in the second parameter direction.
 
 As for the spline curve, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
@@ -200,32 +200,18 @@ A simple non-rational, bilinear surface with no inner knots is represented as:
 ```
 
 ### BoundedSurface
-\beginlink \link Go::BoundedSurface BoundedSurface\endlink has entity enumeration 210.
-A bounded surface consists of an underlying rectangular parametric surface and one
-or more trimming loops. The file format body consists of the following information:
-<ul>
-<li> The underlying surface represented according to its type
-<li> The number of trimming loops
-<li> For each trimming loop
-<ol>
-<li> The number of curves in the current trimming loop
-<li> The tolerance within which the loop is found to be continuous
-<li> The curves in the trimming loop, one by one
-</ol>
-</ul>
-The trimming curves are of type \beginlink \link Go::ParamCurve ParamCurve\endlink, 
-but it most cases they will be represented as \ref g2_sec_curveOnSurface.
+A `BoundedSurface` consists of an underlying rectangular parametric surface and one or more trimming loops. The object body takes the following format:
+* The underlying surface represented according to its type
+* The number of trimming loops
+* For each trimming loop
+  1. The number of curves in the current trimming loop
+  2. The tolerance within which the loop is found to be continuous
+  3. The curves in the trimming loop, one by one
 
-The following example illustrates the format a bounded surface. The underlying
-surface is a plane as can be seen from the entity number in line two.
-The 3 curves in the trimming loop are all of type CurveOnSurface. Note that
-the entity number of CurveOnSurface does not appear. The space curve
-corresponding to the curve on surface is the master, and the only curve
-describing the trimming curve. This is given by the line <em> 0 0 100 </em> 
-which occur for every curve and is to be interpreted: <em> the space curve is 
-the master, the parameter curve does not exist, the space curve is a 
-spline curve </em>. Following this line is the body of a spline curve in the
-g2-format.
+The trimming curves are of type `ParamCurve`, but in most cases they will be represented as a `CurveOnSurface`.
+
+#### Example of a bounded surface
+The following example illustrates the format of a `BoundedSurface`. The underlying surface is a `Plane`, as can be seen from the entity number 250 on line two. The 3 curves in the trimming loop are all of type `CurveOnSurface`. Note that the entity number of `CurveOnSurface` does not appear. The space curve corresponding to the `CurveOnSurface` is the master, and the only curve describing the trimming curve. This is given by the line `0 0 100`, which occurs for every curve and should be interpreted as: _the space curve is the master, the parameter curve does not exist, the space curve is a spline curve_. Following this line is the body of a spline curve in the g2-format.
 ```
 210 1 0 0
 250 
@@ -264,9 +250,7 @@ g2-format.
 -2 1 0
 -1 0 0
 ```
-In this case the two first trimming curves are linear spline curves while
-the last one is of order 3 (degree 2) and has one inner knot. All the curves
-are non-rational.
+In this case the two first trimming curves are linear spline curves while the last one is of order 3 (degree 2) and has one inner knot. All the curves are non-rational.
 
 ### SurfaceOnVolume
 ### GoBaryPolSurface
