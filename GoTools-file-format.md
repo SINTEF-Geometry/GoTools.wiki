@@ -2,7 +2,7 @@
 
 For the geometric entities in GoTools with read and write functionality in the GoTools file format, this page describes the form this file format takes. Note that the GoTools file format is a simple format that does not support pointers. Thus, duplication of information may occur.
 
-Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity. Values on the same line are separated by a blank space.
+Each geometric entity is represented by an [entity code](#entity-codes-and-geometric-entities), as listed below. The file splits into an [object header](#the-object-header) that takes the same form for all geometric entities, and an [object body](#the-object-body) that has a specific form for each geometric entitity. Values on the same line are separated by a blank space. It is not possible to write comments in g2-files.
 
 ## Entity codes and geometric entities
 ### Curves
@@ -32,7 +32,7 @@ Each geometric entity is represented by an [entity code](#entity-codes-and-geome
 * 293: [`LRSplineSurface`](#lrsplinesurface)
 * 294: [`TSplineSurface`](#tsplinesurface)
 
-### Miscellaneous
+### Discrete and miscellaneous
 * 300: [`Go3dsObject`](#go3dsobject)
 * 310: [`GoHeTriang`](#gohetriang)
 * 320: [`GoSdTriang`](#gosdtriang)
