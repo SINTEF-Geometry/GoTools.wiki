@@ -184,7 +184,7 @@ $$(x_{1,m}, y_{1,m}, z_{1,m}), (x_{2,m}, y_{2,m}, z_{2,m}), ..., (x_{n,m}, y_{n,
 
 Here $n$ is the number of coefficients in the first parameter direction, and $m$ is the number of coefficients in the second parameter direction.
 
-As for the spline curve, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
+As for spline curves, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
 
 #### Example of a spline surface
 A simple non-rational, bilinear surface with no inner knots is represented as:
@@ -426,38 +426,26 @@ The following is an example of a line cloud with 3 lines:
 ### RectGrid
 
 ### SplineVolume
-The entity enumeration for a \beginlink \link Go::SplineVolume spline volume \endlink
-is 700. The spline volume entity is placed in the module trivariate.
-The body of a spline volume is as follows:
-- dimension of geometry space, whether or not the volume is rational: 1=rational,
-0=non-rational
-- the number of coefficients in the first parameter direction, 
-the polynomial order in this direction (i.e., degree+1)
-- the knot vector in the first parameter direction, 
-multiple knots are represented by giving the knot value several times
-- the number of coefficients in the second parameter direction, 
-the polynomial order in this direction (i.e., degree+1)
+The `SplineVolume` entity is placed in the module `trivariate`, and its object body takes the following format:
+- dimension of the geometry space, whether or not the volume is rational: 1=rational, 0=non-rational
+- the number of coefficients in the first parameter direction,  the polynomial order in this direction (i.e., degree+1)
+- the knot vector in the first parameter direction, multiple knots are represented by repeating the knot values
+- the number of coefficients in the second parameter direction, the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the second parameter direction
-- the number of coefficients in the third parameter direction, 
-the polynomial order in this direction (i.e., degree+1)
+- the number of coefficients in the third parameter direction, the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the third parameter direction
 - the volume coefficients
 
-The volume coefficients are given continuously and the 1. parameter direction
-runs fastest, the 2. parameter direction is next and the 3. parameter
-direction is the most slow. For a non-rational spline volume in the 3-dimensional space, the sequence is
-$ (x_{(1,1,1)}, y_{(1,1,1)}, z_{(1,1,1)}), (x_{(2,1,1)}, y_{(2,1,1)}, z_{(2,1,1)}),
-\ldots, (x_{(n,1,1)}, y_{(n,1,1)}, z_{(n,1,1)}), 
-(x_{(1,2,1)}, y_{(1,2),1}, z_{(1,2,1)}),
-\ldots, (x_{(n,m,1)}, y_{(n,m,1)}, z_{(n,m,1)}), \ldots, 
-\ldots,  (x_{(n,m,p)}, y_{(n,m,p)}, z_{(n,m,p)}) $. Here $n$ is the number of 
-coefficients in the 1. parameter direction, $m$ is the number of coefficients
-in the 2. parameter direction and $p$ is the number of coefficients
-in the 3. parameter direction. The weights are multiplied with the coefficients
-similarily to the case for the spline curve and the spline surface
-and is given as an extra entity for
-each coefficient, again similar to the curve and surface case.
+The surface coefficients are provided in a sequence, unfolding the tensor in the successive parameter directions, i.e.,
+$$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}), ..., ..., (x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),$$
+$$...,$$$
+$$(x_{1,1,p}, y_{1,1,p}, z_{1,1,p}),  ..., (x_{n,1,p}, y_{n,1,p}, z_{n,1,p}), ..., ..., (x_{1,m,p}, y_{1,m,p}, z_{1,m,p}),  ..., (x_{n,m,p}, y_{n,m,p}, z_{n,m,p}).$$
+Here $n$ is the number of coefficients in the first parameter direction, $m$ is the number of coefficients in the second parameter direction, and $p$ is the number of coefficients in the third parameter direction.
 
+As for spline curves and spline surfaces, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
+
+
+#### Example of a spline volume
 A simple non-rational, trilinear volume with no inner knots is represented as:
 ```
 700 1 0 0 
