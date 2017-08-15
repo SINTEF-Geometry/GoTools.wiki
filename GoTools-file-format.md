@@ -54,6 +54,11 @@ The format of the header is as follows:
 * _minor version_. Always 0.
 * _auxiliary data_. 0 if the default colour is chosen, 4 if the rgb-colour code is chosen. In the latter case, the entity is followed by 4 integer digits between 0 and 255 giving the colours red, green, blue, and the alpha (blending) value.
 
+#### Example of an object header for a circle with default colour
+```
+130 1 0 0
+```
+
 ## The object body
 ### SplineCurve
 The object body of `SplineCurve` takes the following format:
@@ -135,8 +140,7 @@ The object body takes the following format:
 * The underlying curve described according to its entity type
 
 #### Example of a bounded curve
-A bounded line from the point (0,0,0) to (1,0,0) where the position in space
-is the master regarding the bounding points is expressed as
+We define a bounded line from the point (0,0,0) to (1,0,0), where the position in space is the master regarding the bounding points:
 ```
 150 1 0 0
 120 0 
@@ -149,24 +153,18 @@ is the master regarding the bounding points is expressed as
 0 0 0
 1 0 0
 ```
-120 is the entity number for a line and the dimension of the geometry
-space is 3.
+Here 120 denotes the entity number for a line and the dimension of the geometry space is 3.
 
 ### Hyperbola
 
 ### Parabola
 
 ### SplineSurface
-The entity enumeration for a \beginlink \link Go::SplineSurface spline surface \endlink
-is 200. The body of a spline surface is as follows:
-- dimension of geometry space, whether or not the surface is rational: 1=rational,
-0=non-rational
-- the number of coefficients in the first parameter direction, 
-the polynomial order in this direction (i.e., degree+1)
-- the knot vector in the first parameter direction, 
-multiple knots are represented by giving the knot value several times
-- the number of coefficients in the second parameter direction, 
-the polynomial order in this direction (i.e., degree+1)
+The object body of a `SplineSurface` takes the following format:
+- dimension of geometry space, whether or not the surface is rational: 1=rational, 0=non-rational
+- the number of coefficients in the first parameter direction, the polynomial order in this direction (i.e., degree+1)
+- the knot vector in the first parameter direction, multiple knots are represented by giving the knot value several times
+- the number of coefficients in the second parameter direction, the polynomial order in this direction (i.e., degree+1)
 - the knot vector in the second parameter direction
 - the surface coefficients
 
