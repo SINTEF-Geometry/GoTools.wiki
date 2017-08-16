@@ -60,11 +60,10 @@ Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w_h,w_{h+
 ## NURBS volumes
 A NURBS (Non-Uniform Rational B-Spline) volume is a generalization of a B-spline volume,
 
-$$ {\bf V}(u,v,w) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} 
-h_{i,j,r} {\bf p}_{i,j,r} 
-	    B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  B_{r,k_3,{\bf w}}(w)  \over
-             \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r}
-	         B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)B_{r,k_3,{\bf w}}(w)}. $$
+$$ {\bf V}(u,v,w) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r} {\bf p}_{i,j,r} 
+B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  B_{r,k_3,{\bf w}}(w)  over
+\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r}
+B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)B_{r,k_3,{\bf w}}(w)}. $$
 
 In addition to the data of a B-spline surface, the NURBS volume has weights $h_{i,j,r}$. NURBS volumes can be used to exactly represent volumes that have common rational surfaces such as spheres, cylinders, tori, and cones as boundary surfaces. A disadvantage is that NURBS volume depend nonlinearly on their weights, making some calculations less efficient.
 
