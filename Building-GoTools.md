@@ -20,14 +20,6 @@ $ sudo make install
 
 On Windows, add a new build folder somewhere. Start the CMake executable and fill in the paths to the source and build folders. When you run CMake, a Visual Studio project solution file will be generated in the build folder.
 
-# Dependencies
-GoTools depends on:
-* [SISL](http://www.sintef.no/projectweb/geometry-toolkits/sisl/): SINTEF's spline library, available with GPL license.
-* [TTL](http://www.sintef.no/Projectweb/Geometry-Toolkits/TTL): SINTEF's a generic triangulation library, available with GPL license.
-* [newmat](http://www.robertnz.net/): Robert Davies' library for matrix operations, available with a permissive license.
-
-For convenience, these libraries are included in the GPL version of GoTools.
-
 # Compilers
 
 The code uses certain features of the new C++ standard C++11, most notably the smart pointer `std::shared_ptr`. It has been tested on GCC 4.6.1 on Linux and Visual Studio 2010 on Windows.
