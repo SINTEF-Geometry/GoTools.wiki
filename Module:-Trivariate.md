@@ -59,8 +59,8 @@ Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w_h,w_{h+
 ## NURBS volumes
 A NURBS (Non-Uniform Rational B-Spline) volume is a generalization of a B-spline volume,
 
-$$ {\bf V}(u,v,w) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r} {\bf p}_{i,j,r} 
-B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  B_{r,k_3,{\bf w}}(w)  over
+$$ {\bf V}(u,v,w) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r} {\bf p}\_{i,j,r} 
+B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  B_{r,k_3,{\bf w}}(w)  \over
 \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r}
 B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)B_{r,k_3,{\bf w}}(w)}. $$
 
