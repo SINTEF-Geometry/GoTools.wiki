@@ -8,7 +8,7 @@ GoTools functionality is distributed across the following GoTools modules.
 * **gotools-core**. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
   * **[[geometry|Geometry]]**: Classes and functionality for representing, storing and manipulating parameterized geometrical objects.
   * **[[creators|Creators]]**: Functionality for generating curves and surfaces by approximation, blending, etc.
-  * **[[tesselator|Tesselator]]**: Functionality for making tesselations of geometry entities.
+  * **[[tesselator|Module: Tesselator]]**: Functionality for making tesselations of geometry entities.
   * **[[utils|Utils]]**: General, low-level functionality.
 * **compositemodel**. Representation, as one unit, of a surface set, including topological entities and operations on a set of surfaces.
 * **[[implicitization|Implicitization]]**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
