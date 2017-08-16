@@ -1,0 +1,50 @@
+This GoTools module consists of a set of tools to check the quality of CAD models.
+
+# Tolerances
+
+The tests make use of the tolerances associated with a surface model, i.e.,
+
+## `gap`
+CAD models are seen as continuous if they are continuous within this tolerance. If the distance between two points are less than this tolerance, they are viewed as identical. A reasonable tolerance is in the specter $[10^{-6}, 10^{-2}]$, but it depends on the expected quality of a model.
+
+## `neighbour`
+This tolerance is used in adjacency analysis and it represents the maximum distance between neighbouring surfaces or curves. If two curves or surfaces lie more distant than this tolerance, the entities are found not to be adjacent. The neighbour tolerance should be larger than the gap tolerance. If nothing specific is known, a factor of 10 makes sense, but if the gap tolerance is really small, a larger factor should be used. Surfaces that lie closer to each other than the neighbouring tolerance is found to be adjacent, but if the distance between the surfaces somewhere is larger than the gap tolerance, the surface set contains gaps. This is an error in the model.
+
+## `bend`
+If two surfaces meet along a common boundary and corresponding surface normals form an angle which is larger than this tolerance, it is assumed that there is an intended sharp edge between the surfaces. Similarly, if two curves in a composite curve meet with an angle larger than this tolerance, there is an intentional corner.
+
+## `kink`
+If two adjacent curves or surfaces meet with an angle less than this tolerance, they are seen as $G^1$ continuous. It the angle is larger than this tolerance, but less than the bend tolerance, the intended $G^1$ continuity is broken and it is an error in the model. The tolerance depends on the continuity requirements of the application. One suggestion is $10^{-2}$. The bend tolerance must be larger than the kink tolerance, for instance by a factor of 10. Both angular tolerances are given in radians. 
+
+# Tests
+The tests available quality tests are localized in the class `FaceSetQuality`, and they can be classified as follows:
+
+## Face continuity
+Checks for continuity between faces in a surface model. Positional and tangential discontinuities with respect to the gap and the kink tolerance, respective, are returned. Discontinuities larger than the neighbour tolerance or bend tolerance are assumed to be intentional, and thus no error is reported.
+
+## Edge continuity
+Checks for positional and tangential discontinuity between edges in the model. The same tolerances are used as for face continuity.
+
+## Accuracy of bounding entities
+Whether or not the distance between an edge and its associated face, a vertex and its associated edges and a vertex and its associated faces is less than the gap tolerance.
+
+## Acute angles
+Check for acute angles between adjacent faces or edges. The kink tolerance is applied.
+
+## Degeneracies
+Identify surfaces with boundary curves degenerating to a point and surfaces with degenerate corners. Identify vanishing surface normals and curve tangents, intersections between boundary loops belonging to a trimmed surface and self intersections of boundary loops. The gap tolerance is used in the intersection and self intersection tests while the neighbour and kink tolerance is used in degeneracy tests. The gap tolerance is used in tests for vanishing tangents and normals.
+
+## Small entities
+Identify small edges, small faces, sliver surfaces, and narrow regions in faces. The narrow region test relates to the neighbour tolerance while the other tests use specific tolerances.
+
+## Consistency of orientation
+Check for consistency in loops, i.e. the curves defining the loop are head to tail oriented, or in surface models. For closed face sets, all surface normals should point out of the model or into it, preferable out. Also open face sets should have consistent surface normal directions at face boundaries. However, the face orientation test is currently not up to date and the result can unfortunately not be trusted.
+
+## Identical entities
+Check for identity of vertices, and identical or embedded faces or edges. The neighbourhood tolerance is used.
+
+## Spline entity testing
+Check spline curves and surfaces for $G^1$ and $C^1$ discontinuities. The test is localized to knots of high multiplicity. The gap and the kink tolerances are used for these tests. Check also for spline entities with close, but not identical knots. Such entities can create problems for certain operations. A specific tolerance is used in this test.
+
+## Compute curvature information with respect to single entities
+The minimum curvature radius and curvature radii less than a given threshold can be obtained. The test is applied to all curve or surface entities in a model. 
