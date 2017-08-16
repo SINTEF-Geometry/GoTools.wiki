@@ -87,9 +87,8 @@ To a large extent, the functionality of a `SplineVolume` corresponds to the func
 - Check for periodicity and degeneracy
 
 ## Construction methods for a B-spline volume
-The following methods exist for construction of a `SplineVolume`. The corresponding GoTools class names are given in brackets.
-- Sweep a NURBS surface along a NURBS curve 
-(`SweepVolumeCreator`). 
+The following methods exist for construction of a `SplineVolume`. The corresponding GoTools class method names are given in brackets.
+- `SweepVolumeCreator::linearSwept` Sweep a NURBS surface along a NURBS curve.
 - Rotational sweep of a NURBS surface 
 (`SweepVolumeCreator`). 
 - Lofting to interpolate a number of NURBS surfaces 
