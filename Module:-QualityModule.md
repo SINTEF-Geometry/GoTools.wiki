@@ -1,14 +1,13 @@
-This GoTools module consists of a set of tools to check the quality of CAD models.
+The GoTools module `QualityModule` consists of a set of tools for checking the quality of CAD models.
 
 # Tolerances
-
 The tests make use of the tolerances associated with a surface model, i.e.,
 
 ## `gap`
-CAD models are seen as continuous if they are continuous within this tolerance. If the distance between two points are less than this tolerance, they are viewed as identical. A reasonable tolerance is in the specter $[10^{-6}, 10^{-2}]$, but it depends on the expected quality of a model.
+CAD models are seen as continuous if they are continuous within this tolerance. If the distance between two points is less than this tolerance, they are viewed as identical. A reasonable tolerance is in the range $[10^{-6}, 10^{-2}]$, but it depends on the expected quality of a model.
 
 ## `neighbour`
-This tolerance is used in adjacency analysis and it represents the maximum distance between neighbouring surfaces or curves. If two curves or surfaces lie more distant than this tolerance, the entities are found not to be adjacent. The neighbour tolerance should be larger than the gap tolerance. If nothing specific is known, a factor of 10 makes sense, but if the gap tolerance is really small, a larger factor should be used. Surfaces that lie closer to each other than the neighbouring tolerance is found to be adjacent, but if the distance between the surfaces somewhere is larger than the gap tolerance, the surface set contains gaps. This is an error in the model.
+This tolerance is used in adjacency analysis and it represents the maximum distance between neighbouring surfaces or curves. If two curves or surfaces have larger distance than this tolerance, the entities are found not to be adjacent. The `neighbour` tolerance should be larger than the `gap` tolerance. If no details are known, a factor of 10 makes sense, but if the gap tolerance is really small, a larger factor should be used. Surfaces that lie closer to each other than the `neighbour` tolerance are found to be adjacent, but if the distance between the surfaces somewhere is larger than the gap tolerance, the surface set contains gaps. This is then considered an error in the model.
 
 ## `bend`
 If two surfaces meet along a common boundary and corresponding surface normals form an angle which is larger than this tolerance, it is assumed that there is an intended sharp edge between the surfaces. Similarly, if two curves in a composite curve meet with an angle larger than this tolerance, there is an intentional corner.
