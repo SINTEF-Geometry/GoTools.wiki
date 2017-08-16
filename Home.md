@@ -19,7 +19,7 @@ GoTools functionality is distributed across the following GoTools modules.
 * **[[topology|Module: Topology]]**. Adjacency analysis for surface sets.
 * **[[trivariate|Module: Trivariate]]**. Spline volumes and elementary volumes, including some creation methods.
 * **[[trivariatemodel|Module: TrivariateModel]]**. A volume model including topology and some operations on the model.
-* **[[viewlib|Module: ViewLib]]**. A utility viewer to visualize curves and surfaces.
+* **[[viewlib|Module: ViewLib]]**. Contains the application `goview`, which is a utility to support visualization of curves, surfaces, point clouds and line clouds.
 
 In addition GoTools depends on the following libraries, which are included for convenience:
 * [**SISL**](http://www.sintef.no/projectweb/geometry-toolkits/sisl/): SINTEF's spline library, available with GPL license.
