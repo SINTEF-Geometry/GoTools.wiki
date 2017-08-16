@@ -46,15 +46,12 @@ The data of the B-spline volume must fulfill the following requirements:
 * All knot vectors must be non-decreasing.
 * The number of control points must be greater than or equal to the order with respect to all three parameters: $n_1 \ge k_1$, $n_2 \ge k_2$ and $n_3 \ge k_3$.
 
-The properties of the representation of a B-spline volume are similar to the properties of the representation of a B-spline curve or surface. The control points ${\bf p}_{i,j,h}$ form a _control structure_. The control structure has similar properties to the control polygon of a B-spline curve, described in the module [[geometry|Module: Geometry]]. A B-spline volume has three knot vectors, one for each parameter. 
+The properties of the representation of a B-spline volume are similar to the properties of the representation of a B-spline curve or surface. The control points ${\bf p}_{i,j,h}$ form a _control structure_. The control structure has similar properties to the control polygon of a B-spline curve, described in the module [[gotools-core/geometry|Module: Geometry]] submodule. A B-spline volume has three knot vectors, one for each parameter. 
 
 ## The basis functions
 A basis function of a B-spline volume, represented by the class `BsplineBasis`, is the product of three basis functions corresponding to B-spline curves,
-
 $$  B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v) B_{h,k_3,{\bf w}}(w). $$
-
 Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w_h,w_{h+k_3}]$.
-
 
 ## NURBS volumes
 A NURBS (Non-Uniform Rational B-Spline) volume is a generalization of a B-spline volume,
