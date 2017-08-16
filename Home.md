@@ -13,15 +13,15 @@ GoTools functionality is distributed across the following GoTools modules.
 * **compositemodel**. Representation, as one unit, of a surface set, including topological entities and operations on a set of surfaces.
 * **[[implicitization|Implicitization]]**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
 * **[[igeslib|IGESlib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
-* **intersections**. An object oriented library for finding intersections of geometric objects like spline curves and surfaces. The library handles singular surfaces and singular and near singular intersections.
-* **isogeometric_model**. Tools related to isogeometric analysis.
-* **lrsplines2D**. Classes and tools for locally refineable spline (LR-spline) surfaces.
-* **parametrization**. Compute reasonable parametrizations for discrete geometrical objects.
-* **qualitymodule**.
-* **topology**.
-* **trivariate**.
-* **trivariatemodel**.
-* **viewlib**.
+* **[[intersections|Intersections]]**. An object oriented library for finding intersections of geometric objects like spline curves and surfaces. The library handles singular surfaces and singular and near singular intersections.
+* **[[isogeometric_model|Isogeometric Model]]**. Tools related to isogeometric analysis.
+* **[[lrsplines2D|LRSplines2D]]**. Classes and tools for locally refineable spline (LR-spline) surfaces.
+* **[[parametrization|Parametrization]]**. Compute reasonable parametrizations for discrete geometrical objects.
+* **[[qualitymodule|Quality Module]]**. A set of tools to check the quality of CAD models.
+* **[[topology|Topology]]**. Adjacency analysis for surface sets.
+* **[[trivariate|Trivariate]]**. Spline volumes and elementary volumes, including some creation methods.
+* **[[trivariatemodel|Trivariate Model]]**. A volume model including topology and some operations on the model.
+* **[[viewlib|ViewLib]]**. A utility viewer to visualize curves and surfaces.
 
 In addition GoTools depends on the following libraries, which are included for convenience:
 * [**SISL**](http://www.sintef.no/projectweb/geometry-toolkits/sisl/): SINTEF's spline library, available with GPL license.
