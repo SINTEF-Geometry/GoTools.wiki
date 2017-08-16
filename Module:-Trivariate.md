@@ -13,7 +13,7 @@ This module depends on:
 
 The figure above shows the main geometric classes in GoTools and how they are divided between modules. 
 
-# B-spline Volumes
+# B-spline volumes
 A B-spline volume is represented as a `SplineVolume` in the GoTools module `trivariate`. The volume is defined by the formula
 
 $$ {\bf V}(u,v,w) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}\sum_{h=1}^{n_3}{\bf p}_{i,j,h} 
@@ -49,7 +49,7 @@ The data of the B-spline volume must fulfill the following requirements:
 
 The properties of the representation of a B-spline volume are similar to the properties of the representation of a B-spline curve or surface. The control points ${\bf p}_{i,j,h}$ form a _control structure_. The control structure has similar properties to the control polygon of a B-spline curve, described in the module [[geometry|Module: Geometry]]. A B-spline volume has three knot vectors, one for each parameter. 
 
-## The Basis Functions
+## The basis functions
 A basis function of a B-spline volume, represented by the class `BsplineBasis`, is the product of three basis functions corresponding to B-spline curves,
 
 $$  B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v) B_{h,k_3,{\bf w}}(w). $$
@@ -57,7 +57,7 @@ $$  B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v) B_{h,k_3,{\bf w}}(w). $$
 Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w_h,w_{h+k_3}]$.
 
 
-## NURBS Volumes
+## NURBS volumes
 A NURBS (Non-Uniform Rational B-Spline) volume is a generalization of a B-spline volume,
 
 $$ {\bf V}(u,v,w) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} 
@@ -72,8 +72,8 @@ The representation of a NURBS volume is the same as for a B-spline volume, excep
 
 The NURBS volume is represented by `SplineVolume`. As for the curve and surface cases, the constructor expects the coefficients to be multiplied by the weights.
 
-## `SplineVolume` functionality
-The functionality of a `SplineVolume` to a large extend corresponds to the functionality of a spline surface. Important functionality is:
+## B-spline volume functionality
+To a large extent, the functionality of a `SplineVolume` corresponds to the functionality of a spline surface. Important functionality is:
 - A NURBS volume is able to make a copy of itself
 - Compute the bounding box of the volume
 - Evaluation and grid evaluation
@@ -91,7 +91,7 @@ The functionality of a `SplineVolume` to a large extend corresponds to the funct
 - Fetch all boundary surfaces surrounding a volume
 - Check for periodicity and degeneracy
 
-## Construction methods for `SplineVolume`
+## Construction methods for a B-spline volume
 The following methods exist for construction of a `SplineVolume`. The corresponding GoTools class names are given in brackets.
 - Sweep a NURBS surface along a NURBS curve 
 (`SweepVolumeCreator`). 
@@ -110,12 +110,12 @@ The following methods exist for construction of a `SplineVolume`. The correspond
 
 A spline volume may have a well-behaved outer boundary, but a bad distribution of coefficients in the interior. This is in particular the case if the volume is constructed by a Coons patch approach. The positioning of the internal coefficients may be improved by smoothing. The coefficients at the boundaries are kept fixed and the coefficients in the interior are redistributed by solving a minimization problem. The smoothing is performed in the class `SmoothVolume`.
 
-# `SurfaceOnVolume`
-The module `trivariate` provides a surface which extends the class of parametric surfaces defined in gotools-core, namely `SurfaceOnVolume`. This surface inherits most of the functionality defined for parametric surfaces and takes the same role as `CurveOnSurface` for parametric curves. The surface possesses information about
+# Surface on volume
+The module `trivariate` provides a `SurfaceOnVolume` class, which extends the class of parametric surfaces defined in `gotools-core/geometry` submodule. This surface inherits most of the functionality defined for parametric surfaces and takes the same role as `CurveOnSurface` for parametric curves. The surface possesses information about
 - The associated volume
 - The geometric description of this surface and/or
 - The description of this surface in the parameter domain of the given volume
 - Constant parameter and volume boundary information. If this surface for instance happens to be a constant parameter surface in the given volume, it knows the parameter direction and the associated constant parameter value.
 
-# Curves related to a `ParamVolume`
+# Curves related to a parameter volume
 Two evaluator based curves can be used together with `HermiteAppC` in the `gotools-core/creators` submodule exist, namely `VolumeParameterCurve` and `VolumeSpaceCurve`.
