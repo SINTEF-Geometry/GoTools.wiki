@@ -64,9 +64,9 @@ B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  B_{r,k_3,{\bf w}}(w)  \over
 \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} \sum_{r=1}^{n_3} h_{i,j,r}
 B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)B_{r,k_3,{\bf w}}(w)}. $$
 
-In addition to the data of a B-spline surface, the NURBS volume has weights $h_{i,j,r}$. NURBS volumes can be used to exactly represent volumes that have common rational surfaces such as spheres, cylinders, tori, and cones as boundary surfaces. A disadvantage is that NURBS volume depend nonlinearly on their weights, making some calculations less efficient.
+In addition to the data of a B-spline surface, the NURBS volume has weights $h_{i,j,r}$. NURBS volumes can be used to exactly represent volumes that have common rational surfaces such as spheres, cylinders, tori, and cones as boundary surfaces. A disadvantage is that NURBS volumes depend nonlinearly on their weights, making some calculations less efficient.
 
-The representation of a NURBS volume is the same as for a B-spline volume, except that it also includes a vector ${\bf h} = (h_{i,j,r})_{i=1,j=1,r=1}^{n_1,n_2,n_3}$ of weights ordered in the reflected lexicographic order as above. The weights are required to be strictly positive, i.e., $h_{i,j,r} > 0$.
+The representation of a NURBS volume is the same as for a B-spline volume, except that it also includes a vector ${\bf h} = (h_{i,j,r})\_{i=1,j=1,r=1}^{n_1,n_2,n_3}$ of weights ordered in the reflected lexicographic order as above. The weights are required to be strictly positive, i.e., $h_{i,j,r} > 0$.
 
 The NURBS volume is represented by `SplineVolume`. As for the curve and surface cases, the constructor expects the coefficients to be multiplied by the weights.
 
