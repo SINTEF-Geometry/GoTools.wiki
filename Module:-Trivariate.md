@@ -15,7 +15,7 @@ The figure above shows the main geometric classes in GoTools and how they are di
 
 # B-spline volumes
 A B-spline volume is represented as a `SplineVolume` in the GoTools module `trivariate`. The volume is defined by the formula
-$$ {\bf V}(u,v,w) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}\sum_{h=1}^{n_3}$$
+$$ {\bf V}(u,v,w) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}\sum_{h=1}^{n_3}{\bf p}_{i,j,h}$$
 
 $$ {\bf V}(u,v,w) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}\sum_{h=1}^{n_3}{\bf p}_{i,j,h} 
 	B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v) B_{h,k_3,{\bf w}}(w) $$
