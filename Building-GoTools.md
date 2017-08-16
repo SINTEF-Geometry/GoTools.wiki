@@ -1,6 +1,6 @@
 This GoTools package uses CMake to generate a Makefile (on Linux) or MS Visual Studio project file (on Windows).
 
-For information on using CMake, see [www.cmake.org](www.cmake.org).
+For information on using CMake, see [www.cmake.org](http://www.cmake.org).
 
 As a Quick Start Guide, on Linux, make a build directory somewhere:
 
@@ -26,4 +26,4 @@ The code uses certain features of the new C++ standard C++11, most notably the s
 
 A set of options to control the build can be accessed in CMake (names starting with `GoTools`). For example, you can turn on/off building the various modules by checking/unchecking `GoTools_COMPILE_MODULE_<modulename>`.
 
-Also provided is the option `GoTools_USE_BOOST`. If this option is turned on, the building process uses `boost::shared_ptr` instead of `std::shared_ptr`. If a C++11 compliant compiler is not available, you may try this option and see if it works. This requires [Boost www.boost.org].
+Also provided is the option `GoTools_USE_BOOST`. If this option is turned on, the building process uses `boost::shared_ptr` instead of `std::shared_ptr`. If a C++11 compliant compiler is not available, you may try this option and see if it works. This requires [Boost](http://www.boost.org).
