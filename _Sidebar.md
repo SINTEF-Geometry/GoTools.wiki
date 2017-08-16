@@ -1,2 +1,2 @@
 # Modules
-[[Module: Implicitization]]
+[[Implicitization|Module: Implicitization]]
