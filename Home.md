@@ -14,8 +14,8 @@ GoTools functionality is distributed across the following GoTools modules.
 * **[[implicitization|Implicitization]]**. Approximation of spline curves and surfaces by implicitly defined algebraic entities.
 * **[[igeslib|IGESlib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
 * **intersections**. An object oriented library for finding intersections of geometric objects like spline curves and surfaces. The library handles singular surfaces and singular and near singular intersections.
-* **isogeometric_model**.
-* **lrsplines2D**.
+* **isogeometric_model**. Tools related to isogeometric analysis.
+* **lrsplines2D**. Classes and tools for LR-spline surfaces.
 * **newmat**.
 * **parametrization**. Compute reasonable parametrizations for discrete geometrical objects.
 * **qualitymodule**.
