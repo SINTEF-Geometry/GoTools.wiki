@@ -15,16 +15,18 @@ GoTools functionality is distributed across the following GoTools modules.
 * **[[igeslib|IGESlib]]**. Read from and write to the Initial Graphics Exchange Specification (IGES) format.
 * **intersections**. An object oriented library for finding intersections of geometric objects like spline curves and surfaces. The library handles singular surfaces and singular and near singular intersections.
 * **isogeometric_model**. Tools related to isogeometric analysis.
-* **lrsplines2D**. Classes and tools for LR-spline surfaces.
-* **newmat**.
+* **lrsplines2D**. Classes and tools for locally refineable spline (LR-spline) surfaces.
 * **parametrization**. Compute reasonable parametrizations for discrete geometrical objects.
 * **qualitymodule**.
-* **SISL**.
 * **topology**.
 * **trivariate**.
 * **trivariatemodel**.
-* **ttl**.
 * **viewlib**.
+
+In addition GoTools depends on the following libraries, which for are included for convenience:
+* [**SISL**](http://www.sintef.no/projectweb/geometry-toolkits/sisl/): SINTEF's spline library, available with GPL license.
+* [**TTL**](http://www.sintef.no/Projectweb/Geometry-Toolkits/TTL): SINTEF's a generic triangulation library, available with GPL license.
+* [**newmat**](http://www.robertnz.net/): Robert Davies' library for matrix operations, available with a permissive license.
 
 # License
 GoTools is offered with the [GNU Affero General Public License version 3](http://www.gnu.org/licenses/agpl-3.0.html). Alternatively, you can be released from the requirements of the license by purchasing a commercial license. Buying such a license is mandatory as soon as you develop commercial activities involving the GoTools library without disclosing the source code of your own applications.
