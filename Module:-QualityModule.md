@@ -42,10 +42,10 @@ Check for consistency in loops, i.e., whether the curves defining the loop are o
 _N.B.: Unfortunately the face orientation test is currently not up-to-date, so that the result cannot be trusted._
 
 ## Identical entities
-Check for identity of vertices, and identical or embedded faces or edges. The neighbourhood tolerance is used.
+Check for identity of vertices, and identical or embedded faces or edges. The `neighbour` tolerance is used.
 
 ## Spline entity testing
-Check spline curves and surfaces for $G^1$ and $C^1$ discontinuities. The test is localized to knots of high multiplicity. The `gap` and the `kink` tolerances are used for these tests. Check also for spline entities with close, but not identical knots. Such entities can create problems for certain operations. A specific tolerance is used in this test.
+Check spline curves and surfaces for $G^1$ and $C^1$ discontinuities. The test is localized to knots of high multiplicity. The `gap` and the `kink` tolerances are used for these tests. Check also for spline entities with close (but not identical) knots. Such entities can create problems for certain operations. A specific tolerance is used in this test.
 
 ## Compute curvature information with respect to single entities
-The minimum curvature radius and curvature radii less than a given threshold can be obtained. The test is applied to all curve or surface entities in a model. 
+The minimum curvature radius and curvature radii less than a given threshold can be obtained. The test is applied to all curve or surface entities in a model.
