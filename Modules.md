@@ -1,4 +1,3 @@
-# Overview of GoTools functionality
 GoTools functionality is distributed across the following GoTools modules.
 * **gotools-core**. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
   * **[[geometry|Module Geometry]]**: Classes and functionality for representing, storing and manipulating parameterized geometrical objects.
