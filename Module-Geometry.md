@@ -236,6 +236,7 @@ and the curve increases.
 A higher order B-spline curve tends to smooth
 the control polygon and at the same time mimic its shape.
 For example, if the control polygon is convex, so is the B-spline curve.
+
 \image html B_spline_curves.gif "Linear, quadratic, and cubic planar B-spline curves sharing the same control polygon"
 
 Another property of the control polygon is that it will get closer
