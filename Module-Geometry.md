@@ -5,7 +5,6 @@ The figure above shows the main geometry classes in GoTools.
 
 All geometric objects are of type `GeomObject`. This class has a function `instanceType`, and by calling this function, it is possible to check the concrete type of a given object. A GeomObject is `Streamable`, which means that they can be written to and read from a stream (typically a file) in a uniform way. See the [[GoTools g2-file format documentation|GoTools-g2-file-format]] for more information on this topic. Similarly, they can be created in a uniform way by the `Factory`, which is useful when you want to generate objects whose exact kind is unknown at compile time.
 
-
 ## Parametric Curves
 `ParamCurve` is the base class for all parametric curves in GoTools and defines a common interface. Many operations do not need to distinguish between different types of parametric curves. A parametric curve has (with some exceptions) the following functionality:
 - operations on the curve
@@ -194,13 +193,7 @@ of two B-splines of order $k-1$.
 Explicitly, we define B-splines of order $k=1$ as box functions,
 
 $$ B_{i,1}(t) = 1  \quad if \quad t_i \leq t < t_{i+1} \quad and \quad 0 \quad otherwise $$
-$$ B_{i,1}(t) =
-\left[
-\begin{array}{ll}
-1 & \text{if} \quad t_i \leq t < t_{i+1}\\
-0 & \text{otherwise}
-\end{array}
-\.$$
+$$ B_{i,1}(t) = \left[ \begin{array}{ll} 1 & \text{if} \quad t_i \leq t < t_{i+1}\\ 0 & \text{otherwise} \end{array} \.$$
 
 and then the B-splines of order $k\geq 2$ as
 
