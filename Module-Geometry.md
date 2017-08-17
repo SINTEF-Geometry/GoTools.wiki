@@ -390,17 +390,14 @@ knots have multiplicity one, then the surface basis functions are
 pyramid-shaped.
 For higher degrees, the surface basis functions are bell shaped.
 
-\image html surface_basis_function.gif "A basis function of degree one in	both variables"
+\image html surface_basis_function.gif "A basis function of degree one in both variables"
 
 ## NURBS Surfaces
 
 A NURBS (Non-Uniform Rational B-Spline) surface is a generalization
 of a B-spline surface,
 
-$$ {\bf s}(u,v) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j} {\bf p}_{i,j} 
-	    B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  \over
-             \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j}
-	         B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)}. $$
+$$ {\bf s}(u,v) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j} {\bf p}_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  \over \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)}. $$
 
 In addition to the data of a B-spline surface, the NURBS surface
 has a weights $w_{i,j}$.
