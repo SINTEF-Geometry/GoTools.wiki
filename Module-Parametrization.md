@@ -1,4 +1,4 @@
-#Purpose
+# Purpose
 The purpose of the GoTools Parametrization Library is to compute a reasonable parametrization for a discrete geometrical object.  This geometrical object can be a planar graph embedded in ${\bf R}^2$ or ${\bf R}^3$ (triangulation, rectangular grid, etc.) or a point cloud without any explicit connectivity, but with an identified border.
 
 There are many contexts for which such a parametrization is useful, for example when mapping textures onto polygonal meshes or when triangulating a surface from a set of scattered 3D points. The algorithms contained in this software are based on the work of Dr. Michael Floater.
