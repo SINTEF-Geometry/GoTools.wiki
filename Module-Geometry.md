@@ -8,89 +8,89 @@ All geometric objects are of type `GeomObject`. This class has a function `insta
 ## Parametric Curves
 `ParamCurve` is the base class for all parametric curves in GoTools and defines a common interface. Many operations do not need to distinguish between different types of parametric curves. A parametric curve has (with some exceptions) the following functionality:
 - operations on the curve
-  + `Go::ParamCurve::clone clone`: make a copy of this curve
-  + `Go::ParamCurve::subCurve subCurve`: create a subcurve of this curve
-  + `Go::ParamCurve::appendCurve appendCurve`: append another curve to this curve
-  + `Go::ParamCurve::split split`: split the curve into two curves at a given parameter
+  + `clone`: make a copy of this curve
+  + `subCurve`: create a subcurve of this curve
+  + `appendCurve`: append another curve to this curve
+  + `split`: split the curve into two curves at a given parameter
 - operations in the parameter interval
-  + `Go::ParamCurve::startparam startparam`: fetch start parameter
-  + `Go::ParamCurve::endparam endparam`: fetch end parameter
-  + `Go::ParamCurve::setParameterInterval setParameterInterval`: linearly reparametrize the parameter interval
-  + `Go::ParamCurve::reverseParameterDirection reverseParameterDirection`: reverse the parameter interval
+  + `startparam`: fetch start parameter
+  + `endparam`: fetch end parameter
+  + `setParameterInterval`: linearly reparametrize the parameter interval
+  + `reverseParameterDirection`: reverse the parameter interval
 - evaluations
-  + `Go::ParamCurve::point point`: evaluate the curve's position (and perhaps a certain number of derivatives) at a given parameter
-  + `Go::ParamCurve::uniformEvaluator uniformEvaluator`: evaluate the curve's position at a regular set of parameter values
+  + `point`: evaluate the curve's position (and perhaps a certain number of derivatives) at a given parameter
+  + `uniformEvaluator`: evaluate the curve's position at a regular set of parameter values
 - geometric information retrieval
-  + `Go::ParamCurve::length length`: compute the length of (a segment of) the curve
-  + `Go::ParamCurve::estimatedCurveLength estimatedCurveLength`: estimate the length of (a segment of) the curve
-  + `Go::ParamCurve::compositeBox compositeBox`: compute a composite box (bounding box) enclosing the curve
-  + `Go::ParamCurve::directionCone directionCone`: compute a directional cone containing all tangent directions of
+  + `length`: compute the length of (a segment of) the curve
+  + `estimatedCurveLength`: estimate the length of (a segment of) the curve
+  + `compositeBox`: compute a composite box (bounding box) enclosing the curve
+  + `directionCone`: compute a directional cone containing all tangent directions of
 this curve
 - closest point computations
-  + `Go::ParamCurve::closestPointGeneric closestPointGeneric`: compute the closest point on (a segment of) this curve to a specified point --- generic implementation
-  + `Go::ParamCurve::closestPoint closestPoint`: compute the closest point on (a segment of) this curve to a specified point --- specific implementation for each parametric curve type
+  + `closestPointGeneric`: compute the closest point on (a segment of) this curve to a specified point --- generic implementation
+  + `closestPoint`: compute the closest point on (a segment of) this curve to a specified point --- specific implementation for each parametric curve type
 - checks for degeneracy, symmetry, and type
-  + `Go::ParamCurve::isLinear isLinear`: check if the curve is linear
-  + `Go::ParamCurve::isInPlane isInPlane`: check if the curve is contained in a plane belonging to a given pencil of planes
-  + `Go::ParamCurve::isAxisRotational isAxisRotational`: check if the curve is axis rotational
-  + `Go::ParamCurve::isDegenerate isDegenerate`: check whether the curve degenerates to a single point
-  + `Go::ParamCurve::isClosed isClosed`: check whether the curve is closed
+  + `isLinear`: check if the curve is linear
+  + `isInPlane`: check if the curve is contained in a plane belonging to a given pencil of planes
+  + `isAxisRotational`: check if the curve is axis rotational
+  + `isDegenerate`: check whether the curve degenerates to a single point
+  + `isClosed`: check whether the curve is closed
 
 ## Parametric Surfaces
-`Go::ParamSurface ParamSurface` 
+` ParamSurface` 
 is the base class for a parametric surface and defines the
 common interface for all parametric surfaces. A parametric surface has (with some exceptions) the following functionality:
 - operations on the surface
-  + `Go::ParamSurface::clone clone`: make a copy of this surface
-  + `Go::ParamSurface::subSurfaces subSurfaces`: create subsurfaces of this surface
-  + `Go::ParamSurface::asSplineSurface asSplineSurface`: create a spline surface represented by this surface, if any
-  + `Go::ParamSurface::outerBoundaryLoop outerBoundaryLoop`: fetch the anticlockwise, outer boundary loop of the surface
-  + `Go::ParamSurface::allBoundaryLoops allBoundaryLoops`: fetch the anticlockwise outer boundary loop of the surface, together with clockwise loops of any interior boundaries
-  + `Go::ParamSurface::getBoundaryInfo getBoundaryInfo`: compute the boundary curve segment between two points on the boundary, as well as the cross-tangent curve
-  + `Go::ParamSurface::mirrorSurface mirrorSurface`: reflect the surface through a given plane
-  + `Go::ParamSurface::getInternalPoint getInternalPoint`: fetch an (unspecified) internal point in the surface
-  + `Go::ParamSurface::constParamCurves constParamCurves`: fetch the curve(s) obtained by intersecting the surface with one of its isoparametric curves
-  + `Go::ParamSurface::nextSegmentVal nextSegmentVal`: determine the parameter value of the start of the 'next segment' from a parameter value, along a given parameter direction
-  + `Go::ParamSurface::turnOrientation turnOrientation`: flip the direction of the normal of the surface
-  + `Go::ParamSurface::getCornerPoints getCornerPoints`: fetch surface corners, geometric and parametric points
+  + `clone`: make a copy of this surface
+  + `subSurfaces`: create subsurfaces of this surface
+  + `asSplineSurface`: create a spline surface represented by this surface, if any
+  + `outerBoundaryLoop`: fetch the anticlockwise, outer boundary loop of the surface
+  + `allBoundaryLoops`: fetch the anticlockwise outer boundary loop of the surface, together with clockwise loops of any interior boundaries
+  + `getBoundaryInfo`: compute the boundary curve segment between two points on the boundary, as well as the cross-tangent curve
+  + `mirrorSurface`: reflect the surface through a given plane
+  + `getInternalPoint`: fetch an (unspecified) internal point in the surface
+  + `constParamCurves`: fetch the curve(s) obtained by intersecting the surface with one of its isoparametric curves
+  + `nextSegmentVal`: determine the parameter value of the start of the 'next segment' from a parameter value, along a given parameter direction
+  + `turnOrientation`: flip the direction of the normal of the surface
+  + `getCornerPoints`: fetch surface corners, geometric and parametric points
 - operations in the parameter domain
-  + `Go::ParamSurface::setParameterDomain setParameterDomain`: set the parameter domain to a given rectangle
-  + `Go::ParamSurface::parameterDomain parameterDomain`: fetch the parameter domain
-  + `Go::ParamSurface::containingDomain containingDomain`: fetch a rectangular domain that contains the parameter domain
-  + `Go::ParamSurface::inDomain inDomain`: check if a parameter pair lies in the parameter domain
-  + `Go::ParamSurface::inDomain2 inDomain2`: check if a parameter pair lies inside, on the boundary, or outside of the parameter domain
-  + `Go::ParamSurface::onBoundary onBoundary`: check if a parameter pair lies on the boundary of the parameter domain
-  + `Go::ParamSurface::closestInDomain closestInDomain`: fetch the parameter value in the parameter domain closest to a given parameter pair
-  + `Go::ParamSurface::reverseParameterDirection reverseParameterDirection`: reverse one of the parameter directions
-  + `Go::ParamSurface::swapParameterDirection swapParameterDirection`: swap the two parameter directions
+  + `setParameterDomain`: set the parameter domain to a given rectangle
+  + `parameterDomain`: fetch the parameter domain
+  + `containingDomain`: fetch a rectangular domain that contains the parameter domain
+  + `inDomain`: check if a parameter pair lies in the parameter domain
+  + `inDomain2`: check if a parameter pair lies inside, on the boundary, or outside of the parameter domain
+  + `onBoundary`: check if a parameter pair lies on the boundary of the parameter domain
+  + `closestInDomain`: fetch the parameter value in the parameter domain closest to a given parameter pair
+  + `reverseParameterDirection`: reverse one of the parameter directions
+  + `swapParameterDirection`: swap the two parameter directions
 - geometric information retrieval
-  + `Go::ParamSurface::normalCone normalCone`: create a direction cone containing all surface normals
-  + `Go::ParamSurface::tangentCone tangentCone`: create a direction cone containing all surface tangents in a given parameter direction
-  + `Go::ParamSurface::compositeBox compositeBox`: compute a composite box (bounding box) enclosing the surface
-  + `Go::ParamSurface::area area`: compute the total area of this surface
-  + `Go::ParamSurface::estimateSfSize estimateSfSize`: estimate the size of the surface in the two parameter directions
+  + `normalCone`: create a direction cone containing all surface normals
+  + `tangentCone`: create a direction cone containing all surface tangents in a given parameter direction
+  + `compositeBox`: compute a composite box (bounding box) enclosing the surface
+  + `area`: compute the total area of this surface
+  + `estimateSfSize`: estimate the size of the surface in the two parameter directions
 - evaluations
-  + `Go::ParamSurface::point point`: evaluate the surface's position (and perhaps a certain number of derivatives) at a given parameter pair
-  + `Go::ParamSurface::normal normal`: evaluate the surface normal for a given parameter pair
-  + `Go::ParamSurface::evalGrid evalGrid`: evaluate the surface's position at a grid in the parameter domain
+  + `point`: evaluate the surface's position (and perhaps a certain number of derivatives) at a given parameter pair
+  + `normal`: evaluate the surface normal for a given parameter pair
+  + `evalGrid`: evaluate the surface's position at a grid in the parameter domain
 - closest point computations
-  + `Go::ParamSurface::closestPoint closestPoint`: iteratively find the closest point on the surface to a given point
-  + `Go::ParamSurface::closestBoundaryPoint closestBoundaryPoint`: iteratively find the closest point on the boundary of the surface to a given point
-  + `Go::ParamSurface::setIterator setIterator`: set type of closest point iterator
+  + `closestPoint`: iteratively find the closest point on the surface to a given point
+  + `closestBoundaryPoint`: iteratively find the closest point on the boundary of the surface to a given point
+  + `setIterator`: set type of closest point iterator
 - checks for degeneracy, symmetry, and type
-  + `Go::ParamSurface::isDegenerate isDegenerate`: check whether one of the four boundary curves is degenerate (i.e., has zero length)
-  + `Go::ParamSurface::getDegenerateCorners getDegenerateCorners`: find degenerate surface corners by checking for parallel and anti-parallel partial derivatives
-  + `Go::ParamSurface::isIsoTrimmed isIsoTrimmed`: check if the surface is trimmed along constant parameter curves
-  + `Go::ParamSurface::isSpline isSpline`: check if the surface is of type spline
-  + `Go::ParamSurface::isAxisRotational isAxisRotational`: check if the surface is axis rotational
-  + `Go::ParamSurface::isPlanar isPlanar`: check if the surface is planar
-  + `Go::ParamSurface::isLinear isLinear`: check if the surface is linear in one or both directions
-  + `Go::ParamSurface::ElementOnBoundary ElementOnBoundary`: check if a polynomial element (for spline surfaces) intersects the (trimming) boundaries
-  + `Go::ParamSurface::ElementBoundaryStatus ElementBoundaryStatus `: check if a polynomial element (for spline surfaces) intersects the (trimming) boundaries, is inside or outside
+  + `isDegenerate`: check whether one of the four boundary curves is degenerate (i.e., has zero length)
+  + `getDegenerateCorners`: find degenerate surface corners by checking for parallel and anti-parallel partial derivatives
+  + `isIsoTrimmed`: check if the surface is trimmed along constant parameter curves
+  + `isSpline`: check if the surface is of type spline
+  + `isAxisRotational`: check if the surface is axis rotational
+  + `isPlanar`: check if the surface is planar
+  + `isLinear`: check if the surface is linear in one or both directions
+  + `ElementOnBoundary`: check if a polynomial element (for spline surfaces) intersects the (trimming) boundaries
+  + `ElementBoundaryStatus `: check if a polynomial element (for spline surfaces) intersects the (trimming) boundaries, is inside or outside
 
 # B-spline Curves
 
-A B-spline curve is represented by the `Go::SplineCurve SplineCurve` class.
+A B-spline curve is represented by the `SplineCurve` class.
 
 Mathematically, the curve is defined by the parametrization
 
@@ -151,7 +151,7 @@ the knot vector and the control polygon.
 
 ## B-spline Basis Functions
 
-The spline space is represented by the class `Go::BsplineBasis BsplineBasis`.
+The spline space is represented by the class `BsplineBasis`.
 A set of B-spline basis functions is determined by the order $k$ and the knots.
 
 
@@ -312,8 +312,8 @@ the NURBS coefficients are given in the format: $w_i p_{i,1}, \ldots w_i p_{i,di
 i.e., the coefficients are multiplied with the weigths.
 
 ## Spline Curve Functionality
-In GoTools, `Go::SplineCurve SplineCurve ` 
-inherites `Go::ParamCurve ParamCurve ` 
+In GoTools, `SplineCurve` 
+inherites `ParamCurve` 
 and has thereby the functionality
 specified for ParamCurve objects. Functionality specific for a B-spline
 curve can be found in the doxygen information. This functionality includes:
@@ -329,7 +329,7 @@ multiplicity equal to the order in the ends of the curve
 # B-spline Surfaces
 
 A tensor product B-spline surface is represented by the class 
-`Go::SplineSurface SplineSurface`.
+`SplineSurface`.
 
 Mathematically, the B-spline surface is defined by the parametrization
 
@@ -420,8 +420,7 @@ SISLSurf and SplineSurface expect the
 coefficients to be multiplied with the weights.
 
 ## Spline Surface Functionality
-`Go::SplineSurface SplineSurface` inherites 
-`Go::ParamSurface ParamSurface ` 
+`SplineSurface` inherites `ParamSurface` 
 in the GoTools data structure and 
 implements the functionality described for ParamSurface. Important additional
 functionality is listed below: 
@@ -441,20 +440,20 @@ surface description accordingly
 As shown in the class hierarchy, a spline curve is not the only
 parametric curve in GoTools although it is the most important one. There are
 also other curves that share parts of the public interface:
-* `Go::BoundedCurve BoundedCurve` 
+* `BoundedCurve` 
 A bounded curve is a restriction of a parametric curve
 to a given interval. The interval can be specified either in parameter
 space, in geometry space or both. In the last case, it must be specified 
 whether the parameter space bound or the geometry space bound is the
 master. 
-* `Go::ElementaryCurve ElementaryCurve` 
+* `ElementaryCurve` 
 An elementary curve is a container for a conic section 
 or a line. This entity will be described in some detail later.
-* `Go::CurveOnSurface CurveOnSurface` 
+* `CurveOnSurface` 
 This class represents a curve lying on a surface.
 
 ## Curve On Surface
-The `Go::CurveOnSurface CurveOnSurface` 
+The `CurveOnSurface` 
 entity is often related to a bounded, or trimmed, surface. A
 bounded surface is limited by a curve loop where each curve in the loop most
 often is represented by a CurveOnSurface. However, a CurveOnSurface is an
@@ -470,35 +469,35 @@ is requested. It exists functions that compute the missing curve
 from the existing one.
 
 ## Elementary Curve
-An `Go::ElementaryCurve elementary curve` 
+An `ElementaryCurve` 
 is a fairly new concept in GoTools, and until now 
 such curves have
 been entered as entities in an IGES or STEP file. The elementary curves 
 may also
 be represented as spline curves although non-bounded curves must be given a
 finite extension. The elementary curves is of the types:
-- `Go::Circle Circle` 
+- `Circle` 
 The circle is defined by its center and radius and the plane
 in which it lies if the dimension of the geometry space is larger than 2.
 A circle is parameterized in terms of the angle. This is a bounded
 parameterization.
-- `Go::Ellipse Ellipse` 
-An ellips is represented by a centre, the direction of one
+- `Ellipse` 
+An ellipse is represented by a centre, the direction of one
 semi-axis and the length of the two semi-axis.  The plane
 in which the ellipse lies is required
 if the dimension of the geometry space is larger 
 than 2. An ellipse is parameterized in terms of the angle which gives a 
 bounded parameterization.
-- `Go::Line Line` 
+- `Line` 
 A line is given by a point and a direction. It has an unbounded
 parameterization, $t \in [- \infty , \infty ]$.
-- `Go::Parabola Parabola` 
+- `Parabola` 
 A parabola is given by a position, $C$, a focal 
 distance, $F$, and a coordinate system, $({\bf x}, {\bf y}, {\bf z})$. 
 It is described as 
 $f(t) = C + F(t^2 {\bf x} + 2t{\bf y})$ and has an unbounded parameterization,
 $t \in [- \infty , \infty ]$.
-- `Go::Hyperbola Hyperbola` A hyperbola is given by a
+- `Hyperbola` A hyperbola is given by a
 position, a coordinate system and two distances. The parameterization is
 unbounded.
 
@@ -514,7 +513,7 @@ not support all functions specified in the
 interface for a parametric surface.
 
 ## Bounded Surface
-`Go::BoundedSurface A bounded surface` 
+`A bounded surface` 
 is a trimmed surface defined by an underlying surface and a
 trimming loop. The underlying surface is a parametric surface and the loop
 consists of a closed sequence of ordered parametric curves, often of type
@@ -522,34 +521,33 @@ CurveOnSurface. The trimming loop must lie on the surface and be continuous
 with respect to a given tolerance.
 
 ## Elementary Surface
-Also `Go::ElementarySurface elementary surfaces` 
-are quite new in GoTools, and have
-been entered as entities from IGES or STEP. The elementary surfaces 
+Also the `ElementarySurface` is quite new in GoTools, and it has
+been entered as an entity from IGES or STEP. The elementary surfaces 
 may also
 be represented as spline surfaces although non-bounded surfaces must be given a
 finite extension. Operations 
 involving this curve may, however, be made more efficiently by the knowledge
 of the surface type.
 The elementary surfaces is of the types:
-- `Go::Cone Cone` 
+- `Cone` 
 A cone is described by a location, the cone axis, the radius 
 of the cross section corresponding to the location and the cone angle.
 The parameterization is given by the angle and the distance along the axis,
 thus it is unbounded in one parameter direction.
-- `Go::Cylinder Cylinder` 
+- `Cylinder` 
 A cylinder is given by its centre and radius and the
 cylinder axis. It is parameterized by the angle around the circle and the
 distance in the axis direction.
-- `Go::Plane Plane` 
+- `Plane` 
 A plane is given by a point and a normal. It has an unbounded
 parameterization in both parameter directions.
-- `Go::Sphere Sphere` 
+- `Sphere` 
 A sphere is given by its centre and radius. It has an angular
 parameterization in both parameter directions and thereby bounded.
-- \begnlink `Go::Torus Torus` 
+- `Torus` 
 A torus is given by the minor and major radius, a location and
 an axis. The parameterization is angular in both parameter directions.
-- `Go::Disc Disc `
+- `Disc `
 A disc is a part of a plane limited by a circle and given by its centre,
 radius, plane normal and an additional vector to generate a coordinate 
 system.
@@ -574,116 +572,84 @@ Construction of elementary curves are being done by their definition or they are
 read from an IGES file. The curve construction methods in GoTools are
 concerned with spline curves. The methods are split between two sub modules
 in gotools-core, namely geometry and creators. The relevant classes are
-* `Go::HermiteInterpolator HermiteInterpolator` 
+* `HermiteInterpolator` 
 The class is placed in geometry. Interpolates a
 set of points where each point is associated a tangent vector. The points
 must be parameterized. This is a local curve construction method.
-* `Go::SplineInterpolator SplineInterpolator` 
+* `SplineInterpolator` 
 A set of methods to interpolate a set of points. 
 Some methods accept tangent vectors associated to some points. The 
 points must be parameterized. The class gives the possibility to set 
 particular conditions in the endpoints of the curve. This is a global method
 for curve construction.
-* `Go::SplineApproximator SplineApproximator` 
+* `SplineApproximator` 
 Approximation in the least squares sense. 
 Parameterized points and a spline space must be given. This class and the
 two proceeding ones inherite the same class, 
-`Go::Interpolator Interpolator`, and share parts
+`Interpolator`, and share parts
 of the interface.
-* `Go::ApproxCurve ApproxCurve` 
+* `ApproxCurve` 
 Make a curve approximating a set of points with a given
 accuracy. The points must be parameterized and it is possible to give an
 initial spline space. The method iteratively applies the method in the class
 SmoothCurve. This class and the following ones lie in the sub module
 creators.
-* `Go::SmoothCurve SmoothCurve` 
+* `SmoothCurve` 
 Approximate a set of parameterized data points with a 
 spline curve using a least squares approximation with a smoothing term. The
 spline space must be given. The method can also be used to perform smoothing
 on a given curve.
-* `Go::AdaptCurve AdaptCurve` 
+* `AdaptCurve` 
 Approximates an evaluator based curve with a given accuracy. The
 method is based on least squares approxation with a smoothing term and spline
 space refinement.
-* `Go::ApproxCrvToSeqs ApproxCrvToSeqs` 
+* `ApproxCrvToSeqs` 
 Approximate a set of curve sequences by a set of B-spline
 curves within a given accuracy. The curves are represented in the same spline space.
-* `Go::HermiteAppC HermiteAppC` 
+* `HermiteAppC` 
 Approximate an evaluator based curve represented by a
-sub class of the class `Go::EvalCurve EvalCurve`, 
+sub class of the class `EvalCurve`, 
 by a spline curve. An hermite method is 
 used, thus a $C^1$ continuous curve will be generated. The existing evaluator
 based curves are
-  1. `Go::ProjectCurve A curve in the parameter domain `
-of a surface is represented
-as the projection of a 3D curve into the parameter domain of a given surface. The
-output curve lies in the parameter domain of the surface.
-  2. Given data describing a 
-`Go::ProjectIntersectionCurve surface-surface intersection curve`, 
-the curve
-lying given offset distances from the two surface involved in the intersection
-and parameterized similar to the intersection curve is represented. This
-construction can be used to create a rolling ball blend.
-  3. Given two approximations of the same intersection curves, reapproximate the
-`Go::SpaceIntCrv intersection curve`.
-  4. Given a `Go::LiftCurve curve in the parameter domain `
-of a surface, the geometry space curve is evaluated.
-  5. Represent `Go::CrossTangentOffset an offset curve` 
-from a given space curve. The direction of
-the offset is given as an expression of corresponding curves. 
-  6. An `Go::CrossTanOffDist offset curve ` to a 
-given curve in the direction of a cross tangent curve constructed as a
-blend between tangent curves.
-  7. A `Go::EvalParamCurve parameter curve ` of any
-type that is to be approximated by a spline curve.
-* `Go::HermiteAppS HermiteAppS` 
-Approximate an evaluator based curve set represented by a
-sub class of the class `Go::EvalCurveSet EvalCurveSet`. 
-A number of curves defined in the same
-spline space are generated. One concreate evaluator based curve set exists
-currently:
-  1. Given a surface, a curve in geometry space and a corresponding cross
-tangent curve, 
-`Go::ProjectCurveAndCrossTan the parameter curve `
-representing the projection of the 
-geometry curve into the surface and the corresponding projection of the cross
-tangent in the parameter domain is represented.
-  2. Given an `Go::IntCrvEvaluator intersection curve`
-represented as two CurveOnSurface instances,
-reapproximate this intersection curve along with the two parameter domain
+  1. `ProjectCurve`: A curve in the parameter domain of a surface is represented as the projection of a 3D curve into the parameter domain of a given surface. The output curve lies in the parameter domain of the surface.
+  2. Given data describing a surface-surface intersection curve of type `ProjectIntersectionCurve`, the curve lying given offset distances from the two surface involved in the intersection and parameterized similar to the intersection curve is represented. This construction can be used to create a rolling ball blend.
+  3. Given two approximations of the same intersection curves, reapproximate the intersection curve of type `SpaceIntCrv`.
+  4. Given a curve in the parameter domain of type `LiftCurve` of a surface, the geometry space curve is evaluated.
+  5. Represent a offset curve of type `CrossTangentOffset` from a given space curve. The direction of the offset is given as an expression of corresponding curves. 
+  6. An offset curve of type `CrossTanOffDist` to a given curve in the direction of a cross tangent curve constructed as a blend between tangent curves.
+  7. A parameter curve of type `EvalParamCurve` is of any type that is to be approximated by a spline curve.
+* `HermiteAppS`
+Approximate an evaluator based curve set represented by a subclass of the class `EvalCurveSet`. A number of curves defined in the same spline space are generated. One concrete evaluator based curve set exists currently:
+  1. Given a surface, a curve in geometry space and a corresponding cross tangent curve, the parameter curve (`ProjectCurveAndCrossTan`) representing the projection of the geometry curve into the surface and the corresponding projection of the cross tangent in the parameter domain is represented.
+  2. Given an intersection curve (`IntCrvEvaluator`) represented as two `CurveOnSurface` instances, reapproximate this intersection curve along with the two parameter domain
 curves representing this curve.
-  3. Improve the accuracy of an existing `Go::TrimCurve trimming
-curve`.
-  4. Given an intersection curve between two surfaces, offset these surfaces
-given distances and create the 
-`Go::SmoothTransition intersections curve ` 
-between the offset
-surfaces and corresponding cross tangent curves that will give a smooth
-transition between the offset surfaces.
+  3. Improve the accuracy of an existing trimming curve (`TrimCurve`).
+  4. Given an intersection curve between two surfaces, offset these surfaces given distances and create the intersection curve (`SmoothTransition`) between the offset surfaces and corresponding cross tangent curves that will give a smooth transition between the offset surfaces.
 
 ## Surface Construction
 Similar to the curve construction methods, these methods are placed in
 the sub modules geometry and creators.
-* `Go::SweepSurfaceCreator SweepSurfaceCreator` 
+* `SweepSurfaceCreator` 
 The class lies
 in geometry. The class contains two methods; sweep a curve along another
 curve to create a surface and rotational sweep.
-* `Go::ApproxSurf ApproxSurf` 
+* `ApproxSurf` 
 This class and the following lie in creators. A set of
 parameterized scattered data are approximated by a spline surface. The boundary
 curves to the surface can be defined a priori. The spline space must be
 given. The method iteratively applies the method in SmoothSurface and performs
 parameter iteration. It may also refine the spline space.
-* `Go::SmoothSurf SmoothSurf` 
+* `SmoothSurf` 
 Approximate a set of parameterized scattered data points
 using a least squares approach with a smoothing term. The spline space must
 be given. The method can also be used to smooth a given surface.
-* `Go::LoftSurfaceCreator LoftSurfaceCreator `
+* `LoftSurfaceCreator `
 constructs a surface by interpolating a number of non-rational spline
 curves.
-* `Go::CoonsPatchGen CoonsPatchGen` 
+* `CoonsPatchGen` 
 Construct a surface interpolating 4 boundary curves. The
 curves may be attached cross tangent curves. To achieve interpolation, the
 boundary conditions must be consistent.
-* `Go::HahnsSurfaceGen HahnsSurfaceGen` 
+* `HahnsSurfaceGen` 
 Fill an $n$-sided hole with $n$ surfaces. $n=3$, $5$ or $6$.
