@@ -3,7 +3,7 @@ In GoTools, the reflected lexicographic order [1], denoted by <, is used for unr
 #### Example: double array
 Explicitly for a double array,
 
-$$ (a_1, a_2) < (b_1, b_2)\qquad \Longleftrightarrow\qquad  a_2 < b_2\quad \text{or}\quad (a_2 = b_2\quad \text{and}\quad a_1 < b_1).$$
+$$ (a_1, a_2) < (b_1, b_2)\qquad \Longleftrightarrow\qquad  a_2 < b_2\\ \text{or}\\ (a_2 = b_2\quad \text{and}\quad a_1 < b_1).$$
 
 For indices in the Cartesian product $\\{1,2,3\\}\times \\{1,2\\}$,
 $$ 11 < 21 < 31 < 12 < 22 < 32.$$
