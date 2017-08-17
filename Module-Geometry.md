@@ -128,8 +128,7 @@ The complete representation of a B-spline curve consists of
 * $k$: The order (polynomial degree + 1) of the B-splines.
 * ${\bf t}$: The knot vector of the B-splines. ${\bf t} = (t_1, t_2, \ldots, t_{n+k})$.
 * ${\bf p}$: The control points of the B-spline curve.
-           $p_{d,i}\;,\; d=1,\ldots,dim\;,\;
-                i=1,\ldots,n.\;\;$
+           $p_{d,i}, d=1,\ldots,dim, i=1,\ldots,n.$
                 E.g. when $dim = 3$, we have
                 ${\bf p} = (x_1,y_1,z_1,x_2,y_2,z_2,\ldots,x_n,y_n,z_n)$.
 
@@ -153,10 +152,8 @@ the knot vector and the control polygon.
 
 ## B-spline Basis Functions
 
-The spline space is represented by the class 
-`Go::BsplineBasis BsplineBasis`.
-A set of B-spline basis functions is determined by the order $k$
-and the knots.
+The spline space is represented by the class `Go::BsplineBasis BsplineBasis`.
+A set of B-spline basis functions is determined by the order $k$ and the knots.
 
 
 ### Linear B-splines
@@ -197,6 +194,13 @@ of two B-splines of order $k-1$.
 Explicitly, we define B-splines of order $k=1$ as box functions,
 
 $$ B_{i,1}(t) = 1  \quad if \quad t_i \leq t < t_{i+1} \quad and \quad 0 \quad otherwise $$
+$$ B_{i,1}(t) =
+\left\{
+\begin{array}{ll}
+1 & \text{if} \quad t_i \leq t < t_{i+1}\\
+0 & \text{otherwise}
+\end{array}
+\.$$
 
 and then the B-splines of order $k\geq 2$ as
 
@@ -227,9 +231,7 @@ the start point of the B-spline curve
 equals the first control point and the end point equals the
 last control point, in other words
 
-$$ {\bf c}(t_k) = {\bf p}_1
-     \qquad \hbox{and} \qquad
-   {\bf c}(t_{n+1}) = {\bf p}_n. $$
+$$ {\bf c}(t_k) = {\bf p}_1 \qquad \hbox{and} \qquad {\bf c}(t_{n+1}) = {\bf p}_n. $$
 
 ## The Control Polygon
 
@@ -290,9 +292,7 @@ be continuously differentiable ($C^1$).
 A NURBS (Non-Uniform Rational B-Spline) curve is a generalization
 of a B-spline curve,
 
-$$ {\bf c}(t) = {\sum_{i=1}^{n} w_i {\bf p}_{i} B_{i,k,{\bf t}}(t)
-                 \over
-                 \sum_{i=1}^{n} w_i B_{i,k,{\bf t}}(t)} . $$
+$$ {\bf c}(t) = {\sum_{i=1}^{n} w_i {\bf p}_{i} B_{i,k,{\bf t}}(t) \over \sum_{i=1}^{n} w_i B_{i,k,{\bf t}}(t)} . $$
 
 In addition to the data of a B-spline curve, the NURBS curve
 ${\bf c}$ has a sequence of weights $w_1,\ldots,w_n$.
@@ -317,8 +317,7 @@ also NURBS curves have the endpoint interpolation property.
 
 A NURBS curve is in GoTools stored using the same entities as
 non-rational spline curves. Note that the constructors of these entities assume that
-the NURBS coefficients are given in the format: $w_i p_{i,1}, \ldots
-w_i p_{i,dim},w_i$ for $i=1, \ldots n$, 
+the NURBS coefficients are given in the format: $w_i p_{i,1}, \ldots w_i p_{i,dim},w_i$, for $i=1, \ldots n$, 
 i.e., the coefficients are multiplied with the weigths.
 
 ## Spline Curve Functionality
@@ -343,8 +342,7 @@ A tensor product B-spline surface is represented by the class
 
 Mathematically, the B-spline surface is defined by the parametrization
 
-$$ {\bf s}(u,v) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}{\bf p}_{i,j} 
-	B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  $$
+$$ {\bf s}(u,v) = \sum_{i=1}^{n_1}\sum_{j=1}^{n_2}{\bf p}\_{i,j}  B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  $$
 
 with control points ${\bf p}_{i,j}$ and two variables
 (or parameters) $u$ and $v$.
