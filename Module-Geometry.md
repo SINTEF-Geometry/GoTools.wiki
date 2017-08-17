@@ -195,7 +195,7 @@ Explicitly, we define B-splines of order $k=1$ as box functions,
 
 $$ B_{i,1}(t) = 1  \quad if \quad t_i \leq t < t_{i+1} \quad and \quad 0 \quad otherwise $$
 $$ B_{i,1}(t) =
-\left\{
+\left[
 \begin{array}{ll}
 1 & \text{if} \quad t_i \leq t < t_{i+1}\\
 0 & \text{otherwise}
