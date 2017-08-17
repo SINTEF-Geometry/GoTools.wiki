@@ -193,13 +193,10 @@ of two B-splines of order $k-1$.
 Explicitly, we define B-splines of order $k=1$ as box functions,
 
 $$ B_{i,1}(t) = 1  \quad if \quad t_i \leq t < t_{i+1} \quad and \quad 0 \quad otherwise $$
-$$ B_{i,1}(t) = \left\\{ \begin{array}{ll} 1 & \text{if} \quad t_i \leq t < t_{i+1}\\\ 0 & \text{otherwise} \end{array} \right.$$
 
 and then the B-splines of order $k\geq 2$ as
 
-$$ B_{i,k}(t) = {t - t_i \over t_{i+k-1} - t_i} B_{i,k-1}(t)
-             +
-             {t_{i+k} - t \over t_{i+k} - t_{i+1}} B_{i-1,k-1}(t). $$
+$$ B_{i,k}(t) = {t - t_i \over t_{i+k-1} - t_i} B_{i,k-1}(t) + {t_{i+k} - t \over t_{i+k} - t_{i+1}} B_{i-1,k-1}(t). $$
 
 ### Basic properties
 
@@ -224,7 +221,7 @@ the start point of the B-spline curve
 equals the first control point and the end point equals the
 last control point, in other words
 
-$$ {\bf c}(t_k) = {\bf p}_1 \qquad \hbox{and} \qquad {\bf c}(t_{n+1}) = {\bf p}_n. $$
+$$ {\bf c}(t_k) = {\bf p}\_1 \qquad \hbox{and} \qquad {\bf c}(t_{n+1}) = {\bf p}_n. $$
 
 ## The Control Polygon
 
