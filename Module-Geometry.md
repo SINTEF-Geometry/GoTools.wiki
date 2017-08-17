@@ -214,15 +214,15 @@ one,
 $$ \sum_{i=1}^{n}B_{i,k,{\bf t}}(t) = 1. $$
 
 These properties combined mean that B-spline curves
-satisfy the \em convex \em hull \em property: the curve lies in the convex
+satisfy the _convex hull property_: the curve lies in the convex
 hull of its control points.
 Furthermore, the support of the B-spline basis function $B_{i,k,{\bf t}}$ is
 the interval $[t_i,t_{i+k}]$ which means that B-spline
-curves has \em local \em control: moving one control point only
+curves has _local control_: moving one control point only
 alters the curve locally.
 
 With $k$ multiple knots at the ends of the knot
-vector, B-spline curves also have the \em endpoint \em property:
+vector, B-spline curves also have the _endpoint property_:
 the start point of the B-spline curve
 equals the first control point and the end point equals the
 last control point, in other words
@@ -233,7 +233,7 @@ $$ {\bf c}(t_k) = {\bf p}_1
 
 ## The Control Polygon
 
-The \em control \em polygon of a B-spline curve is the polygonal
+The _control polygon_ of a B-spline curve is the polygonal
 arc formed by its control points,
 ${\bf p}_0, {\bf p}_1, \ldots,{\bf p}_n$.
 This means that
@@ -379,7 +379,7 @@ with respect to both parameters: $n_1 \ge k_1$ and $n_2 \ge k_2$.
 
 The properties of the representation of a B-spline surface are
 similar to the properties of the representation of a B-spline curve.
-The control points ${\bf p}_{i,j}$ form a \em control \em net as shown in
+The control points ${\bf p}_{i,j}$ form a _control net_ as shown in
 the figure below.
 The control net has similar properties to the control
 polygon of a B-spline curve, described above.
