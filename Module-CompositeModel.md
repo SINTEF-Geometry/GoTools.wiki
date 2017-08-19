@@ -1,5 +1,5 @@
 # Summary
-Contains tools for representing composite models.
+This module contains tools for representing composite models.
 
 # Dependencies
 This module depends on the following GoTools modules:
