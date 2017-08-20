@@ -24,7 +24,8 @@
   * [[trivariatemodel|Module TrivariateModel]]
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
-* File formats
+* Miscellaneous
+  * [[Namespaces]]
   * [[GoTools g2 file format]]
   * [[GoTools g22 file format]]
-* [[Namespaces]]
+  * [[API to TTL|Application Programming Interface to TTL]]
