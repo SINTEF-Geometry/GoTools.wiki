@@ -66,30 +66,23 @@ template <class DartType>
 }
 ```
 
-Consult the definition and source code of class \ref hed::Dart, which implements the dart class
-for the half-edge data structure, for a thorough example.
+Consult the definition and source code of class `hed::Dart`, which implements the `Dart` class for the half-edge data structure, for a thorough example.
 
 # TraitsType
 
-\c TraitsType can be a static class or a struct that contains functionality
-required by the functions in TTL. The purpose with \c TraitsType is twofold:
-- Let the application programmer provide topological modifiers
-  on the actual data structure that are not resolved by TTL,
-  e.g., remove a triangle from the triangulation,
-- Let the application programmer provide basic geometric calculations and thus
-  control the level of accuracy for such calculations.
+`TraitsType` can be a static class or a struct that contains functionality required by the functions in TTL. The purpose with `TraitsType` is twofold:
+- Let the application programmer provide topological modifiers on the actual data structure that are not resolved by TTL, e.g., remove a triangle from the triangulation
+- Let the application programmer provide basic geometric calculations and thus control the level of accuracy for such calculations.
 
-For example, assume that a function in TTL requires a scalar product between
-vectors in the plane, represented as darts, with the following syntax:
+For example, assume that a function in TTL requires a scalar product between vectors in the plane, represented as darts, with the following syntax:
 
-\code 
+```
 real_type scalarProduct2d(const DartType& d1, const DartType& d2)
-\endcode
+```
 
-Then this function must be implemented in the traits class together
-with the definition of \c real_type:
+Then this function must be implemented in the traits class together with the definition of `real_type`:
 
-\code
+```
 struct MyTraitsType {
   typedef double real_type;
   ...
@@ -104,18 +97,12 @@ struct MyTraitsType {
       return ttl::swapTestDelaunay<MyTraitsType>(dart);
   }
 };
-\endcode
+```
   
-The second function, \c swapTestDelaunay, implements the Delaunay swapping
-test. The function desides if the edge associated with the given dart
-should be swapped according to the \e circumcircle criterion
-(or equivalently according to the \e MaxMin angle criterion).
-In the example above, it is first examined if the edge is constrained, in which case
-false is returned. Then the test is directed back to TTL again since the
-circumcircle test is present there; see ttl::swapTestDelaunay.
-Of course, the user could also make his/her own implementation of the
-circumcircle test, e.g., by using robust schemes with exact arithmetic
-as Jonathan Richard Shewchuk does (http://www-2.cs.cmu.edu/~quake/robust.html).
+The second function, `swapTestDelaunay`, implements the Delaunay swapping test. The function decides if the edge associated with the given dart should be swapped according to the `circumcircle` criterion (or equivalently according to the `MaxMin` angle criterion).
+
+In the example above, it is first examined if the edge is constrained, in which case `false` is returned. Then the test is directed back to TTL again since the circumcircle test is present there; see `ttl::swapTestDelaunay`. Of course, the user could also make his/her own implementation of the circumcircle test, e.g., by using robust schemes with exact arithmetic,
+as is done by Jonathan Richard Shewchuk; see [http://www-2.cs.cmu.edu/~quake/robust.html].
 
 This example also illustrates the syntax
 \c functionName<MyTraitsType>(...arguments...) when calling
