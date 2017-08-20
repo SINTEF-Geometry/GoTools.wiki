@@ -21,3 +21,4 @@
     * [[trivariate examples|Module Trivariate Examples]]
   * [[trivariatemodel|Module TrivariateModel]]
   * [[viewlib|Module ViewLib]]
+* [[Examples|GoTools Examples]]
