@@ -51,74 +51,48 @@ The declaration of the function is in `ParamSurface.h`. The function compute the
 This program demonstrates the use of the class `Cone`. It is a subclass of `ElementarySurface`. The geometry space dimension of a cone is 3. The default parametrization is the angle $u\in [0,2\pi]$ and the
 distance $v\in (-\infty,\infty)$.
 
-\example const_param_curves const_param_curves.C
-\verbatim
-\endverbatim
+# Example `const_param_curves.C`
+
 The program demonstrates the use of the function
-SplineSurface::constParamCurve(double parameter, bool pardir_is_u).
-The declaration of the function is in SplineSurface.h.
+```
+SplineSurface::constParamCurve(double parameter, bool pardir_is_u)
+```
+The declaration of the function is in `SplineSurface.h`.
 
-\example coons_patch_gen coons_patch_gen.C
-\verbatim
-\endverbatim
-This program demonstrates the use of some of the functions in namespace
-CoonsPatchGen.
-The functions can be used to create a Coons Patch or a Gordon Surface.
-The functions returns a SplineSurface pointer to the created surface.
+# Example `coons_patch_gen.C`
 
-\example cylinder cylinder.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the class Cylinder.
-It is a subclass of ElementarySurface.
-The space dimension of a cylinder is 3.
-The default parametrization is the angle u from 0 to 2*PI and the
-distance v from minus infinity to plus infinity.
+This program demonstrates the use of some of the functions in namespace `CoonsPatchGen`. The functions can be used to create a Coons Patch or a Gordon Surface. The functions returns a `SplineSurface` pointer to the created surface.
 
-\example ellipse ellipse.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the class Ellipse.
-It is a subclass of ElementaryCurve.
-The space dimension of an ellipse is either 2 or 3.
-The default parametrization is an angle from 0 to 2*PI.
+# Example `cylinder.C`
 
-\example interpol_curve_free interpol_curve_free.C
-\verbatim
-\endverbatim
-This program reads a point data set from a file, interpolates a spline curve
-through the points and writes an output file with the spline curve and the
-input points.
+This program demonstrates the use of the class `Cylinder`. It is a subclass of `ElementarySurface`. The geometry space dimension of a cylinder is 3. The default parametrization is the angle $u\in [0,2\pi]$ and the distance $v\in (-\infty,\infty)$
 
-\example interpol_curve_hermite interpol_curve_hermite.C
-\verbatim
-\endverbatim
-This program reads a point data set from a file, interpolates a spline curve
-through the points and write two output files: One file with spline curve
-data and one file with tangent vectors from the input points.
+# Example `ellipse.C`
 
-\example linear_swept_surface linear_swept_surface.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the static function 'linearSweptSurface'
-in the class 'SweepSurfaceCreator'.
-The function can generate a B-spline surface by sweeping one curve along
-another. A given point on the sweeping curve will be swept along the other
-curve.
+This program demonstrates the use of the class `Ellipse`. It is a subclass of `ElementaryCurve`. The geometry space dimension of an ellipse is either 2 or 3. The default parametrization is an angle between 0 and $2\pi$.
 
-\example project_curve project_curve.C
-\verbatim
-\endverbatim
+# Example `interpol_curve_free.C`
+
+This program reads a point data set from a file, interpolates a spline curve through the points and writes an output file with the spline curve and the input points.
+
+# Example `interpol_curve_hermite.C`
+
+This program reads a point data set from a file, interpolates a spline curve through the points and write two output files: One file with spline curve data and one file with tangent vectors from the input points.
+
+# Example `linear_swept_surface.C`
+
+This program demonstrates the use of the static function `linearSweptSurface` in the class `SweepSurfaceCreator`. The function can generate a B-spline surface by sweeping one curve along another. A given point on the sweeping curve will be swept along the other curve.
+
+# Example `project_curve.C`
 This program demonstrates the use of the function
+```
 void CurveCreators::projectCurve(shared_ptr<ParamCurve>& space_cv,
                                  shared_ptr<ParamSurface>& surf,
   			            double epsge,
 			            shared_ptr<SplineCurve>& proj_cv,
 			            shared_ptr<SplineCurve>& par_cv)
-
-The function generates a cubic spline curve(order four) which lies on a given
-SplineSurface and is the projection of a given space curve (in 3D space) onto
-that surface, within a given tolerance. The given space curve should be close
+```
+The function generates a cubic spline curve (order four) that lies on a given `SplineSurface` and is the projection of a given space curve (in 3D space) onto that surface, within a given tolerance. The given space curve should be close
 to the surface.
 
 \example rotational_swept_surface rotational_swept_surface.C
