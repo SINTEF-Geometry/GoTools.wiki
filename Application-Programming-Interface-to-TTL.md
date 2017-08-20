@@ -8,13 +8,14 @@ In the following we explain how `DartType` and `TraitsType` must be implemented 
 
 # DartType
 
-The generic functions in TTL navigates in the application data structure through a "topological element" call a `dart`, which must be implemented as a struct or a class by the application programmer. A dart can be considered as a unique triple $d = (V, E, T)$, where $V$ is a node of the edge $E$, and $V$ and $E are a node and an edge of the triangle $T$; see figure a) below where a dart is indicated as an arrow. 
+The generic functions in TTL navigates in the application data structure through a "topological element" call a `dart`, which must be implemented as a struct or a class by the application programmer. A dart can be considered as a unique triple $d = (V, E, T)$, where $V$ is a node of the edge $E$, and $V$ and $E$ are a node and an edge of the triangle $T$; see figure a) below where a dart is indicated as an arrow. 
     
 \image html dart.gif
 
 TTL expects that three functions, which we call _alpha-iterators_, are present in the dart class: `alpha0()`, `alpha1()` and `alpha2()`. These functions reposition the dart in the triangulation as shown in figure b) above and return a reference to the modified art itself. Thus, `alpha0()`, `alpha1()` and `alpha2()` change the node, the edge and the triangle of the triple $d = (V, E, T)$ respectively.
 
-\note
+Note:
+
 - The _dart_ is not part of the data structure. It is a "dynamic"
   element that "moves" around in the actual application data structure when
   the alpha-iterators are applied to it. Thus, this mechanism does
@@ -49,7 +50,8 @@ public:
 Thus, the alpha-iterators change the content of the dart and
 return a reference to the dart itself.
 
-\note
+Note:
+
 - Note that \c alpha2() must return the dart itself without changing its content
   (when checked with the \c == operator) if the edge associated with the dart
   is at the boundary of the triangulation. The source code of
