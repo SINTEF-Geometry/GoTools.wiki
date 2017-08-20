@@ -1,11 +1,14 @@
 * [[Home]]
 * [[Namespaces]]
 * [[Modules]]
-  * [[GoTools Core/geometry|Module Geometry]]
-  * [[GoTools Core/creators|Module Creators]]
-  * [[GoTools Core/tesselator|Module Tesselator]]
-  * [[GoTools Core/utils|Module Utils]]
+  * GoTools Core
+    * [[geometry|Module Geometry]]
+    * [[creators|Module Creators]]
+    * [[tesselator|Module Tesselator]]
+    * [[utils|Module Utils]]
+    * examples
   * [[compositemodel|Module CompositeModel]]
+    * [[compositemodel examples|Module CompositeModel Examples]]
   * [[implicitization|Module Implicitization]]
   * [[igeslib|Module IGESlib]]
   * [[intersections|Module Intersections]]
