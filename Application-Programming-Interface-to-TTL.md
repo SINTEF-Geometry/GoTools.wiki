@@ -102,17 +102,11 @@ struct MyTraitsType {
 The second function, `swapTestDelaunay`, implements the Delaunay swapping test. The function decides if the edge associated with the given dart should be swapped according to the `circumcircle` criterion (or equivalently according to the `MaxMin` angle criterion).
 
 In the example above, it is first examined if the edge is constrained, in which case `false` is returned. Then the test is directed back to TTL again since the circumcircle test is present there; see `ttl::swapTestDelaunay`. Of course, the user could also make his/her own implementation of the circumcircle test, e.g., by using robust schemes with exact arithmetic,
-as is done by Jonathan Richard Shewchuk; see [http://www-2.cs.cmu.edu/~quake/robust.html].
+as is done by Jonathan Richard Shewchuk; see [his website](http://www-2.cs.cmu.edu/~quake/robust.html).
 
-This example also illustrates the syntax
-\c functionName<MyTraitsType>(...arguments...) when calling
-function templates using a traits class.
+This example also illustrates the syntax `functionName<MyTraitsType>(...arguments...)` when calling function templates using a traits class.
 
-Actually, scalar product between vectors, as well as cross product and other
-point and vector algebra, are also present in the the namespace \ref ttl_util.
-Assume that \c MyDart::x() and \c MyDart::y() deliver the coordinates in the
-plane of the node associated with a dart. Then the scalar product
-in \c MyTraitsType can be implementes as:
+Actually, scalar product between vectors, as well as cross product and other point and vector algebra, are also present in the the namespace `ttl_util`. Assume that `MyDart::x()` and `MyDart::y()` deliver the coordinates in the plane of the node associated with a dart. Then the scalar product in `MyTraitsType` can be implemented as:
 
 \code
 static real_type scalarProduct2d(const MyDart& v1, const MyDart& v2) {
