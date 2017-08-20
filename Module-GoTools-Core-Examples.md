@@ -95,37 +95,15 @@ void CurveCreators::projectCurve(shared_ptr<ParamCurve>& space_cv,
 The function generates a cubic spline curve (order four) that lies on a given `SplineSurface` and is the projection of a given space curve (in 3D space) onto that surface, within a given tolerance. The given space curve should be close
 to the surface.
 
-\example rotational_swept_surface rotational_swept_surface.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the static function
-\em rotationalSweptSurface in the class \em SweepSurfaceCreator.
-The function can generate a B-spline surface by rotating a curve around 
-an axis.
+# Example `rotational_swept_surface.C`
+This program demonstrates the use of the static function `rotationalSweptSurface` in the class `SweepSurfaceCreator`. The function can generate a B-spline surface by rotating a curve around an axis.
 
-\example sphere sphere.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the class Sphere.
-It is a subclass of ElementarySurface.
-The space dimension of a sphere is 3.
-The default parametrization is the angles u from 0 to 2*PI and v from
--PI/2 to +PI/2.
+# Example `sphere.C`
+This program demonstrates the use of the class `Sphere`. It is a subclass of `ElementarySurface`. The geometry space dimension of a sphere is 3. The default parametrization is the angles $u\in [0, 2\pi]$ and $v\in [-\pi/2, +\pi/2]$.
 
-\example surface_of_revolution surface_of_revolution.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the class SurfaceOfRevolution.
-SurfaceOfRevolution is swept out by a SplineCurve that is rotated
-around an axis with a complete revolution, and is thereby a
-parametric surface. The space dimension is 3.
-The curve must be such that it doesn't lead to a self-intersecting surface.
+# Example `surface_of_revolution.C`
+This program demonstrates the use of the class `SurfaceOfRevolution`. `SurfaceOfRevolution` is swept out by a `SplineCurve` that is rotated around an axis with a complete revolution, and is thereby a parametric surface. The geometry space dimension is 3. The curve must be such that it doesn't lead to a self-intersecting surface.
 
-\example torus torus.C
-\verbatim
-\endverbatim
-This program demonstrates the use of the class Torus.
-It is a subclass of ElementarySurface.
-The space dimension of a torus is 3.
-The default parametrization is the angles u along the major circle and v
-along the minor circle from 0 to 2*PI.
+# Example `torus.C`
+This program demonstrates the use of the class `Torus`. It is a subclass of `ElementarySurface`. The geometry space dimension of a torus is 3. The default parametrization is in terms of the angles $u$ along the major circle and $v$
+along the minor circle, between 0 and $2\pi$.
