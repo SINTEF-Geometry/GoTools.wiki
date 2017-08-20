@@ -108,17 +108,13 @@ This example also illustrates the syntax `functionName<MyTraitsType>(...argument
 
 Actually, scalar product between vectors, as well as cross product and other point and vector algebra, are also present in the the namespace `ttl_util`. Assume that `MyDart::x()` and `MyDart::y()` deliver the coordinates in the plane of the node associated with a dart. Then the scalar product in `MyTraitsType` can be implemented as:
 
-\code
+```
 static real_type scalarProduct2d(const MyDart& v1, const MyDart& v2) {
   MyDart v10 = v1; v10.alpha0();
   Dart v20 = v2; v20.alpha0();
   return ttl_util::scalarProduct2d(v10.x()-v1.x(), v10.y()-v1.y(), 
                                    v20.x()-v2.x(), v20.y()-v2.y());
 }
-\endcode
+```
 
-Consult the definition and source code of struct \ref hed::TTLtraits,
-which implements the traits class for the half-edge data structure.
-This example shows which members that are required in the traits class
-for running incremental Delaunay triangulation and removing nodes in
-a triangulation.
+Consult the definition and source code of struct `hed::TTLtraits`, which implements the traits class for the half-edge data structure. This example shows which members that are required in the traits class for running incremental Delaunay triangulation and removing nodes in a triangulation.
