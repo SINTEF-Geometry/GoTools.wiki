@@ -29,3 +29,4 @@
   * [[GoTools g2 file format]]
   * [[GoTools g22 file format]]
   * [[API to TTL|Application Programming Interface to TTL]]
+  * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
