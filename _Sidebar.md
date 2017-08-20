@@ -15,5 +15,6 @@
   * [[qualitymodule|Module QualityModule]]
   * [[topology|Module Topology]]
   * [[trivariate|Module Trivariate]]
+    * [[trivariate examples|Module Trivariate Examples]]
   * [[trivariatemodel|Module TrivariateModel]]
   * [[viewlib|Module ViewLib]]
