@@ -1,12 +1,12 @@
 * [[Home]]
 * [[Namespaces]]
 * [[Modules]]
-  * GoTools Core
+  * [[gotools-core|Module GoTools Core]]
     * [[geometry|Module Geometry]]
     * [[creators|Module Creators]]
     * [[tesselator|Module Tesselator]]
     * [[utils|Module Utils]]
-    * examples
+    * [[examples|Module GoTools Core Examples]]
   * [[compositemodel|Module CompositeModel]]
     * [[compositemodel examples|Module CompositeModel Examples]]
   * [[implicitization|Module Implicitization]]
