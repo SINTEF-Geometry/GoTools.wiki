@@ -44,7 +44,6 @@ public:
   MyDart& alpha1() {...; return *this;}
   MyDart& alpha2() {...; return *this;}
   };
-\endcode
 ```
 
 Thus, the alpha-iterators change the content of the dart and
@@ -52,12 +51,10 @@ return a reference to the dart itself.
 
 Note:
 
-- Note that \c alpha2() must return the dart itself without changing its content
-  (when checked with the \c == operator) if the edge associated with the dart
-  is at the boundary of the triangulation. The source code of
-  \ref ttl::isBoundaryEdge illustrates this:
+- The function `alpha2()` must return the dart itself without changing its content (when checked with the `==` _operator_) if the edge associated with the dart
+  is at the boundary of the triangulation. The source code of `ttl::isBoundaryEdge``  illustrates this:
 
-\code
+```
 template <class DartType>
   bool isBoundaryEdge(const DartType& dart) {
     
@@ -67,7 +64,7 @@ template <class DartType>
   else
     return false;
 }
-\endcode
+```
 
 Consult the definition and source code of class \ref hed::Dart, which implements the dart class
 for the half-edge data structure, for a thorough example.
