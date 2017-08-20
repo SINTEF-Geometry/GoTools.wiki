@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Namespaces]]
 * [[Examples|GoTools Example Files]]
 * [[Modules]]
   * [[gotools-core|Module GoTools Core]]
@@ -23,3 +22,4 @@
   * [[trivariatemodel|Module TrivariateModel]]
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
+* [[Namespaces]]
