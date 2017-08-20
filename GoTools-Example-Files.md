@@ -1,5 +1,3 @@
-# GoTools example files
-
 A number of example programs are created to illustrate the use of various GoTools functionality.
 
 Example programs in gotools-core:
