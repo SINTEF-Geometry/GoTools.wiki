@@ -1,5 +1,5 @@
 GoTools functionality is distributed across the following GoTools modules.
-* [[**gotools-core|Module GoTools Core**]]. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
+* **[[gotools-core|Module GoTools Core]]**. A few key modules are used by almost all the others; these have been grouped together in GoTools Core.
   * **[[geometry|Module Geometry]]**: Classes and functionality for representing, storing and manipulating parameterized geometrical objects.
   * **[[creators|Module Creators]]**: Functionality for generating curves and surfaces by approximation, blending, etc.
   * **[[tesselator|Module Tesselator]]**: Functionality for making tesselations of geometry entities.
