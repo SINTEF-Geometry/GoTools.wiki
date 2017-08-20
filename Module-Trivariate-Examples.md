@@ -1,4 +1,3 @@
-/**
 # Example `coons_patch_volume_gen.C`
 
 This program demonstrates the use of the static function `createCoonsPatch` in the namespace `CoonsPatchVolumeGen`. The function can create a new `SplineVolume` representing the Coons patch of six `SplineSurface`s, the six faces of the volume.
