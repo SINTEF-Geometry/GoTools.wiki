@@ -1,7 +1,7 @@
 * [[Home]]
 * Getting started
-  * [[Building GoTools]]
-* [[Examples|GoTools Example Files]]
+  * [[Installing GoTools]]
+  * [[Examples|GoTools Example Files]]
 * [[Modules]]
   * [[gotools-core|Module GoTools Core]]
     * [[geometry|Module Geometry]]
