@@ -11,25 +11,13 @@ The idea of this program is to sweep a set of surfaces to create a multi patch v
 The idea of this program is to read a B-rep model in the g2-file format and create a trivariate spline model. Note that the functionality works only for some classes of B-rep models.
 
 # Example `createLinSweptVol.C`
-Create a block-structured volume model from a face set describing a boundary represented solid that may be created by sweeping a planar face set along a straight line.
+Create a block-structured volume model from a face set describing a boundary-represented solid that may be created by sweeping a planar face set along a straight line.
 
-\example createRotationalVol createRotationalVol.C 
-\verbatim
-\endverbatim
-Create a block structured volume model from a face set describing a  
-boundary represented solid representing a rotational object.
+# Example `createRotationalVol.C`
+Create a block-structured volume model from a face set describing a boundary-represented solid representing a rotational object.
 
-\example createVolumeBlocks createVolumeBlocks.C
-\verbatim
-\endverbatim
-Create a block structured volume model from a face set
-consisting of possibly trimmed surfaces with arbitrary topology
-(no corner-to-corner conditions). The face set represents a boundary
-represented solid and is described in a g2-file.
+# Example `createVolumeBlocks.C`
+Create a block-structured volume model from a face set consisting of possibly trimmed surfaces with arbitrary topology (no corner-to-corner conditions). The face set represents a boundary-represented solid and is described in a g2-file.
 
-\example linearBrepToTrivariate linearBrepToTrivariate.C
-\verbatim
-\endverbatim
-The idea of this program is to read a Brep model in g2-format and check
-if it can be regenerated as a linear sweep. In that case a multi block
-trivariate spline model will be created.
+# Example `linearBrepToTrivariate.C`
+The idea of this program is to read a B-rep model in g2-format and check if it can be regenerated as a linear sweep. In that case a multi-block trivariate spline model will be created.
