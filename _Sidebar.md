@@ -1,3 +1,4 @@
+* [[Namespaces]]
 * [[Modules]]
   * [[GoTools Core/geometry|Module Geometry]]
   * [[GoTools Core/creators|Module Creators]]
