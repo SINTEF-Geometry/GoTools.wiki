@@ -22,4 +22,7 @@
   * [[trivariatemodel|Module TrivariateModel]]
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
+* File formats
+  * [[GoTools g2 file format]]
+  * [[GoTools g22 file format]]
 * [[Namespaces]]
