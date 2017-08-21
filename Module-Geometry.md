@@ -160,18 +160,23 @@ A set of B-spline basis functions is determined by the order $k$ and the knots.
 
 For example, to define a single basis function of degree one, we need three knots.
 
-[[images/linear_B_spline.gif]] "A linear B-spline (order 2) defined by three knots"
+[[images/linear_B_spline.gif]]
+
+"A linear B-spline (order 2) defined by three knots"
 
 In the figure the three knots are marked as dots.
 
-\image html linear2_B_spline.gif "Linear B-splines with multiple knots at one end"
+[[images/linear2_B_spline.gif]]
+
+"Linear B-splines with multiple knots at one end"
+
 In the figure above the two knots at each end are equal.
 
-By taking a linear combination of the three basis functions shown above,
-we can generate a linear spline function
-as shown in the next figure.
+By taking a linear combination of the three basis functions shown above, we can generate a linear spline function as shown in the next figure.
 
-\image html linear_B_spline_curve.gif "A linear B-spline curve of dimension 1 (solid) as a linear combination of a sequence of B-splines. Each B-spline (dashed) is scaled by a coefficient."
+[[images/linear_B_spline_curve.gif]]
+
+"A linear B-spline curve of dimension 1 (solid) as a linear combination of a sequence of B-splines. Each B-spline (dashed) is scaled by a coefficient."
 
 ### Quadratic B-splines
 
