@@ -325,7 +325,7 @@ also NURBS curves have the endpoint interpolation property.
 
 A NURBS curve is in GoTools stored using the same entities as
 non-rational spline curves. Note that the constructors of these entities assume that
-the NURBS coefficients are given in the format: $w_i p_{i,1}, \ldots w_i p_{i,dim},w_i$, for $i=1, \ldots n$, 
+the NURBS coefficients are given in the format: $w\_i p_{i,1}, \ldots w\_i p_{i,dim},w\_i$, for $i=1, \ldots n$, 
 i.e., the coefficients are multiplied with the weigths.
 
 ## Spline Curve Functionality
