@@ -1,5 +1,7 @@
 # Geometric Data Structures
-\image html data_structure2.gif "Simplified overview of the geometry class hierarchy"
+[[https://raw.githubusercontent.com/wiki/SINTEF-Geometry/GoTools/images/data_structure2.gif]]
+
+Simplified overview of the geometry class hierarchy
 
 The figure above shows the main geometry classes in GoTools. 
 
