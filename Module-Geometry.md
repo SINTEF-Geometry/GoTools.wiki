@@ -1,9 +1,7 @@
 # Geometric Data Structures
+
+The following image shows a simplified overview of the hierarchy of the main geometry classes in GoTools.
 [[https://raw.githubusercontent.com/wiki/SINTEF-Geometry/GoTools/images/data_structure2.gif]]
-
-Simplified overview of the geometry class hierarchy
-
-The figure above shows the main geometry classes in GoTools. 
 
 All geometric objects are of type `GeomObject`. This class has a function `instanceType`, and by calling this function, it is possible to check the concrete type of a given object. A GeomObject is `Streamable`, which means that they can be written to and read from a stream (typically a file) in a uniform way. See the [[GoTools g2-file format documentation|GoTools-g2-file-format]] for more information on this topic. Similarly, they can be created in a uniform way by the `Factory`, which is useful when you want to generate objects whose exact kind is unknown at compile time.
 
