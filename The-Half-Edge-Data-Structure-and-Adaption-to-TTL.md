@@ -4,7 +4,9 @@ An implementation of the the well-known half-edge data structure for triangulati
 # The Class Diagram
 The classes `hed::Node`, `hed::Edge` and `hed::Triangulation` represent the half-edge data structure shown as a class diagram in the figure below. (Here "Edge" denotes a half-edge). These classes, together with `hed::Dart` and `hed::TTLtraits` for adaption to TTL, are encapsulated in the namespace `hed`.
 
-\image html he_classdiagram.gif "Class Diagram for the Half-Edge Data Structure"
+[[images/he_classdiagram.gif]]
+
+_Class Diagram for the Half-Edge Data Structure_
 
 Each half-edge has a pointer to the `hed::Node` it starts from, a pointer to the next half-edge belonging to the same triangle
 (counterclockwise), and a pointer to its "twin-edge" belonging to another triangle.
