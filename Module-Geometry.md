@@ -162,13 +162,13 @@ For example, to define a single basis function of degree one, we need three knot
 
 [[images/linear_B_spline.gif]]
 
-"A linear B-spline (order 2) defined by three knots"
+_A linear B-spline (order 2) defined by three knots_
 
 In the figure the three knots are marked as dots.
 
 [[images/linear2_B_spline.gif]]
 
-"Linear B-splines with multiple knots at one end"
+_Linear B-splines with multiple knots at one end_
 
 In the figure above the two knots at each end are equal.
 
@@ -176,7 +176,7 @@ By taking a linear combination of the three basis functions shown above, we can 
 
 [[images/linear_B_spline_curve.gif]]
 
-"A linear B-spline curve of dimension 1 (solid) as a linear combination of a sequence of B-splines. Each B-spline (dashed) is scaled by a coefficient."
+_A linear B-spline curve of dimension 1 (solid) as a linear combination of a sequence of B-splines. Each B-spline (dashed) is scaled by a coefficient._
 
 ### Quadratic B-splines
 
