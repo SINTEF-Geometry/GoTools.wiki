@@ -2,7 +2,7 @@ The `Viewlib` module contains the application `goview`, which is a utility to su
 
 The application `goview` visualizes curves and surfaces read from an IGES file or from the [[GoTools internal (g2) file format|GoTools-g2-file-format]]. Currently, `goview` is not able to visualize volumes; in this case it is recommended to instead visualize the boundary surfaces.
 
-Qt is used for representing the Graphical User Interface (GUI) and OpenGL for graphics. Curves and surfaces are tessellated in the submodule [[tesselate|Module:-Tesselator]] in the module gotools-core. According to their type, curves and surfaces are approximated by triangles or line segments, which are convenient for visualization using OpenGL.
+Qt is used for representing the Graphical User Interface (GUI) and OpenGL for graphics. Curves and surfaces are tessellated in the submodule [[tesselate|Module Tesselator]] in the module gotools-core. According to their type, curves and surfaces are approximated by triangles or line segments, which are convenient for visualization using OpenGL.
 
 The model in the viewer is manipulated using the mouse keys. The left key rotates the model, the middle key is used for zooming, and the right key for translation of the model.
 
