@@ -1,4 +1,4 @@
-# Locally Refined B-Splines
+## Locally Refined B-Splines and Isogeometric Analysis
 Real-time bivariate LR-spline visualization:
 
 [![](https://img.youtube.com/vi/49789yhNz6M/0.jpg)](https://www.youtube.com/watch?v=49789yhNz6M)
