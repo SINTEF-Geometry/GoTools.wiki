@@ -7,7 +7,7 @@ This module depends on:
 
 # Data Structures
 
-[[images/data_structure.svg]]
+[[images/data_structure.gif]]
 
 _Simplified overview of the geometry class hierarchy_
 
