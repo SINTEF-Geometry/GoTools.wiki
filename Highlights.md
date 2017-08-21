@@ -14,3 +14,7 @@ Direct interactive visualization of LR-spline volumes for scalar and vector fiel
 LR-spline volume visualization:
 
 [![](https://img.youtube.com/vi/ZnUl35qK3No/0.jpg)](https://www.youtube.com/watch?v=ZnUl35qK3No)
+
+Isogeometric volume visualization:
+
+[![](https://img.youtube.com/vi/-X3q7cpMIEM/0.jpg)](https://www.youtube.com/watch?v=-X3q7cpMIEM)
