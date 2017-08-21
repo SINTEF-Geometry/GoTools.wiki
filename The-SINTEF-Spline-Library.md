@@ -5,3 +5,4 @@ GoTools depends on, and comes included with, the SINTEF Spline Library (SISL), w
 # Resources
 * [GitHub repository](https://github.com/SINTEF-Geometry/SISL)
 * [Project website](http://www.sintef.no/projectweb/geometry-toolkits/sisl/)
+* [Reference manual](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/sisl/manual.pdf)
