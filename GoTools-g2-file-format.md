@@ -175,7 +175,7 @@ The object body of a `SplineSurface` takes the following format:
 - the knot vector in the second parameter direction
 - the surface coefficients
 
-The surface coefficients are provided in a sequence, row-wise and from top to bottom (reflected lexicographic order), 
+The surface coefficients are provided in a sequence, row-wise and from top to bottom in the [[reflected lexicographic order]], 
 
 $$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
 $$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
@@ -436,7 +436,7 @@ The `SplineVolume` entity is placed in the module `trivariate`, and its object b
 - the knot vector in the third parameter direction
 - the volume coefficients
 
-The volume coefficients are provided in a sequence, unfolding the tensor in the successive parameter directions (reflected lexicographic order), i.e.,
+The volume coefficients are provided in a sequence as in the [[reflected lexicographic order]], i.e.,
 $$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}),$$
 $$ ...,$$
 $$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),$$

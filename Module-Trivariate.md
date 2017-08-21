@@ -33,7 +33,7 @@ The following is a list of the components of the representation:
 * ${\bf w}$: The knot vector of the B-splines with respect to the third parameter,  ${\bf w} = (w_1,w_2,\ldots,w_{n_3+k_3})$.
 * ${\bf p}$: The control points of the B-spline volume, $c_{d,i,j,h}$, $d=1,\ldots,dim$, $i=1,\ldots,n_1$, $j=1,\ldots,n_2$, $h=1,\ldots,n_3$.
   When $dim = 3$, we have
-  The volume coefficients are provided in a sequence, unfolding the tensor in the successive parameter directions (reflected lexicographic order), i.e.,
+  The volume coefficients are provided in a sequence in the [[reflected lexicographic order|Reflected-lexicographic-order]], i.e.,
 $$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n_1,1,1}, y_{n_1,1,1}, z_{n_1,1,1}),$$
 $$ ...,$$
 $$(x_{1,n_2,1}, y_{1,n_2,1}, z_{1,n_2,1}),  ..., (x_{n_1,n_2,1}, y_{n_1,n_2,1}, z_{n_1,n_2,1}),$$

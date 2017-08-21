@@ -1,3 +1,4 @@
+# Building GoTools
 This GoTools package uses CMake to generate a Makefile (on Linux) or MS Visual Studio project file (on Windows).
 
 For information on using CMake, see [www.cmake.org](http://www.cmake.org).
