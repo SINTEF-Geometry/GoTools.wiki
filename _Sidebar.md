@@ -25,8 +25,8 @@
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
 * Dependencies
-  * SISL
-  * TTL
+  * [SISL|Module SISL]
+  * [TTL|Module TTL]
     * [[API to TTL|Application Programming Interface to TTL]]
     * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
 * Miscellaneous
