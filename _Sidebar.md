@@ -24,6 +24,8 @@
   * [[trivariatemodel|Module TrivariateModel]]
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
+* Dependencies
+  * TTL
 * Miscellaneous
   * [[Namespaces]]
   * [[GoTools g2 file format]]
