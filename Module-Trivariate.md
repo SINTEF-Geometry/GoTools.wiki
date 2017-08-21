@@ -7,9 +7,9 @@ This module depends on:
 
 # Data Structures
 
-![]()
-\image html data_structure.gif "Simplified overview of the geometry class hierarchy" 
-\image latex data_structure.eps "Simplified overview of the geometry class hierarchy" 
+[[images/data_structure.gif]]
+
+_Simplified overview of the geometry class hierarchy_
 
 The figure above shows the main geometric classes in GoTools and how they are divided between modules. 
 
