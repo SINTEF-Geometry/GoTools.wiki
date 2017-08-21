@@ -19,5 +19,5 @@ GoTools functionality is distributed across the following GoTools modules.
 
 In addition GoTools depends on the following libraries, which are included for convenience:
 * [**SISL**](http://www.sintef.no/projectweb/geometry-toolkits/sisl/): SINTEF's spline library, available with GPL license.
-* [**TTL**](http://www.sintef.no/Projectweb/Geometry-Toolkits/TTL): SINTEF's a generic triangulation library, available with GPL license.
+* [**TTL**](http://www.sintef.no/Projectweb/Geometry-Toolkits/TTL): SINTEF's generic triangulation library, available with GPL license.
 * [**newmat**](http://www.robertnz.net/): Robert Davies' library for matrix operations, available with a permissive license.
