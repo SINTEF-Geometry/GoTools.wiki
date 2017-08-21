@@ -416,7 +416,7 @@ _A basis function of degree one in both variables_
 A NURBS (Non-Uniform Rational B-Spline) surface is a generalization
 of a B-spline surface,
 
-$$ {\bf s}(u,v) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j} {\bf p}\_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  \over \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)}. $$
+$$ {\bf s}(u,v) = {\sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w\_{i,j} {\bf p}\_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)  \over \sum_{i=1}^{n_1}\sum_{j=1}^{n_2} w\_{i,j} B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v)}. $$
 
 In addition to the data of a B-spline surface, the NURBS surface
 has a weights $w_{i,j}$.
@@ -429,9 +429,9 @@ The representation of a NURBS surface is the same as for a B-spline surface
 except that it also includes
 
 * ${\bf w}$: The weights of the NURBS surface,
-           $w_{i,j}$, $i=1,\ldots,n_1$, $j=1,\ldots,n_2$, so
-          ${\bf w} = (w_{1,1},w_{2,1},\ldots,w_{n_1,1},\ldots$,
-                  $w_{1,2},\ldots,w_{n_1,n_2})$.
+           $w\_{i,j}$, $i=1,\ldots,n_1$, $j=1,\ldots,n_2$, so
+          ${\bf w} = (w\_{1,1},w\_{2,1},\ldots,w\_{n_1,1},\ldots$,
+                  $w\_{1,2},\ldots,w\_{n_1,n_2})$.
 
 The weights are required to be strictly positive: $w_{i,j} > 0$.
 
