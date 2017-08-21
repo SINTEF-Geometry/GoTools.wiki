@@ -26,7 +26,7 @@
     * [[examples|Module TrivariateModel Examples]]
   * [[viewlib|Module ViewLib]]
 * Dependencies
-  * [SISL](http://www.sintef.no/projectweb/geometry-toolkits/sisl/)
+  * [[SISL]]
   * [TTL](http://www.sintef.no/Projectweb/Geometry-Toolkits/TTL)
     * [[API to TTL|Application Programming Interface to TTL]]
     * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
