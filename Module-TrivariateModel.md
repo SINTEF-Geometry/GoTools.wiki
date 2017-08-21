@@ -7,7 +7,9 @@ The module depends on:
 - Modules that `compositemodel` depends upon 
 
 # Volume Topology
-\image html vol_topology.gif "Topology structures for a volume model. The GoTools class names are given in brackets"
+[[images/vol_topology.gif]]
+
+_Topology structures for a volume model. The GoTools class names are given in brackets._
 
 The volume topology in GoTools is an extension to the boundary-represented topology implemented in the module `compositemodel`. However, in contrast to the boundary-represented topology, the volume topology is not manifold. Thus, we can expect more than two faces to meet in an edge.
 
@@ -19,7 +21,9 @@ The top entity in the topology structure is the volume model (`VolumeModel`), wh
 A face is limited by a number of loops of type `Loop` that are sequences of edges of type `ftEdge`. In this context, the face is used to represent adjacency between volumes. An edge is limited by two vertices of type `Vertex`.
 
 # Volume Model
-\image html composite_data_struct.gif "The inheritance tree for a volume model"
+[[images/composite_data_struct.gif]]
+
+_The inheritance tree for a volume model_
 
 `VolumeModel` is a `CompositeModel` as illustrated in the figure above. As such it inherites a function interface, but some methods are not implemented. Thus, the class is incomplete, but not in the sense of being a topological entity.
 
