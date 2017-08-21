@@ -190,7 +190,9 @@ on the left and a corresponding line from 0 to 1,
 the second product between the linear B-spline
 on the right and a corresponding line from 1 to 0.
 
-\image html quadratic_B_spline_curve.gif "A quadratic B-spline (solid) as a weighted (dashed) linear combination of linear B-splines (solid)"
+[[images/quadratic_B_spline_curve.gif]]
+
+_A quadratic B-spline (solid) as a weighted (dashed) linear combination of linear B-splines (solid)_
 
 ### Higher-order B-splines
 
@@ -244,14 +246,18 @@ A higher order B-spline curve tends to smooth
 the control polygon and at the same time mimic its shape.
 For example, if the control polygon is convex, so is the B-spline curve.
 
-\image html B_spline_curves.gif "Linear, quadratic, and cubic planar B-spline curves sharing the same control polygon"
+[[images/B_spline_curves.gif]]
+
+_Linear, quadratic, and cubic planar B-spline curves sharing the same control polygon_
 
 Another property of the control polygon is that it will get closer
 to the curve if it is redefined by inserting knots into the curve
 and thereby increasing the number of control points. This can be seen in the next
 figure. In the limit, the refinement of the control polygon converges to its B-spline curve.
 
-\image html cubic_B_spline_curve.gif "The cubic B-spline curve shown above with a redefined knot vector"
+[[images/cubic_B_spline_curve.gif]]
+
+_The cubic B-spline curve shown above with a redefined knot vector_
 
 ## The Knot Vector
 
@@ -262,7 +268,9 @@ The knots of a B-spline curve describe the following properties of the curve:
 
 Although the curves in the figure below have the same control polygon, they have different knot vectors and therefore different parametrizations.
 
-\image html two_curves.gif "Two quadratic planar B-spline curves with identical control polygons but different knot vectors"
+[[images/two_curves.gif]]
+
+_Two quadratic planar B-spline curves with identical control polygons but different knot vectors_
 
 This example is not meant as an encouragement to use
 parameterization for modelling, rather to make users
@@ -283,7 +291,9 @@ Normally, B-spline curves in GoTools are expected to be continuous.
 For many algorithms, curves should
 be continuously differentiable ($C^1$).
 
-\image html quadratic_B_spline_curve2.gif "A quadratic B-spline curve with two inner knots"
+[[images/quadratic_B_spline_curve2.gif]]
+
+_A quadratic B-spline curve with two inner knots_
 
 ## NURBS Curves
 
@@ -380,7 +390,9 @@ the figure below.
 The control net has similar properties to the control
 polygon of a B-spline curve, described above.
 
-\image html surf1.gif "A B-spline surface and its control net" width=10cm
+[[images/surf1.gif]]
+
+_A B-spline surface and its control net_
 
 ## The Basis Functions
 
@@ -395,7 +407,9 @@ knots have multiplicity one, then the surface basis functions are
 pyramid-shaped.
 For higher degrees, the surface basis functions are bell shaped.
 
-\image html surface_basis_function.gif "A basis function of degree one in both variables"
+[[images/surface_basis_function.gif]]
+
+_A basis function of degree one in both variables_
 
 ## NURBS Surfaces
 
