@@ -51,7 +51,7 @@ The properties of the representation of a B-spline volume are similar to the pro
 ## The basis functions
 A basis function of a B-spline volume, represented by the class `BsplineBasis`, is the product of three basis functions corresponding to B-spline curves,
 $$  B_{i,k_1,{\bf u}}(u) B_{j,k_2,{\bf v}}(v) B_{h,k_3,{\bf w}}(w). $$
-Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w_h,w_{h+k_3}]$.
+Its support is the box $[u_i,u_{i+k_1}] \times [v_j,v_{j+k_2}] \times [w\_h,w\_{h+k_3}]$.
 
 ## NURBS volumes
 A NURBS (Non-Uniform Rational B-Spline) volume is a generalization of a B-spline volume,
