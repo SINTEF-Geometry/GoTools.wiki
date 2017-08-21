@@ -1,7 +1,7 @@
 # Geometric Data Structures
 
 The following image shows a simplified overview of the hierarchy of the main geometry classes in GoTools.
-[[https://raw.githubusercontent.com/wiki/SINTEF-Geometry/GoTools/images/data_structure2.gif]]
+[[images/data_structure2.gif|align=center]
 
 All geometric objects are of type `GeomObject`. This class has a function `instanceType`, and by calling this function, it is possible to check the concrete type of a given object. A GeomObject is `Streamable`, which means that they can be written to and read from a stream (typically a file) in a uniform way. See the [[GoTools g2-file format documentation|GoTools-g2-file-format]] for more information on this topic. Similarly, they can be created in a uniform way by the `Factory`, which is useful when you want to generate objects whose exact kind is unknown at compile time.
 
@@ -159,7 +159,10 @@ A set of B-spline basis functions is determined by the order $k$ and the knots.
 
 For example, to define a single basis function of degree one, we need three knots.
 
-\image html linear_B_spline.gif "A linear B-spline (order 2) defined by three knots"
+[[images/linear_B_spline.gif]]
+
+"A linear B-spline (order 2) defined by three knots"
+
 In the figure the three knots are marked as dots.
 
 \image html linear2_B_spline.gif "Linear B-splines with multiple knots at one end"
