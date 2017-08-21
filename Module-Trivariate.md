@@ -30,7 +30,7 @@ The following is a list of the components of the representation:
 * $k_3$: The order of the B-splines in the third parameter.
 * ${\bf u}$: The knot vector of the B-splines with respect to the first parameter,  ${\bf u} = (u_1,u_2,\ldots,u_{n_1+k_1})$.
 * ${\bf v}$: The knot vector of the B-splines with respect to the second parameter, ${\bf v} = (v_1,v_2,\ldots,v_{n_2+k_2})$.
-* ${\bf w}$: The knot vector of the B-splines with respect to the third parameter,  ${\bf w} = (w_1,w_2,\ldots,w_{n_3+k_3})$.
+* ${\bf w}$: The knot vector of the B-splines with respect to the third parameter,  ${\bf w} = (w\_1,w\_2,\ldots,w\_{n_3+k_3})$.
 * ${\bf p}$: The control points of the B-spline volume, $c_{d,i,j,h}$, $d=1,\ldots,dim$, $i=1,\ldots,n_1$, $j=1,\ldots,n_2$, $h=1,\ldots,n_3$.
   When $dim = 3$, we have
   The volume coefficients are provided in a sequence in the [[reflected lexicographic order|Reflected-lexicographic-order]], i.e.,
