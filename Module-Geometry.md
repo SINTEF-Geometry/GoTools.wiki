@@ -300,7 +300,7 @@ _A quadratic B-spline curve with two inner knots_
 A NURBS (Non-Uniform Rational B-Spline) curve is a generalization
 of a B-spline curve,
 
-$$ {\bf c}(t) = {\sum_{i=1}^{n} w_i {\bf p}\_i B_{i,k,{\bf t}}(t) \over \sum_{i=1}^{n} w_i B_{i,k,{\bf t}}(t)} . $$
+$$ {\bf c}(t) = {\sum_{i=1}^{n} w\_i {\bf p}\_i B_{i,k,{\bf t}}(t) \over \sum_{i=1}^{n} w_i B_{i,k,{\bf t}}(t)} . $$
 
 In addition to the data of a B-spline curve, the NURBS curve
 ${\bf c}$ has a sequence of weights $w_1,\ldots,w_n$.
