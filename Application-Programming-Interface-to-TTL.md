@@ -2,7 +2,7 @@ There are two interface channels between TTL and the application data structure:
 
 TTL consists of two namespaces with generic functions: `ttl` contains the main interface and `ttl_util` contains utility functions that can also be used by the application programmer. The figure below shows the (simple) architecture of an application using TTL.
 
-\image html api.gif
+[[images/api.gif]]
 
 In the following we explain how `DartType` and `TraitsType` must be implemented as an interface to the actual data structure. <For more details see the \ref publications "literature".>
 
@@ -10,7 +10,7 @@ In the following we explain how `DartType` and `TraitsType` must be implemented 
 
 The generic functions in TTL navigates in the application data structure through a "topological element" call a `dart`, which must be implemented as a struct or a class by the application programmer. A dart can be considered as a unique triple $d = (V, E, T)$, where $V$ is a node of the edge $E$, and $V$ and $E$ are a node and an edge of the triangle $T$; see figure a) below where a dart is indicated as an arrow. 
     
-\image html dart.gif
+[[images/dart.gif]]
 
 TTL expects that three functions, which we call _alpha-iterators_, are present in the dart class: `alpha0()`, `alpha1()` and `alpha2()`. These functions reposition the dart in the triangulation as shown in figure b) above and return a reference to the modified art itself. Thus, `alpha0()`, `alpha1()` and `alpha2()` change the node, the edge and the triangle of the triple $d = (V, E, T)$ respectively.
 
