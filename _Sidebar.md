@@ -3,6 +3,10 @@
   * [[Installing GoTools]]
   * [[Examples|GoTools Example Files]]
 * [[Highlights]]
+* Miscellaneous
+  * [[Namespaces]]
+  * [[GoTools g2 file format]]
+  * [[GoTools g22 file format]]
 * [[Modules]]
   * [[gotools-core|Module GoTools Core]]
     * [[geometry|Module Geometry]]
@@ -31,7 +35,3 @@
     * [[API to TTL|Application Programming Interface to TTL]]
     * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
   * [newmat](http://www.robertnz.net/)
-* Miscellaneous
-  * [[Namespaces]]
-  * [[GoTools g2 file format]]
-  * [[GoTools g22 file format]]
