@@ -4,3 +4,5 @@ A few key modules are used by almost all the others; these have been grouped tog
 * **[[tesselator|Module Tesselator]]**: Functionality for making tesselations of geometry entities.
 * **[[utils|Module Utils]]**: General, low-level functionality.
 
+See the [[GoTools Core examples|Module GoTools Core Examples]].
+
