@@ -1,5 +1,5 @@
 # Summary
-The Initial Graphics Exchange Specification (IGES) is a vendor-neutral data format that allows the digital exchange of information among CAD systems. The IGESlib GoTools module contains functionality for reading and writing IGES files and for converting between an IGES file and the [[internal file format|GoTools g2 file format]] of GoTools.
+The [Initial Graphics Exchange Specification](https://github.com/SINTEF-Geometry/GoTools/blob/working/igeslib/iges53.pdf) (IGES) is a vendor-neutral data format that allows the digital exchange of information among CAD systems. The IGESlib GoTools module contains functionality for reading and writing IGES files and for converting between an IGES file and the [[internal file format|GoTools g2 file format]] of GoTools.
 
 # How it works
 The content of an IGES file is transferred to the application as a vector of type `GeomObject`. By checking the type of each object, the model can be stored and handled in the GoTools environment.
