@@ -2,7 +2,8 @@
 This module contains tools for representing composite models.
 
 [[images/B-rep-solid.png]]
-_Topology structures for a boundary-represented solid, with corresponding GoTools shown in parentheses_
+
+_Topological structures for a boundary-represented solid, with corresponding GoTools shown in parentheses_
 
 # Dependencies
 This module depends on the following GoTools modules:
