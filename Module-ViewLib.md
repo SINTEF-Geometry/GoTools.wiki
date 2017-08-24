@@ -22,3 +22,6 @@ Note that `goview` is offered as a utility and not a product. In particular ther
 * OpenGL and GLUT: https://www.opengl.org
 * Boost: http://www.boost.org
 
+# Resources
+* Jens Olav Nygaard, [Difficult cases for spline2mesh](https://github.com/SINTEF-Geometry/GoTools/blob/working/viewlib/trickycases.pdf)
+
