@@ -1,0 +1,1 @@
+* Franz G. Fuchs, Oliver J. D. Barrowclough, Jon M. Hjelmervik, Heidi E. I. Dahl, _Direct interactive visualization of locally refined spline volumes for scalar and vector fields_, https://arxiv.org/abs/1707.01170
