@@ -8,3 +8,4 @@ GoTools is offered with the [GNU Affero General Public License version 3](http:/
 * [[Doxygen reference manual pdf|images/refman.pdf]]
 * [Old Doxygen documentation](http://www.sintef.no/globalassets/upload/ikt/9011/geometri/gotools_core/gotools_core_doc/index.html)
 * [Old GoTools website](http://www.sintef.no/projectweb/geometry-toolkits/gotools/)
+* [[List of publications using GoTools]]
