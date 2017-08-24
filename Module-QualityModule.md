@@ -3,6 +3,9 @@ The GoTools module `QualityModule` consists of a set of tools for checking the q
 # Tolerances
 The tests make use of the tolerances associated with a surface model. The two tolerances `gap` and `neighbour` refer to distances and should satisfy `gap` < `neighbour`. The two angular tolerances `bend` and `kink` are given in radians and should satify `kink` < `bend`. In each case a factor 10 makes sense if no additional details are known. However, if the `gap` tolerance is really small, a larger factor should be used.
 
+**`approxtol`**: This tolerance is only required by `SurfaceModel`. The tolerance restricts the approximation error in functions where an approximation is performed. However, the current version of `SurfaceModel` does not perform 
+ pproximation. Thus, the tolerance is superflous and not used. In principle, any value could be given. More appropriate would be to give values in the range $[10^{-4}, 10^{−1}]$ depending on the geometric size of the surface model.
+
 **`gap`**: 
 CAD models are seen as continuous if they are continuous within this tolerance. If the distance between two points is less than this tolerance, they are viewed as identical. A reasonable tolerance is in the range $[10^{-6}, 10^{-2}]$, but it depends on the expected quality of a model.
 
