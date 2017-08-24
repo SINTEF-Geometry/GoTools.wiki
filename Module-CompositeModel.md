@@ -5,6 +5,10 @@ This module contains tools for representing composite models.
 
 _Topological structures for a boundary-represented solid, with corresponding GoTools shown in parentheses_
 
+[[images/CompositeModel-inheritance-tree.png]]
+
+_The `CompositeModel` inheritance tree_
+
 # Dependencies
 This module depends on the following GoTools modules:
 - GoTools Core
