@@ -1,7 +1,7 @@
 # B-rep topology
 Usually A CAD model cannot be represented by a single geometry entity, like the ones in the `gotools-core` module. The need for sets of entities, adjacency analysis and representation of adjacency arises. In addition there is a need for topological structures. The following figure shows the current topology classes in GoTools.
 
-[[images/B-rep-solid2.png]]
+[[images/B-rep-solid.png]]
 
 _Topological structures for a boundary-represented solid, with corresponding GoTools shown in parentheses_
 
