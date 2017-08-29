@@ -12,4 +12,4 @@ GoTools represent only geometric entities. Thus, IGES entities like annotation, 
 The topological entities specified in IGES 5.3 are not handled by the current version of the IGES converter. Thus, the entities vertex, edge, edge list, loop, face and shell are not handled. However, the geometric entities corresponding to these topological entities will be read. Colour information is read.
 
 # Resources
-1. [IGES 5.3 --- An American national standard](https://github.com/SINTEF-Geometry/GoTools/blob/working/igeslib/iges53.pdf)
+1. [IGES 5.3 --- An American national standard](https://web.archive.org/web/20120821190122/http://www.uspro.org/documents/IGES5-3_forDownload.pdf)
