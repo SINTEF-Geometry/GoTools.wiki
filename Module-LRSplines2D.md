@@ -1,0 +1,15 @@
+# LR-mesh
+
+__Box__. Given an integer $d\geq 1$, a _box in $\mathbb{R}^d$_ is a Cartesian product $\beta = J_1 \times \cdots \times J_d \subset \mathbb{R}^d$, where each $J_k = [a_k, b_k]$ with $a_k\leq b_k$ is a closed finite interval in $\mathbb{R}$. We write $\dim \beta$ for the _dimension_ of $\beta$, defined as the number of intervals $J_k$ for which $a_k\neq b_k$. We call $\beta$ an $\ell$-box if $\dim \beta = \ell$.
+
+If $\dim \beta = d$ then $\beta$ is called an _element_, while if $\dim \beta = d-1$, then there exists exactly one $k$ such that $J_k$ has a single element, i.e., the box has zero thickness in the $k$-th direction. In this case $\beta$ is called a _mesh-rectangle_ or a _$k$-mesh-rectangle_.
+
+__Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _box partition_ $\mathcal{E} = \{\beta_1, \ldots, \beta_n\}$ of $\Omega$ is a finite collection of $d$-boxes in $\mathbb{R}^d$ such that $\beta_1\cup \cdots\cup \beta_n = \Omega$ and $\mathring{\beta}_i \cap \mathring{\beta}_j = \emptyset$ whenever $i\neq j$.
+
+In order to allow for different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
+
+
+- A _$k$-constant split_ is a union $\gamma = \bigcup_i \gamma_i$ of $k$-meshrectangles $\gamma_i$ ...
+- A ($\mu$-extended) _LR-mesh_ is a $\mu$-extended box-mesh $(\mathcal{M}, \mu)$, recursively defined as either
+  - $(\mathcal{M}, \mu)$ is a $\mu$-extended tensor-mesh, or
+  - $(\mathcal{M}, \mu) = (\overline{\mathcal{M}} \cup \gamma, \overline{\mu})$, where $(\overline{\mathcal{M}}, \overline{\mu})$ is a $\mu$-extended LR-mesh and $\gamma$ is a constant split of $(\overline{\mathcal{M}}, \overline{\mu})$.
