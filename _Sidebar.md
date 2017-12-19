@@ -44,3 +44,4 @@
   * [[Boost|Boost Library]]
   * [[Qt|Qt Library]]
   * [[Pugixml|Pugixml Library]]
+  * [[JsonCpp|JsonCpp Library]]
