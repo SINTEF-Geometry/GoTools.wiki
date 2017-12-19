@@ -1,6 +1,6 @@
 ## Introduction
 
-Boost is used for C++11 features, such as shared_ptrs, when the compiler doesn't support C++11.
+Boost is used for C++11 features, such as shared_ptrs, when the compiler doesn't support C++11. It is needed for running the unit tests.
 
 ## Boost Software License - Version 1.0 - August 17th, 2003
 
