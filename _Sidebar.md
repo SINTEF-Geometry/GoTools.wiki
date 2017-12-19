@@ -42,4 +42,5 @@
     * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
   * [[newmat|newmat]]
   * [[Boost|Boost Library]]
-  * [[Qt Library|Qt Library]]
+  * [[Qt|Qt Library]]
+  * [[Pugixml|Pugixml Library]]
