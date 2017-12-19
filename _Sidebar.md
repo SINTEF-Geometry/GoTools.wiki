@@ -40,4 +40,4 @@
   * [[TTL|The Triangulation Template Library]]
     * [[API to TTL|Application Programming Interface to TTL]]
     * [[Half-edge data structure|The Half-Edge Data Structure and Adaption to TTL]]
-  * [newmat](http://www.robertnz.net/)
+  * [[newmat|newmat]]
