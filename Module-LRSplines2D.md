@@ -9,6 +9,9 @@ __Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _b
 __Tensor-mesh__. A special case is the _tensor-mesh_ $\mathcal{E} = \\{[a_{1,i_1},a_{1,i_1+1}]\times\cdots\times[a_{d,i_d},a_{d,i_d+1}] : 1\leq i_k\leq n_k - 1, k = 1,\ldots, d\\}$,
 for given sequences $a_{k,1} < \cdots < a_{k,n_k}$, where $k=1,\ldots,d$.
 
+__LR-mesh__. LR-meshes are constructed by successive refinement of box-meshes such that in each refinement at least one $d$-box is split in two by a mesh-rectangle $\gamma$, or by increasing multiplicity as follows:
+
+Splits:
 In order to consider splines on the domain $\Omega$ with different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
 
 
