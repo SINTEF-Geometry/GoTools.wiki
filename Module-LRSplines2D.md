@@ -11,9 +11,9 @@ __Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _b
 __Tensor-mesh__. A special case is the _tensor-mesh_ $\mathcal{E} = \\{[a_{1,i_1},a_{1,i_1+1}]\times\cdots\times[a_{d,i_d},a_{d,i_d+1}] : 1\leq i_k\leq n_k - 1, k = 1,\ldots, d\\}$,
 for given sequences $a_{k,1} < \cdots < a_{k,n_k}$, where $k=1,\ldots,d$.
 
-__LR-mesh__. LR-meshes are constructed by successive refinement of box-meshes such that in each refinement at least one $d$-box is split in two by a mesh-rectangle $\gamma$, or by increasing multiplicity as follows:
+__LR-mesh__. LR-meshes are constructed by successive refinement of box-meshes such that in each refinement at least one $d$-box is split in two by a mesh-rectangle $\gamma$, or by increasing multiplicity as below.
 
-Splits:
+__Splits__. Given a mesh-rectangle $\gamma$ and a $d$-box $\beta$ in $\mathbb{R}^d$, we say that $\gamma$ _splits_ $\beta$ if $\beta \backslash \gamma$ is not connected. Moreover, $\gamma$ is a _minimal split_ of $\beta$ if it splits $\beta$ and $\gamma \subset \beta$. Let be given a box partition $\mathcal{E}$ of a $d$-box $\Omega$ and a mesh-rectangle $\gamma$ in $\mathbb{R}^d$. Then $\gamma$ _splits_ $\mathcal{E}$ if $\gamma$ is a finite union $\bigcup_i \gamma_i$ of mesh-rectangles such that each $\gamma_i$ is either a minimal split of a box in $\mathcal{E}$, or is an existing mesh-rectangle in $\mathcal{M}(\mathcal{E})$.
 
 
 - A _$k$-constant split_ is a union $\gamma = \bigcup_i \gamma_i$ of $k$-meshrectangles $\gamma_i$ ...
