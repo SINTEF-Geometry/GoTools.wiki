@@ -4,6 +4,8 @@ __Box__. Given an integer $d\geq 1$, a _box in $\mathbb{R}^d$_ is a Cartesian pr
 
 If $\dim \beta = d$ then $\beta$ is called an _element_, while if $\dim \beta = d-1$, then there exists exactly one $k$ such that $J_k$ has a single element, i.e., the box has zero thickness in the $k$-th direction. In this case $\beta$ is called a _mesh-rectangle_ or a _$k$-mesh-rectangle_.
 
+In order to consider splines on the domain $\Omega$ with different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
+
 __Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _box partition_ $\mathcal{E} = \\{\beta_1, \ldots, \beta_n\\}$ of $\Omega$ is a finite collection of $d$-boxes in $\mathbb{R}^d$ such that $\beta_1\cup \cdots\cup \beta_n = \Omega$ and $\mathring{\beta}_i \cap \mathring{\beta}_j = \emptyset$ whenever $i\neq j$.
 
 __Tensor-mesh__. A special case is the _tensor-mesh_ $\mathcal{E} = \\{[a_{1,i_1},a_{1,i_1+1}]\times\cdots\times[a_{d,i_d},a_{d,i_d+1}] : 1\leq i_k\leq n_k - 1, k = 1,\ldots, d\\}$,
@@ -12,7 +14,6 @@ for given sequences $a_{k,1} < \cdots < a_{k,n_k}$, where $k=1,\ldots,d$.
 __LR-mesh__. LR-meshes are constructed by successive refinement of box-meshes such that in each refinement at least one $d$-box is split in two by a mesh-rectangle $\gamma$, or by increasing multiplicity as follows:
 
 Splits:
-In order to consider splines on the domain $\Omega$ with different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
 
 
 - A _$k$-constant split_ is a union $\gamma = \bigcup_i \gamma_i$ of $k$-meshrectangles $\gamma_i$ ...
