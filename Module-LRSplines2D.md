@@ -13,3 +13,6 @@ In order to consider splines on the domain $\Omega$ with different orders of con
 - A ($\mu$-extended) _LR-mesh_ is a $\mu$-extended box-mesh $(\mathcal{M}, \mu)$, recursively defined as either
   - $(\mathcal{M}, \mu)$ is a $\mu$-extended tensor-mesh, or
   - $(\mathcal{M}, \mu) = (\overline{\mathcal{M}} \cup \gamma, \overline{\mu})$, where $(\overline{\mathcal{M}}, \overline{\mu})$ is a $\mu$-extended LR-mesh and $\gamma$ is a constant split of $(\overline{\mathcal{M}}, \overline{\mu})$.
+
+# Sources
+* T. Dokken, T. Lyche, K.F. Pettersen. [_Polynomial splines over locally refined box-partitions_](https://doi.org/10.1016/j.cagd.2012.12.005), Computer Aided Geometric Design, Volume 30, Issue 3, March 2013, Pages 331--356 
