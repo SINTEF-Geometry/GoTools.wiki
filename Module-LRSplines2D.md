@@ -6,7 +6,7 @@ If $\dim \beta = d$ then $\beta$ is called an _element_, while if $\dim \beta = 
 
 __Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _box partition_ $\mathcal{E} = \\{\beta_1, \ldots, \beta_n\\}$ of $\Omega$ is a finite collection of $d$-boxes in $\mathbb{R}^d$ such that $\beta_1\cup \cdots\cup \beta_n = \Omega$ and $\mathring{\beta}_i \cap \mathring{\beta}_j = \emptyset$ whenever $i\neq j$.
 
-A special case is the _tensor-mesh_ $\mathcal{E} = \\{[a_{1,i_1},a_{1,i_1+1}]\times\cdots\times[a_{d,i_d},a_{d,i_d+1}] : 1\leq i_k\leq n_k - 1, k = 1,\ldots, d\\}$
+__Tensor-mesh__. A special case is the _tensor-mesh_ $\mathcal{E} = \\{[a_{1,i_1},a_{1,i_1+1}]\times\cdots\times[a_{d,i_d},a_{d,i_d+1}] : 1\leq i_k\leq n_k - 1, k = 1,\ldots, d\\}$
 
 In order to consider splines on the domain $\Omega$ with different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
 
