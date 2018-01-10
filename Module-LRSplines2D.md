@@ -4,7 +4,7 @@ __Box__. Given an integer $d\geq 1$, a _box in $\mathbb{R}^d$_ is a Cartesian pr
 
 If $\dim \beta = d$ then $\beta$ is called an _element_, while if $\dim \beta = d-1$, then there exists exactly one $k$ such that $J_k$ has a single element, i.e., the box has zero thickness in the $k$-th direction. In this case $\beta$ is called a _mesh-rectangle_ or a _$k$-mesh-rectangle_.
 
-__Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _box partition_ $\mathcal{E} = \{\beta_1, \ldots, \beta_n\}$ of $\Omega$ is a finite collection of $d$-boxes in $\mathbb{R}^d$ such that $\beta_1\cup \cdots\cup \beta_n = \Omega$ and $\mathring{\beta}_i \cap \mathring{\beta}_j = \emptyset$ whenever $i\neq j$.
+__Mesh__. Let $\Omega \subset \mathbb{R}^d$ be a $d$-box in $\mathbb{R}^d$. A _box partition_ $\mathcal{E} = \\{\beta_1, \ldots, \beta_n\\}$ of $\Omega$ is a finite collection of $d$-boxes in $\mathbb{R}^d$ such that $\beta_1\cup \cdots\cup \beta_n = \Omega$ and $\mathring{\beta}_i \cap \mathring{\beta}_j = \emptyset$ whenever $i\neq j$.
 
 In order to allow for different orders of continuity across different mesh-rectangles, it is natural to assign to each mesh-rectangle a multiplicity, encoded as a function $\mu: \mathcal{M}\longrightarrow \mathbb{N}$. The corresponding pair $(\mathcal{M}, \mu)$ is called a _$\mu$-extended box-mesh_.
 
