@@ -177,7 +177,7 @@ The main functionality is:
 
 # Dependencies Reverse engineering
 The aim is to go from a triangulated point cloud to a boundary represented
-CAD model. See [[reverse engineering]] 
+CAD model. See [[reverse engineering|Module CompositeModel reverse engineering]] 
 for more information.
 
 # Dependencies
