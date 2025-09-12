@@ -64,12 +64,12 @@ surface are drawn in black. The corresponding knots are: $u_1, u_1, u_1, u_2, u_
 direction and $v_1, v_1, v_1, v_3, v_5, v_6, v_6, v_6$ in the
 second direction. The LR-mesh is constructed by first inserting knots at
 $v_2$ and $v_4$ covering parts of the parameter domain in the second
-parameter direction follwed by knots at $u_3$ and $u_5$. Note that a new
+parameter direction followed by knots at $u_3$ and $u_5$. Note that a new
 knot line must cover the support of at least one B-spline in the current
 surface. The parameter patches limited by knot lines are denoted
 elements, `Element2D`, and serve
-a role in manouvring in the parameter domain of the surface. In
-approximation context (link to page) the elements contain data points.
+a role in maneouvring in the parameter domain of the surface. In
+approximation context the elements contain data points.
 The initial B-spline surface has 30 basis functions (B-splines) while
 the constructed LR spline surface has 42 B-splines,
 `LRSpline2D`. Some lines of the LR-mesh intersecting the
@@ -84,7 +84,7 @@ The procedure applied is the following:
     existing tensor-product B-spline. It can be an extension of an
     existing line segment, can be independent of existing line segments,
     or increase the multiplicity of an existing the line segment. Thus,
-    a line segment going from (u~5~,v~4~) to (u~5~,v~5~) is a legal
+    a line segment going from $(u_5,v_4)$ to $(u_5,v_5)$ is a legal
     choice.
 2.  Subdivide all tensor product B-splines with support that is
     completely traversed by the new line/extended line.
@@ -168,7 +168,7 @@ overlapping it and, in approximation context, data points associated to
 this domain. Element2D provides access to information about the domain
 properties, the associated B-eplines and neighbouring elements. The
 example program\
-[nvestigate_Element2D](investigate__element2_d-example.html){.el} shows
+`investigate_Element2D` shows
 how to obtain information related to the elements.
 
 ## `LRSplineSurface`
@@ -203,8 +203,7 @@ surface, `SplineSurface`, or the information defining the
 grid as input. Refinement is triggered by LRSplineSurface, but performed
 in `LRSplineUtils`.
 Given an element or a B-spline selected for refinement, a knot line
-segment that complies to the requirements, see
-[LR](lrsplines2d.html#LR){.el}, must be specified. Several options
+segment that complies to the requirements must be specified. Several options
 exists and are explained in some detail in the example
 `lrsplines2d_refine`.
 
