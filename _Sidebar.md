@@ -19,7 +19,7 @@
   * [[utils|Module Utils]]
   * [[gotools-core examples|Module GoTools Core Examples]]
 * [[compositemodel|Module CompositeModel]]
-  * [[reverse engineering|Module CompositeModel reverseengineering]]
+  * [[reverse engineering|Module CompositeModel reverse engineering]]
   * [[compositemodel examples|Module CompositeModel Examples]]
 * [[implicitization|Module Implicitization]]
 * [[igeslib|Module IGESlib]]
