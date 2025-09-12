@@ -163,8 +163,22 @@ We define a bounded line from the point (0,0,0) to (1,0,0), where the position i
 Here 120 denotes the entity number for a line and the dimension of the geometry space is 3.
 
 ### Hyperbola
+The `Hyperbola` is represented parametrically with sinh and cosh and has the storage format:
+* Spatial dimension
+* The factor corresponding to cosh
+* The factor corresponding to sinh
+* Centre
+* Plane normal (only relevant for spatial dimension equal to three)
+* First semi axis
+
 
 ### Parabola
+The `Parabola` has the storage format:
+* Spatial dimension
+* Focal distance
+* Centre
+* Plane normal (only relevant for spatial dimension equal to three)
+* First semi axis
 
 ### SplineSurface
 The object body of a `SplineSurface` takes the following format:
@@ -175,7 +189,9 @@ The object body of a `SplineSurface` takes the following format:
 - the knot vector in the second parameter direction
 - the surface coefficients
 
-The surface coefficients are provided in a sequence, row-wise and from top to bottom in the [[reflected lexicographic order]], 
+The surface coefficients are provided in a sequence, row-wise, starting from
+the coefficient corresponding to the lower left corner of the parameter domain
+and ending with the coefficient corresponding to the upper right corner.
 
 $$(x_{1,1}, y_{1,1}, z_{1,1}), (x_{2,1}, y_{2,1}, z_{2,1}), ..., (x_{n,1}, y_{n,1}, z_{n,1}),$$
 $$(x_{1,2}, y_{1,2}, z_{1,2}), (x_{2,2}, y_{2,2}, z_{2,2}), ..., (x_{n,2}, y_{n,2}, z_{n,2}),$$
@@ -255,9 +271,10 @@ The following example illustrates the format of a `BoundedSurface`. The underlyi
 In this case the two first trimming curves are linear spline curves while the last one is of order 3 (degree 2) and has one inner knot. All the curves are non-rational.
 
 ### SurfaceOnVolume
-### GoBaryPolSurface
-### GoHBSplineParamSurface
+Similar to `CurveOnSurface` is `SurfaceOnVolume` not a stand alone entity. The format is similar to CurveOnSurface: a flag on whether the parametric or spatial representation of the surface is master is followed by the type of the parametric and spatial surface and the corresponding surface description. Only the preferred surface is required to exist. Finally, flags for constant parameter surfaces and boundary surfaces are given as well as the orientation of this surface with respect to the corresponding volume.
+
 ### CompositeSurface
+A `CompositeSurface` consists of a collection of spline surfaces, and the file format contains one large SplineSurface followed by a sequence of spline surfaces from which the first is composed.
 
 ### Plane
 The object body of a `Plane` takes the following format:
@@ -378,14 +395,226 @@ The object body of a `Disc` takes the following format:
 - The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
 
 ### LRSplineSurface
-### TSplineSurface
-### Go3dsObject
-### GoHeTriang
-### GoSdTriang
-### GoQuadMesh
-### GoHybridMesh
-### ParamTriang
-### GoVrmlGeometry
+Below is an example of an `LR spline surface` with three inner knot lines traversing the entire parameter domain in the first parameter direction, and two inner knot lines traversing the entire domain and two knot lines traversing only parts of the domain in the second parameter direction. The surfaces is biquadratic, non-rational and embedded in 3D space.
+```
+293 1 0 0
+0 1e-06 
+ 5 0 1 2 3 4 
+6 0 0.5 1 1.5 2 3 
+5 1 0 3  
+1 0 1  
+1 0 1  
+1 0 1  
+1 0 3  
+
+6 1 0 3  
+2 0 1  3 0  
+1 0 1  
+2 0 1  3 0  
+1 0 1  
+1 0 3  
+
+ 36 
+ 3 0 
+ 0 0 0 1 1 
+ 4 0 0 0 1 
+4 0 0 0 1 
+
+ 3 0 
+ 1 0 0 1 1 
+ 4 0 0 1 2 
+4 0 0 0 1 
+
+ 3 0 
+ 2 0 0 1 1 
+ 4 0 1 2 3 
+4 0 0 0 1 
+
+ 3 0 
+ 3 0 0 1 1 
+ 4 1 2 3 4 
+4 0 0 0 2 
+
+ 3 0 
+ 4 0 0 1 1 
+ 4 2 3 4 4 
+4 0 0 0 2 
+
+ 3 0 
+ 5 0 0 1 1 
+ 4 3 4 4 4 
+4 0 0 0 2 
+
+ 3 0 
+ 0 0.5 0 1 1 
+ 4 0 0 0 1 
+4 0 0 1 2 
+
+ 3 0 
+ 1 0.5 0 1 1 
+ 4 0 0 1 2 
+4 0 0 1 2 
+
+ 3 0 
+ 2 0.5 0 1 1 
+ 4 0 1 2 3 
+4 0 0 1 2 
+
+ 3 0 
+ 3 1 0 1 1 
+ 4 1 2 3 4 
+4 0 0 2 4 
+
+ 3 0 
+ 4 1 0 1 1 
+ 4 2 3 4 4 
+4 0 0 2 4 
+
+ 3 0 
+ 5 1 0 1 1 
+ 4 3 4 4 4 
+4 0 0 2 4 
+
+ 3 0 
+ 0 1.25 0 1 1 
+ 4 0 0 0 1 
+4 0 1 2 3 
+
+ 3 0 
+ 1 1.25 0 1 1 
+ 4 0 0 1 2 
+4 0 1 2 3 
+
+ 3 0 
+ 2 1.25 0 1 1 
+ 4 0 1 2 3 
+4 0 1 2 3 
+
+ 3 0 
+ 3 2 2 1 1 
+ 4 1 2 3 4 
+4 0 2 4 5 
+
+ 3 0 
+ 4 2 2 1 1 
+ 4 2 3 4 4 
+4 0 2 4 5 
+
+ 3 0 
+ 5 2 0 1 1 
+ 4 3 4 4 4 
+4 0 2 4 5 
+
+ 3 0 
+ 0 1.75 0 1 1 
+ 4 0 0 0 1 
+4 1 2 3 4 
+
+ 3 0 
+ 1 1.75 0 1 1 
+ 4 0 0 1 2 
+4 1 2 3 4 
+
+ 3 0 
+ 2 1.75 0 1 1 
+ 4 0 1 2 3 
+4 1 2 3 4 
+
+ 3 0 
+ 0 2.25 0 1 1 
+ 4 0 0 0 1 
+4 2 3 4 5 
+
+ 3 0 
+ 1 2.25 0 1 1 
+ 4 0 0 1 2 
+4 2 3 4 5 
+
+ 3 0 
+ 2 2.25 0.75 1 1 
+ 4 0 1 2 3 
+4 2 3 4 5 
+
+ 3 0 
+ 3 3 3 1 1 
+ 4 1 2 3 4 
+4 2 4 5 5 
+
+ 3 0 
+ 4 3 0 1 1 
+ 4 2 3 4 4 
+4 2 4 5 5 
+
+ 3 0 
+ 5 3 0 1 1 
+ 4 3 4 4 4 
+4 2 4 5 5 
+
+ 3 0 
+ 0 3 0 1 1 
+ 4 0 0 0 1 
+4 3 4 5 5 
+
+ 3 0 
+ 1 3 0 1 1 
+ 4 0 0 1 2 
+4 3 4 5 5 
+
+ 3 0 
+ 2 3 3 1 1 
+ 4 0 1 2 3 
+4 3 4 5 5 
+
+ 3 0 
+ 0 4 0 1 1 
+ 4 0 0 0 1 
+4 4 5 5 5 
+
+ 3 0 
+ 1 4 0 1 1 
+ 4 0 0 1 2 
+4 4 5 5 5 
+
+ 3 0 
+ 2 4 1 1 1 
+ 4 0 1 2 3 
+4 4 5 5 5 
+
+ 3 0 
+ 3 4 1 1 1 
+ 4 1 2 3 4 
+4 4 5 5 5 
+
+ 3 0 
+ 4 4 0 1 1 
+ 4 2 3 4 4 
+4 4 5 5 5 
+
+ 3 0 
+ 5 4 0 1 1 
+ 4 3 4 4 4 
+4 4 5 5 5 
+```
+The first line after the header contains a flag for whether or not the surface
+is rational followed by a tolerance telling the condition for two knots being regarded as equal.
+The mesh follows next, the two first lines store the knots in the two parameter directions: The number
+of knots followed by their values.
+For each knot an encoding of the knot multiplicity is given, zero multiplicity
+means that the knot is not active in the specified interval. When the
+multiplicity changes, the index of the knot in the opposite parameter
+direction where the change takes place is given together with the new
+multiplicity.
+
+After the mesh, the coefficients follow. The number of coefficients
+are given, then the coefficients follow one by one. First the dimension of the
+geometry space is given along with the flag for a rational surface. The
+coefficient times the scaling value is given followed by the scaling value and
+the rational weight. If the surface is non-rational this weight is equal to one.
+Finally, indices into the knot vector for the active knots of the B-spline
+corresponding to the coefficient is given for the two parameter directions.
+
+
+
 
 ### PointCloud
 The object body of a `PointCloud` takes the following format:
@@ -422,9 +651,6 @@ The following is an example of a line cloud with 3 lines:
 1 1 0  1 1 1
 ```
 
-### GoTriangleSets
-### RectGrid
-
 ### SplineVolume
 The `SplineVolume` entity is placed in the module `trivariate`, and its object body takes the following format:
 - dimension of the geometry space, whether or not the volume is rational: 1=rational, 0=non-rational
@@ -436,14 +662,13 @@ The `SplineVolume` entity is placed in the module `trivariate`, and its object b
 - the knot vector in the third parameter direction
 - the volume coefficients
 
-The volume coefficients are provided in a sequence as in the [[reflected lexicographic order]], i.e.,
-$$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}),$$
-$$ ...,$$
-$$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),$$
-$$...,...,$$
-$$(x_{1,1,p}, y_{1,1,p}, z_{1,1,p}),  ..., (x_{n,1,p}, y_{n,1,p}, z_{n,1,p}),$$
-$$ ...,$$
+The volume coefficients are provided in a sequence similar to the case for the spline surface, i.e.,
+
+$$(x_{1,1,1}, y_{1,1,1}, z_{1,1,1}),  ..., (x_{n,1,1}, y_{n,1,1}, z_{n,1,1}), ...,$$
+$$(x_{1,m,1}, y_{1,m,1}, z_{1,m,1}),  ..., (x_{n,m,1}, y_{n,m,1}, z_{n,m,1}),...,...,$$
+$$(x_{1,1,p}, y_{1,1,p}, z_{1,1,p}),  ..., (x_{n,1,p}, y_{n,1,p}, z_{n,1,p}), ...,$$
 $$(x_{1,m,p}, y_{1,m,p}, z_{1,m,p}),  ..., (x_{n,m,p}, y_{n,m,p}, z_{n,m,p}).$$
+
 Here $n$ is the number of coefficients in the first parameter direction, $m$ is the number of coefficients in the second parameter direction, and $p$ is the number of coefficients in the third parameter direction.
 
 As for spline curves and spline surfaces, in the rational case the coefficients are multiplied by the weights and an extra entry (from the homogenization) is given for each coefficient.
@@ -528,3 +753,20 @@ The object body of a `TorusVolume` takes the following format:
 - Angle of revolution for the large circle
 - Whether a NURBS representation should have a degeneracy in the centre (=1) or have degenerate corners (=0)
 - The angles giving the four degeneracy points at the boundary. Not used if the flag for centre degeneracy is false.
+
+### LRSplineVolume
+The storage format for an `LR spline volume` broadly follows that of an LR spline surface. The main difference is that mesh and the B-splines relate to three parameter directions. In addition, the encoding of the mesh rectangles, describing the knot multiplicity and which knots are active in a domain, differs somewhat.
+
+### Deprecated entities
+- GoHBSplineParamSurface
+- GoBaryPolSurface 
+- TSplineSurface
+- Go3dsObject
+- GoHeTriang
+- GoSdTriang
+- GoQuadMesh
+- GoHybridMesh
+- ParamTriang
+- GoVrmlGeometry
+- GoTriangleSets
+- RectGrid

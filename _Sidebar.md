@@ -6,10 +6,9 @@
 * [[Highlights]]
 
 **Miscellaneous**
-* [[Namespaces]]
 * [[GoTools g2 file format]]
 * [[GoTools g22 file format]]
-* [[External resources]]
+* [[GoTools manual]]
 
 **Functionality**
 * [[Modules]]
@@ -18,21 +17,26 @@
   * [[creators|Module Creators]]
   * [[tesselator|Module Tesselator]]
   * [[utils|Module Utils]]
-  * [[examples|Module GoTools Core Examples]]
+  * [[gotools-core examples|Module GoTools Core Examples]]
 * [[compositemodel|Module CompositeModel]]
-  * [[examples|Module CompositeModel Examples]]
+  * [[reverse engineering|Module CompositeModel reverseengineering]]
+  * [[compositemodel examples|Module CompositeModel Examples]]
 * [[implicitization|Module Implicitization]]
 * [[igeslib|Module IGESlib]]
+  * [[igeslib examples|Module igeslib Examples]]
 * [[intersections|Module Intersections]]
 * [[isogeometric_model|Module IsogeometricModel]]
 * [[lrsplines2D|Module LRSplines2D]]
+  * [[lrsplines2D examples|Module LRSplines2D Examples]]
+* [[lrsplines3D|Module LRSplines3D]]
+  * [[lrsplines3D examples|Module LRSplines3D Examples]]
 * [[parametrization|Module Parametrization]]
 * [[qualitymodule|Module QualityModule]]
 * [[topology|Module Topology]]
 * [[trivariate|Module Trivariate]]
-  * [[examples|Module Trivariate Examples]]
+  * [[trivariate examples|Module Trivariate Examples]]
 * [[trivariatemodel|Module TrivariateModel]]
-  * [[examples|Module TrivariateModel Examples]]
+  * [[trivariatemodel examples|Module TrivariateModel Examples]]
 * [[viewlib|Module ViewLib]]
 
 **Dependencies**

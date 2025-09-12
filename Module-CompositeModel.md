@@ -174,6 +174,12 @@ The main functionality is:
 * Access to the radial edge if this entity exist. A radial edge is defined in volume model and the entity is described in the [[documentation of the `trivariatemodel` module|Module TrivariateModel]].
 * Get all surfaces meeting in this edge, with a maximum of two
 
+
+# Dependencies Reverse engineering
+The aim is to go from a triangulated point cloud to a boundary represented
+CAD model. See [[reverse engineering]] 
+for more information.
+
 # Dependencies
 This module depends on the following GoTools modules:
 - GoTools Core

@@ -40,3 +40,26 @@ The example programs in the `trivariatemodel` module are:
 - `createMidShip`
 - `mirrorAndLoft`
 - `multiPatchSweep`
+
+One example program in `igeslib`:
+- intersect_with_plane
+
+Example programs in `lrsplines2D`:
+- refine_lrsurf
+- evaluateLRSurface
+- investigate_LRSplineSurface
+- investigate_Element2D
+- approximateWithLRFunc
+- approximateParPointsWithLRSurf
+- isoContoursLRFunc
+- comparePointsLRSurf3D
+- identify_and_resolve_linear_dependence
+
+Example programs in `lrsplines3D`:
+- refine_lrvol
+- investigate_LRSplineVolume
+- investigate_Element3D
+- Bezier_extraction
+- evaluateLRVolume
+
+
