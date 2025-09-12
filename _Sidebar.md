@@ -26,7 +26,7 @@
   * [[igeslib examples|Module igeslib Examples]]
 * [[intersections|Module Intersections]]
 * [[isogeometric_model|Module IsogeometricModel]]
-* [[lrsplines2D|Module LRSplines2D]]
+* [[lrsplines2D|Module LRSplines2d]]
   * [[lrsplines2D examples|Module LRSplines2D Examples]]
 * [[lrsplines3D|Module LRSplines3D]]
   * [[lrsplines3D examples|Module LRSplines3D Examples]]
