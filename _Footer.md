@@ -5,7 +5,7 @@ rmation-and-communication-technology-ict/applied-mathematics/). Starting around 
 Tools software has been developed for a range of different applications in many different project
 s. Most of the functionality is related to geometry, and in particular spline representations of 
 geometry, see the [[highlights|Highlights]] and [[overview of functionality|Modules]]. For more i
-nformation, see the [[external resources]].
+detail, see  [[GoTools manual]].
 
 # License
 GoTools is offered with the [GNU Affero General Public License version 3](http://www.gnu.org/lice
